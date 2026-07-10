@@ -1,0 +1,84 @@
+Phase II:
+- view question details after evaluation
+- js - 'add answer' in question edit
+- extend query to catter for multiple choice evaluation
+
+Phase III:
+<?php register_setting( $option_group, $option_name, $sanitize_callback ); ?> http://codex.wordpress.org/Function_Reference/register_setting
+
+
+*****************
+*     DONE:     *
+*****************
+
+Category unterdrücken im Admin Interface (steht nicht mehr zur Auswahl): Alex DONE
+Bilder an Kategorien anhängen (admin), und neben Frage anzeigen: Simon DONE (aber nur einsprachig...)
+Sprache (ineraktion, buttons): Alex THINK ITS FIXED (broken mo file) NEIN, Buttons immer noch auf Englisch!! DONE
+Frage baerbeiten/kreieren: Unnötige Sprache Alex DONE global $available_langs von Hand geschrieben
+Question list im Admin Interface zeigt Fragen und nicht Titel: Alex DONE
+Falsche Beantw. Fragen ochmals als Survey: Simon (durchaenge mit zaehlen und bei evaluation anzeigen) DONE
+Admin Interface mit allen Posts (Fragen und Antworten): the_content fuer eine Sprache: Alex DONE
+
+Sprach-Auswahls-Widget sollte immer angezeigt werden! Auch auf den Pages. Alex DONE (functions.php, page.php, single.php)
+Beim Kreieren einer neuen Frage muss der Titel nicht eingegeben werden! Er muss aber auch automatisch generiert werden. Tut er dies? Wenn möglich die Text fields inaktiv machen. ALEX DONE
+Inactive Category: Fragen solcher Kategorien werden nicht angezeigt, auch wenn sie im Kontext anderer Kategorien angezeigt werden koennten (momentan: inaktive kategorien stehen nicht zur Auswahl, bei mehrfach-Kategorisierungen von Fragen koennten die Fragen trotzdem angezeigt werden). ALEX POSTPONED
+Bilder mehrsprachig: qtranslate benutzten (split und join) Simon DONE
+admin interface: deactivate title text fields SIMON DONE
+admin: create question (content, answers)/categories: automatically add '@'s if empty in one language SIMON DONE
+admin: kategorisierung (topics UND schwierigkeit) muss angekreuzt sein bei create/update SIMON DONE
+
+CSS Balken: iPhone zu breit SIMON DONE
+qttranslate plugin umbenennen (wie cat img) SIMON DONE
+delete post action, hook 'survey_question_delete': check if post type = question and avoid deletion if it is not or a page ALEX DONE
+user: Kategorieenauswahl Pflicht beim Start einer Survey! SIMON DONE
+admin: kategorisierung (topics UND schwierigkeit) muss angekreuzt sein bei create/update SIMON DONE
+Neue Fragen auf Französisch DONE
+admin: antworten muessen gegeben sein, und eine davon muss als korrekt deklariert sein (mindestens in einer Sprache) SIMON DONE (kann sicher noch verbessert werden [sind die als lösungen gekennzeichneten antworten auch valid?] -> POSTPONED)
+Zusaetzliche Übersetzungen SIMON DONE
+Upload auf Danuserweb, aktivierung, Bilder hinzufügen, initial layout (angelehnt an original) SIMON/ALEX? DONE
+Sprach Widget, get_sidebar(), von post variable abhaengig (theme/page.php, single.php) SIMON DONE
+Import der Bilder während der Plug-In aktivierung (falls Du das schnell hinkriegst) DONE
+
+
+*****************
+*     OPEN:     *
+*****************
+
+maybe critical: tries_option_name to long (only 64 characters allowed by database) eg. survey_mgmt_survey.php:50
+user: replace all @s with 'this is not available in your language' of current language wherever it is shown (via filter). ALEX, NOT URGENT
+admin interface: check if user has sufficient privileges everywhere ALEX, LESS URGENT
+admin: js: sind die als lösungen gekennzeichneten antworten auch valid, zb. nicht leer? SIMON, NOT URGENT
+
+SIMON, NOT URGENT
+Das da mit de levels azeige, wo frage in de sprach beinhaltet:
+	[00:31:32] Alexandre de Spindler: ah, ich chann devo usgah, dass die denn gsetzt sind, wenn $_POST['survey_choose_level'] gilt?
+	[00:31:32] Simon Guldener: topics_terms meini
+	[00:32:03] Simon Guldener: nei, denn sind nur topics_terms gsetzt
+	[00:32:20] Simon Guldener: level_terms werded denn jo ersch usgwählt
+	[00:33:03] Alexandre de Spindler: ja genau, das meini, das isch guet
+	[00:33:45] Alexandre de Spindler: will, was ich mir ueberleit han, wenn dtopics gwaehlt sind, denn doerf mer nnur die levels zur uswahl geh, wo frage in de sprach beinhaltet, es choennti ja sii, dass es nur i eim level frage het, weisch wa i main?
+-> siehe function survey_survey::get_selected_categories(...): diese methode muesste noch mit einem optionalen parameter bestueckt sein, der sagt, in welchen topics die fragen auch noch sein sollen (evtl aber auch einfach eine zweite methode, welche die unter-methoden aufruft (die mit der query, ob es einen post in einer sprache gibt))
+
+
+
+
+
+
+LATEST
+
+Ich hoffe dass es keine neuen Probleme damit gibt, dass ich dieses do_updates im Konstruktor entfernt habe - muessen wir beobachten. In meinen Augen machte das überhaupt keinen Sinn. Ansonsten müssen wir dieses do_updates neu machen. Vielleicht kommt es dann zum Zug, wenn etwas geloescht wird?
+
+
+
+
+
+
+TEXT fuer BSC thesis?
+**********************
+
+Basierend auf dieser Form von Kategorisierung ergibt sich eine neue Form von Navigation durch alle Fragen. Diese könnte dazu dienen, eine neue Form von Test-Läufen umzusetzen. Im Unterschied zum ehemaligen System, könnten die Benutzer wählen, ob sie (wie bisher) von Anfang an Kategorien spezifizieren möchten, um dann eine Sequenz von N Fragen aus diesen Kategorien zu beantworten. Alternativ könnten sie einfach mittels der Tag-Cloud durch Fragen gewünschter Kategorien navigieren, und die jeweils selektionierten Fragen anschauen. Benutzer könnten nach Lust und Laune Fragen beantworten oder nicht beantworten. Jedes Mal wenn sie eine Frage beantworten, wird die Frage mitsamt der gegebenen Antwort (temporär) gespeichert. Der Knopf Zur Evaluation wir prominenter platziert, um den dynamischen Charakter dieser neuen Form von Testläufen hervorzuheben. Ich meine mit dynamisch die spontane Auswahl der Fragen über alle Kategorien hinweg, welche Beantwortet werden, und die jederzeit verfügbare Funktion zur Evaluation.
+Eine weitere Möglichkeit ergibt sich im Zusammenhang mit Social Media. Zum Beispiel könnten nicht nur einzelne Fragen via Facebook mit Freunden geteilt werden (die Freunde könnten die Fragen auch via Facebook beatworten), sondern auch gespeicherte Sequenzen von Fragen teilen. Fragen und Sequenzen könnten ge-liked werden (Mag Ich), was wiederum in der neuen Schatzverlag-Testdatei angezeigt werden könnte (z.B. 237 Mögen diese Frage, Welche Fragen mögen meine Freunde?).
+
+Wir könnten es spontan gebildeten Studierenden-Gruppen ermöglichen, kollektiv einen Testlauf zu bilden, so dass bei der Evaluation auf allen Geräten die eigene Leistung mit derjenigen der anderen Teilnehmern verglichen wird. Solche Spiele könnten auch an den PCs zu Hause in virtuellen Gemeinschaften betrieben werden. Vielleicht könnten so auch Prüfungen abgegeben werden. Das System könnte sich ausserdem gute Benutzer merken und eine allgemeine Rangliste fuehren.
+
+Alle diese Möglichkeiten liessen sich als Bachelor-Arbeit(en) umsetzen. Es liesse sich vielleicht der neue Ansatz an Studenten der ZHAW ausprobieren und analysieren, was eine schöne Arbeit ergäbe.

@@ -1,0 +1,50 @@
+<?php
+
+
+$topic_ids[0]['subs'][0] = populate_sublevel('Das Erbrecht', $survey->taxonomy_question_topics, '', 'das-erbrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][1] = populate_sublevel('Das Familienrecht', $survey->taxonomy_question_topics, '', 'das-familienrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][2] = populate_sublevel('Das Personenrecht', $survey->taxonomy_question_topics, '', 'das-personenrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][3] = populate_sublevel('Grundlagen des Rechts', $survey->taxonomy_question_topics, '', 'grundlagen-des-rechts', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][4] = populate_sublevel('Das Sachenrecht', $survey->taxonomy_question_topics, '', 'das-sachenrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][5] = populate_sublevel('Kauf und Tausch', $survey->taxonomy_question_topics, '', 'kauf-und-tausch', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][6] = populate_sublevel('Die Miete', $survey->taxonomy_question_topics, '', 'die-miete', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][7] = populate_sublevel('Der Arbeitsvertrag', $survey->taxonomy_question_topics, '', 'der-arbeitsvertrag', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][8] = populate_sublevel('Der Werkvertrag', $survey->taxonomy_question_topics, '', 'der-werkvertrag', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][9] = populate_sublevel('Der Auftrag', $survey->taxonomy_question_topics, '', 'der-auftrag', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][10] = populate_sublevel('Die Bürgschaft', $survey->taxonomy_question_topics, '', 'die-buergschaft', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][11] = populate_sublevel('Das Gesellschaftsrecht', $survey->taxonomy_question_topics, '', 'das-gesellschaftsrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][12] = populate_sublevel('Wertpapiere', $survey->taxonomy_question_topics, '', 'wertpapiere', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][13] = populate_sublevel('Schuldbetreibungs- und Konkursgesetz', $survey->taxonomy_question_topics, '', 'schuldbetreibungs-und-konkursgesetz', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][14] = populate_sublevel('Produktehaftplicht', $survey->taxonomy_question_topics, '', 'produktehaftplicht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][15] = populate_sublevel('Strafrecht', $survey->taxonomy_question_topics, '', 'strafrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][16] = populate_sublevel('Der Allgemeine Teil des Obligationenrechts', $survey->taxonomy_question_topics, '', 'der-allgemeine-teil-des-obligationenrechts', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][17] = populate_sublevel('Eigentumsrecht', $survey->taxonomy_question_topics, '', 'eigentumsrecht', $topic_ids[0]['id']);
+$topic_ids[0]['subs'][18] = populate_sublevel('Obligationenrecht', $survey->taxonomy_question_topics, '', 'obligationenrecht', $topic_ids[0]['id']);
+
+$topic_ids[1]['subs'][0] = populate_sublevel('Steuern und Finanzen', $survey->taxonomy_question_topics, '', 'steuern-und-finanzen', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][1] = populate_sublevel('Unser Staat', $survey->taxonomy_question_topics, '', 'unser-staat', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][2] = populate_sublevel('Sicherheitspolitik und Schweizer Armee', $survey->taxonomy_question_topics, '', 'sicherheitspolitik-und-schweizer-armee', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][3] = populate_sublevel('Politik: Existenzgrundlage', $survey->taxonomy_question_topics, '', 'politik-existenzgrundlage', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][4] = populate_sublevel('Stimm- und Wahlrecht', $survey->taxonomy_question_topics, '', 'stimm-und-wahlrecht', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][5] = populate_sublevel('Souveränität', $survey->taxonomy_question_topics, '', 'souveraenitaet', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][6] = populate_sublevel('Das Panaschiersystem', $survey->taxonomy_question_topics, '', 'das-panaschiersystem', $topic_ids[1]['id']);
+$topic_ids[1]['subs'][7] = populate_sublevel('Berner Kapo', $survey->taxonomy_question_topics, '', 'berner-kapo', $topic_ids[1]['id']);
+
+
+$topic_ids[2]['subs'][0] = populate_sublevel('Volkswirtschaftslehre', $survey->taxonomy_question_topics, '', 'volkswirtschaftslehre', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][1] = populate_sublevel('Wirtschaftliche Landesversorgung', $survey->taxonomy_question_topics, '', 'wirtschaftliche-landesversorgung', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][2] = populate_sublevel('Die Versicherungen', $survey->taxonomy_question_topics, '', 'die-versicherungen', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][3] = populate_sublevel('Das Bankwesen', $survey->taxonomy_question_topics, '', 'das-bankwesen', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][4] = populate_sublevel('Pensionskassen', $survey->taxonomy_question_topics, '', 'pensionskassen', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][5] = populate_sublevel('Wirtschaftsfaktor Auto', $survey->taxonomy_question_topics, '', 'wirtschaftsfaktor-auto', $topic_ids[2]['id'], true);
+$topic_ids[2]['subs'][6] = populate_sublevel('Wohin mit den radioaktiven Abfällen?', $survey->taxonomy_question_topics, '', 'wohin-mit-den-radioaktiven-abfaellen', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][7] = populate_sublevel('Marktstrategie,Unternehmensstruktur der AFG', $survey->taxonomy_question_topics, '', 'marktstrategieunternehmensstruktur-der-afg', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][8] = populate_sublevel('Strom und Energie', $survey->taxonomy_question_topics, '', 'strom-und-energie', $topic_ids[2]['id'], true);
+$topic_ids[2]['subs'][9] = populate_sublevel('Nachhaltigkeit', $survey->taxonomy_question_topics, '', 'nachhaltigkeit', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][10] = populate_sublevel('Victorinox: Vom Soldatenmesser zur Weltmarke', $survey->taxonomy_question_topics, '', 'victorinox-vom-soldatenmesser-zur-weltmarke', $topic_ids[2]['id']);
+$topic_ids[2]['subs'][11] = populate_sublevel('Kernenergie', $survey->taxonomy_question_topics, '', 'kernenergie', $topic_ids[2]['id'], true);
+$topic_ids[2]['subs'][12] = populate_sublevel('Budget, Ersparnis, Investition', $survey->taxonomy_question_topics, '', 'budget-ersparnis-investition', $topic_ids[2]['id']);
+
+
+
+

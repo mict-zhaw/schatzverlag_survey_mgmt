@@ -1,0 +1,512 @@
+
+$question = array(
+	'de' => 'Bruno besitzt "Evian"-Aktien im Wert von Fr. 250\'000.-. Diese verkauft er Eva. Worauf muss Eva achten, bevor sie den Kaufpreis Bruno überweist?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Dass Bruno ihr eine Bestätigung der Bank über den Aktienkauf vorlegt',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dass Bruno ihr die Wertpapiere vorweist und aushändigt',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Dass Bruno ihr die Wertpapiere vorweist und dann an ihre Bank versendet',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Dass Bruno ihr den Kaufvertrag vorweist und aushändigt',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Welche Arten von Wertpapieren unterscheidet das OR?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Inhaberpapiere, Orderpapiere und Schuldscheine',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Inhaberpapiere und Namenpapiere',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Orderpapiere und Namenpapiere',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Inhaberpapiere, Orderpapiere und Namenpapiere',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Birte erzählt Martha von ihrem neu erworbenen Wertpapier. Welches der folgenden Wertpapiere meint sie wohl?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Mahlzeitenbons der Universität Zürich',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Kassenbeleg der Bücherei Rösslitor',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Eintrittsbillet des Springtuniers in Avanches',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Lotterielos',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Milosh und Kathi gründen eine AG. Bei der Ausgabe der Aktien entscheiden sie, dass sie die jeweiligen Aktionäre und Aktionärinnen kennen wollen. Für welches Wertpapier sollten sie sich entscheiden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Namenaktien',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Genossenschaftsanteile',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Inhaberaktien',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Stammanteile',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Ein "Indossament" ist ein Übertragungsvermerk auf einem Orderpapier. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Li hat noch irgendwo zwei verstaubte UBS-Aktien, die sie unbedingt los werden will. Sie kann die Aktien jedoch nicht mehr finden. Li ist der Meinung, dass sie die Aktien für den Verkauf nicht vorweisen muss, da diese ja im Aktienbuch eingetragen sind. Ist ihre Annahme richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Wenn Carl seine Inhaber-Wertpapiere auf seiner Weltreise verlieren sollte, hat er diese verbrieften Rechte endgültig verloren. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Bei Inhaberaktien ist der Aktionär grundsätzlich nicht bekannt und somit kennt die AG auch nicht ihre Eigentümer. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Was für eine Art von Wertpapier ist die Namenaktie und wie wird sie übertragen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Namenpapier, übertragen durch Übergabe des Wertpapiers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Orderpapier, übertragen durch Übergabe des Wertpapiers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ein Namenpapier, übertragen durch Indossament und Übergabe des Wertpapiers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Orderpapier, übertragen durch Indossament und Übergabe des Wertpapiers',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Was kann man unternehmen, wenn man ein Wertpapier vermisst?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Es für kraftlos erklären lassen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Es spielt keine Rolle, da man immer im Aktienbuch eingetragen ist.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Einen Ersatz beim Herausgeber (z.B. AG) beantragen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Selbst ein Neues drucken',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Bei welcher Art von Aktien, die eine Gesellschaft ausgegeben hat, besteht das Risiko einer "unfreundlichen Übernahme" der Gesellschaft durch einen Dritten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bei den Namenpapieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bei den Orderpapieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bei den Inhaberpapieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Es gibt keine unfreundlichen Übernahmen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Maria möchte sicher gehen, dass ihre Kassenobligationen nicht verloren gehen bzw. gestohlen werden. Welche Aufbewahrungsform würden Sie vorschlagen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aufbewahren bei den Bankdokumenten zu Hause',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bankschliessfach',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Unter der Matratze',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'SBB Schliessfach',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Ein Wertpapier ist ein "verbrieftes Recht", d.h. eine Urkunde mit der ein Recht so verknüpft ist, dass es ohne die Urkunde weder geltend gemacht, noch auf einen Dritten übertragen werden kann. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Ein Wertpapier gilt als Namenpapier, wenn aus dem Wortlaut oder der Form der Urkunde ersichtlich ist, dass der jeweilige Namensinhaber als Berechtigter anerkannt ist. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Mario behauptet, dass seine Moped-Quittung ein Wertpapier ist. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);
+
+$question = array(
+	'de' => 'Nina ist der Meinung, dass ihre Fussballbillette für die UEFA-Weltmeisterschaft ein Wertpapier ist. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][12]);

@@ -1,0 +1,3479 @@
+$question = array(
+	'de' => 'Die Bundespolitik wird geprägt durch wieviele Eidgenösssische Departemente?',
+	'fr' => 'La politique fédérale est divisée en combien de départements? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '12 ',
+			'fr' => '12',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => ' 7',
+			'fr' => '7',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => ' 5',
+			'fr' => '5',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => ' 3',
+			'fr' => '3',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das folgende Departement befasst sich mit dem Dossier "AHV / IV":',
+	'fr' => 'Ce département s’occupe du dossier "AVS/AI": ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFI',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => 'DFF',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => 'DFAE',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das folgende Departement ist Heimat der DEZA (Direktion für Entwicklung und Zusammenarbeit):',
+	'fr' => 'Quel département englobe la Direction du développement et de la coopération (DDC)?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFI',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => 'DFF',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => 'DFAE',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das folgende Departement befasst sich mit dem Dossier "Landwirtschaft":',
+	'fr' => 'Ce département s’occupe du dossier "agriculture":',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössische Departement des Innern',
+			'fr' => 'DFI',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössische Finanzdepartement',
+			'fr' => 'DFF',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössische Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössische Departement für auswertige Angelegenheiten',
+			'fr' => 'DFAE',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welches Departement befasst sich mit Asylfragen?',
+	'fr' => 'Quel département traite les questions d’asile? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'VBS, Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport',
+			'fr' => 'DDPS',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössische Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UVEK, Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation',
+			'fr' => 'DETEC',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EJPD, Eidgenössische Justiz- und Polizeidepartement',
+			'fr' => 'DFJP',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei welchem Departement ist das Bundesamt für Sport in Magglingen angegliedert?',
+	'fr' => 'À quel département est rattaché l’Office fédéral du sport à  Macolin?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'VBS, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport',
+			'fr' => 'DDPS',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UVEK, Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation',
+			'fr' => 'DETEC',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EJPD, Eidgenössisches Justiz- und Polizeidepartement',
+			'fr' => 'DFJP',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Bundesamt für Zivilluftfahrt ist Teil des folgenden Departements:',
+	'fr' => 'L’Office fédéral de l’aviation civile fait partie de quel département?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'VBS, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport',
+			'fr' => 'DDPS',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UVEK, Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation',
+			'fr' => 'DETEC',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EJPD, Eidgenössisches Justiz- und Polizeidepartement',
+			'fr' => 'DFJP',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Kürzel "VBS" steht für Verbund für Bevölkerungsschutz. Diese Aussage ist',
+	'fr' => '"DDPS" est l’abbréviation de Département de la protection de la société. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Kürzel "EJPD" steht für Eidgenössisches Justiz- und Polizeidepartement. Diese Aussage ist',
+	'fr' => '"DFJP" est l’abbréviation de Département fédéral de justice et police. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Kürzel "UVEK" steht für Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kontrolle des Amtes. Diese Aussage ist',
+	'fr' => '"DETEC" est l\'abbréviation de Département fédéral de l\'environnement, des transports, de l\'énergie et du contrôle. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Bund hat die Aktienmehrheit bei der Swisscom. Diese Aussage ist',
+	'fr' => 'La Confédération détient la majorité des actions Swisscom. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Was heisst gesetzgebende Gewalt?',
+	'fr' => '@',
+	'it' => 'Cosa significa potere legislativo?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Staatssekretär veröffentlicht Beschlüsse',
+			'fr' => '@',
+			'it' => 'Segretario di Stato pubblica le decisioni fatte'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die im Amtsblatt veröffentlichten Gesetze gelten',
+			'fr' => '@',
+			'it' => 'Bollettino ufficiale'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Legislative stellt Regeln für das Zusammenleben auf',
+			'fr' => '@',
+			'it' => 'La Legislativa crea le regole per la comune convivenza nello stato'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kommissionen entscheiden darüber, was gilt',
+			'fr' => '@',
+			'it' => 'Commissioni decidono'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Was bedeutet Demokratie?',
+	'fr' => '@',
+	'it' => 'Cosa significa democrazia?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Menschen suchen nach Lösungen',
+			'fr' => '@',
+			'it' => 'Gli individui cercano soluzioni'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Volk ist oberster Entscheidungsträger',
+			'fr' => '@',
+			'it' => 'Il popolo è il potere supremo nello stato'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Parlament entscheidet allein',
+			'fr' => '@',
+			'it' => 'Il Parlamento decide da solo'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Regierung und Parlament teilen sich die Aufgaben im Staat',
+			'fr' => '@',
+			'it' => 'Parlamento e governo si dividono i compiti nello stato'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter Pluralismus?',
+	'fr' => '@',
+	'it' => 'Cosa s?intende con Pluralismo?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zusammenarbeit über Grenzen suchen',
+			'fr' => '@',
+			'it' => 'Cercare la cooperazione'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Vielfältigkeit prägt die Gesellschaft',
+			'fr' => '@',
+			'it' => 'Varietà definisce la società'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Grenzen Setzten im Staat',
+			'fr' => '@',
+			'it' => 'Porre dei limiti nella stato'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Freiheitsrechte für alle durchsetzen',
+			'fr' => '@',
+			'it' => 'Diritti di libertà'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter Gewaltenteilung verstehen wir:',
+	'fr' => '@',
+	'it' => 'Con divisione dei poteri intendiamo:'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'einen Staat, der die Macht den Pateivertretern überträgt',
+			'fr' => '@',
+			'it' => 'Uno stato che lascia il potere nelle mani dei partiti'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'der Regierungspräsident teilt die Macht mit dem Parlament',
+			'fr' => '@',
+			'it' => 'Suddivisione degli affari di stato'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Macht im Staat auf drei voneinander unabhängige Organe aufzuteilen',
+			'fr' => '@',
+			'it' => 'La divisione dei poteri nello stato prevede la suddivisione di quest\'ultimi in tre organi indipendenti  tra di loro'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Eine Partei allein hat die Regierungsverantwortung und damit die Macht.',
+			'fr' => '@',
+			'it' => 'Uguali diritti per tutti'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welches Gesetz gehört zum öffentlichen Recht?',
+	'fr' => '@',
+	'it' => 'Quale legge appartiene al diritto pubblico?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ZGB (Zivilgesetzbuch)',
+			'fr' => '@',
+			'it' => 'CC (Codice civile)'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'BetmG (Betäubungsmittelgesetz)',
+			'fr' => '@',
+			'it' => 'Legge sugli stupefacenti (Codice Penale)'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'OR (Obligationenrecht)',
+			'fr' => '@',
+			'it' => 'CO (Codice obbligazionale)'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hausordnung im Wohnblock',
+			'fr' => '@',
+			'it' => 'Ordinamento interno in una casa'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die bedeutenden Werthaltungen wie: Menschenwürde, Rechtsgleichheit, Recht auf Leben, persönliche Freiheit, Glaubens- und Gewissensfreiheit, Meinungsfeiheit, Informationsfreiheit und Niederlassungsfreiheit sind garantiert:',
+	'fr' => '@',
+	'it' => 'Valori come: 
+La dignità umana, leggi uguali per tutti, diritto alla vita e libertà personale, diritto di libera religione, diritto di libera espressione ed informazione ? sono garantite da:
+'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'in den Amtsvorschriften',
+			'fr' => '@',
+			'it' => 'Leggi comunali'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'in den Verordnungen der Kantone',
+			'fr' => '@',
+			'it' => 'Ordinanze cantonali'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'in den Gesetzen des Privatrechts',
+			'fr' => '@',
+			'it' => 'Leggi del diritto privato'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'in der Bundesverfassung, BV',
+			'fr' => '@',
+			'it' => 'CF (Costituzione Federale)'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die stimmberechtigten Bürgerinnen und Bürger haben das Recht über Sachgeschäfte (z.B. Schulhausneubau) abzustimmen. Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'I cittadini con diritto di voto hanno il diritto di votare su certi affari. (come p.es. la costruzione di una nuova scuola)'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wieviele Sitze umfasst der Nationalrat (grosse Kammer)?',
+	'fr' => '@',
+	'it' => 'Il Consiglio Nazionale ha quanti seggi?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '100 Sitze',
+			'fr' => '@',
+			'it' => '100 seggi'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '200 Sitze',
+			'fr' => '@',
+			'it' => '200 seggi'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '225 Sitze',
+			'fr' => '@',
+			'it' => '225 seggi'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '280 Sitze',
+			'fr' => '@',
+			'it' => '280 seggi'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Stimm- und Wahlrecht beginnt mit folgendem Alter:',
+	'fr' => '@',
+	'it' => 'Il diritto di voto si consegue a:'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ab 16 Jahren',
+			'fr' => '@',
+			'it' => '16 anni'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ab 18 Jahren',
+			'fr' => '@',
+			'it' => '18 anni'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ab 20 Jahren',
+			'fr' => '@',
+			'it' => '20 anni'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ab 21 Jahren',
+			'fr' => '@',
+			'it' => '21 anni'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Wahlrecht: Das Recht, jemanden zu wählen (aktives Wahlrecht) und selbst gewählt zu werden (passives Wahlrecht). Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'Il diritto di votare qualcuno (diritto attivo) e di poter essere votato (dirito passivo). Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wieviele Mitglieder umfasst der Ständerat (kleine Kammer)?',
+	'fr' => '@',
+	'it' => 'Il consiglio di Stato ha quanti seggi?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '10 Ratsmitglieder',
+			'fr' => '@',
+			'it' => '10 seggi'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '21 Ratsmitglieder',
+			'fr' => '@',
+			'it' => '21 seggi'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '46 Ratsmitglieder',
+			'fr' => '@',
+			'it' => '46 seggi'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '15 Ratsmitglieder',
+			'fr' => '@',
+			'it' => '15 seggi'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die "Vereinigte Bundesversammlung" (Versammlung aller National- und Ständeräte) tagt einmal im Jahr. Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'Il Parlamento (Consiglio Nazionale e Consiglio di Stato) si riuniscono una volta all\'anno. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Guisto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Bundesrat (BR) wird gewählt durch:',
+	'fr' => '@',
+	'it' => 'Il Consiglio Federale (CF) è votato dal:'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Behörden',
+			'fr' => '@',
+			'it' => 'Autorità '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'das Volk',
+			'fr' => '@',
+			'it' => 'Popolo'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die vereinigte Bundesversammlung',
+			'fr' => '@',
+			'it' => 'Parlamento'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'den Ständerat (kleine Kammer)',
+			'fr' => '@',
+			'it' => 'Consiglio di Stato'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die ausführende Gewalt im Staat ist die Exekutive. Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'Il potere che esegue nello stato è l\'Esecutivo. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wahlrecht umfasst das Recht, Personen in Ämter zu wählen (aktiv) und sich selber wählen zu lassen (passiv). Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'Il diritto di voto include il diritto di poter votare persone (attivo) e di poter essere votato (passivo). Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Für einen Staat braucht es drei unerlässliche Elemente. Welches Element gehört NICHT dazu?',
+	'fr' => '@',
+	'it' => 'Uno stato ha bisogno di tre elementi indispensabili. Quale elemento non è incluso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Staatsgewalt',
+			'fr' => '@',
+			'it' => 'Il potere di stato'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'das Staatsvolk',
+			'fr' => '@',
+			'it' => 'Il popolo'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'den Diktator',
+			'fr' => '@',
+			'it' => 'Il dittatore'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'das Staatsgebiet',
+			'fr' => '@',
+			'it' => 'Il territorio di stato'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Schweiz ist ein',
+	'fr' => 'La Suisse est',
+	'it' => 'La Svizzera è un'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Staatenbund',
+			'fr' => 'une confédération d\'Etats',
+			'it' => 'Confederazione di stati'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bundesstaat',
+			'fr' => 'un Etat fédéral',
+			'it' => 'Stato federale'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Zentralstaat',
+			'fr' => 'un Etat central',
+			'it' => 'Stato centrale'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Einheitsstaat',
+			'fr' => 'un Etat unitaire',
+			'it' => 'Stato unitario'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In der UNO (Vereinte Nationen) haben alle Staaten dieser Welt die  Mitgliedschaft erworben. Diese Aussage ist',
+	'fr' => '@',
+	'it' => 'Nella UNO (Nazioni Unite) con sede a New York (NY) tutti gli stati di questo mondo sono membri. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wer wählt die Bundesräte',
+	'fr' => '@',
+	'it' => 'Chi elegge i Consiglieri Federali?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Kantone',
+			'fr' => '@',
+			'it' => 'I Cantoni'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die vereinigte Bundesversammlung',
+			'fr' => '@',
+			'it' => 'Il Parlamento (Consiglio Nazionale e di Stato)'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'das Volk',
+			'fr' => '@',
+			'it' => 'Il popolo'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Abgeordneten der Parteien',
+			'fr' => '@',
+			'it' => 'I membri dei partiti'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Für eine Wahl braucht es das absolute Mehr. Was braucht es dazu?',
+	'fr' => '@',
+	'it' => 'Per l\'elezione si necessita la maggioranza assoluta \' che significa?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '25 % Stimmenanteil',
+			'fr' => '@',
+			'it' => '25% dei voti'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'mindestens 50 % Stimmanteil',
+			'fr' => '@',
+			'it' => 'Si necessita la maggioranza'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Hälfte der Stimmen + 1 Stimme',
+			'fr' => '@',
+			'it' => 'La metà dei voti + 1'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '100 % der Stimmen',
+			'fr' => '@',
+			'it' => '100% dei voti'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Panaschieren: Sie übernehmen einen Kandidaten einer anderen Liste auf die von Ihnen gewählte Parteiliste. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Hauptgedanke im Föderalismus ist Verantwortung an kleinere Strukturen zu übertragen, wo die Nähe zu den Betroffenen grösser ist: vom Bund an die Kantone, von den Kantonen an die Gemeinden. Diese Aussage ist',
+	'fr' => 'La caractéristique principale du fédéralisme est de déléguer toute responsabilité à des entités plus petites, plus proches des citoyens: de la Confédération aux cantons, des cantons aux communes. Cette affirmation est',
+	'it' => 'L\'idea centrale del federalismo consiste nel conferire responsabilità a strutture più piccole dove la vicinanza aigli interessati diretti è più grande: dalla confederazione ai cantoni, dai cantoni ai comuni. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Was heisst kumulieren beim Wählen?',
+	'fr' => '@',
+	'it' => 'Cumulare:'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'einen Namen drei oder vier mal aufschreiben',
+			'fr' => '@',
+			'it' => 'La possibilità di scrivere più volte il nome di un candidato sulla lista'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Wahlliste leer lassen',
+			'fr' => '@',
+			'it' => 'Lasciare la lista vuota'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'einen Kandidaten auf dem Wahlzettel von Hand ein zweites mal aufschreiben',
+			'fr' => '@',
+			'it' => 'Scrivere due volte il nome di un candidato sulla lista'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'einen Kandidaten streichen',
+			'fr' => '@',
+			'it' => 'Cancellare un candidato'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Merkmale einer politischen Partei:',
+	'fr' => '@',
+	'it' => 'Profilo di un partito politico:'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Es sind vom Staat nur wenige Parteien erlaubt, damit die Wähler nicht allzu sehr verwirrt werden.',
+			'fr' => '@',
+			'it' => 'Lo stato permette solamente pochi partit politici'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Politisch gleichgesinnte Menschen schliessen sich zusammen und wollen damit in der Öffentlichkeit ihren Einfluss geltend machen.',
+			'fr' => '@',
+			'it' => 'Persone con idee politiche uguali, coerenti o simili che si uniscono per poter influenzare così con più forza l\'opinione pubblica e lo stato'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das gemütliche und das ideelle Zusammensein steht im Vordergrund dieser politischen Clubs.',
+			'fr' => '@',
+			'it' => 'Il fattore socevole e lo scambio di idee sono al centro'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Eine Partei muss in jedem Fall die Neutralität wahren, damit ihre Vertreter von vielen gewählt werden.',
+			'fr' => '@',
+			'it' => 'Un partito deve in tutti i casi preservare la neutralità'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Was bedeutet das "doppelte Mehr"?',
+	'fr' => '@',
+	'it' => 'Cosa significa ?doppia maggioranza??'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Mindestens die Hälfte der Stimmen erreichen',
+			'fr' => '@',
+			'it' => 'Avere come minimo la metà dei voti'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Alle Bürger gehen an die Urne.',
+			'fr' => '@',
+			'it' => 'Tutti i cittadini vanno alle urne'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Abstimmung wiederholen',
+			'fr' => '@',
+			'it' => 'Ripetere le elezioni'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Volks- und Ständemehr',
+			'fr' => '@',
+			'it' => 'Maggioranza dei voti (elettori) e degli Stati (cantoni)'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das obligatorische Referendum hat zum Ziel, eine Volksabstimmung zu lancieren auf der Stufe:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Reglement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bundesverfassung BV',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Budget',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Verordnung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Für das Zustandekommen eines fakultativen Referendums sind die Frist und Anzahl Unterschriften wichtig:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'in 50 Tagen mindestens 100\'000 Unterschriften sammeln',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'in  100 Tagen mindestens 50\'000 Unterschriften sammeln',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'in 50 Tagen mindestens 50\'000 Unterschriften sammeln',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'in 100 Tagen mindestens 100\'000 Unteschriften sammeln',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Anzahl notwendiger Unterschriften und die Sammelfrist für eine Initiative auf Bundesebene lauten:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '100\'000 Unterschriften in 1 Jahr',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '25\'000 Unterschriften in 3 Jahren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '100\'000 Unterschriften in 1,5 Jahren ',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '50\'000 Unterschriften in 1 Jahr',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Volksabstimmung ist ein Instrument der "Direkten Demoktatie". Das Recht zum Abstimmen erlangt man mit:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '16 Jahren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '18 Jahren',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '20 Jahren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '21 Jahren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Mit einer Volksinitiative auf Bundesebene wird über folgende Vorlage abgestimmt:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Reglement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Verordnung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gesetz',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Verfassung (BV)',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unser Staat ist wie folgt aufgebaut:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'föderalistisch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'zentralistisch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'diktatorisch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'anarchistisch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Ziel eines fakultativen Referendums ist es, ein vom Parlament beschlossenes Gesetz dem Volk zur Abstimmung zu unterbreiten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Bundespräsident ist für 5 Jahre gewählt und kann in wichtigen Fragen alleine entscheiden, d.h. das Kollegialprinzip im Bundesratsgremium gilt für ihn nicht. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Konkordanzdemokratie heisst, dass alle führenden Parteien (von links bis rechts) in einer Regierung vertreten sind. Dies im Unterschied zur Konkurrenzdemokratie. Diese Aussage ist',
+	'fr' => 'Dans une démocratie de concordance, toutes les forces politiques importantes (de gauche à droite) sont représentées dans un gouvernement, ce qui n\'est pas le cas dans une démocratie concurrentielle. Cette affirmation est',
+	'it' => 'Democrazia di concordanza significa che tutti i partiti di maggioranza (da destra a sinistra) sono presenti nel governo. Questa è anche la differenza con la democrazia di concorrenza. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'it' => 'Giusto'
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche der folgenden Eigenschaften gehört NICHT zu den unverzichtbaren Kriterien eines Staates?',
+	'fr' => 'Laquelle des propriétés suivantes ne fait-elle PAS partie des critères indispensables d\'un Etat ?',
+	'it' => 'Quali delle seguenti caratteristiche NON fanno parte dei criteri irrinunciabili di uno stato?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Territorium',
+			'it' => 'Territorio'
+			'fr' => 'le territoire',
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gesetzgebung',
+			'fr' => 'la législation',
+			'it' => 'Giuristizione'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Souveränität',
+			'fr' => 'la souveraineté',
+			'it' => 'Sovranità'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Armee',
+			'fr' => 'l\'armée',
+			'it' => 'Esercito'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter "Souveränität" verstehen wir den Willen eines Staates zur Einheit, Unabhängigkeit und Freiheit. Diese Aussage ist',
+	'fr' => 'Ce qui est important pour un Etat, c\'est la « souveraineté », c\'est-à-dire la volonté d\'union, d\'indépendance et de liberté. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Souveränität gegen Innen bedeutet, im Besitz der Staatsgewalt zu sein, d.h. zu bestimmen, was gilt. Diese Aussage ist',
+	'fr' => 'La souveraineté vis-à-vis de l\'intérieur signifie être en possession du pouvoir de l\'Etat, c\'est-à-dire déterminer ce qui vaut. Cette affirmation est',
+	'it' => 'Sovranità interna significa essere in possesso del potere di stato e poter definire le regole della convivenza. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Souveränität gegen Innen bedeutet, dass ein Staat mit andern Staaten auf gleichberechtigter Ebene verhandeln, Verträge abschliessen und über Krieg oder Frieden entscheiden kann. Diese Aussage ist',
+	'fr' => 'La souveraineté vis-à-vis de l\'intérieur signifie qu\'un Etat peut négocier, conclure des accords et décider de la paix ou de la guerre sur un pied d\'égalité avec d\'autres Etats. Cette affirmation est',
+	'it' => 'Sovranità interna significa che uno stato può definire con altri stati contratti a pari livelli e decidere su pace o guerra. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn die Staatsgewalt von einer gewählten Gruppe ausgeübt wird, sprechen wir  ',
+	'fr' => 'Lorsque le pouvoir est exercé par un groupe élu, l\'on parle',
+	'it' => 'Quando il potere di stato viene eseguito da un gruppo eletto parliamo di '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'von einer Diktatur',
+			'fr' => 'd\'une dictature',
+			'it' => 'Dittatura'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'von einer Monarchie',
+			'fr' => 'd\'une monarchie',
+			'it' => 'Monarchia'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'vom Parlament',
+			'fr' => 'd\'un parlement',
+			'it' => 'Parlamento'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'von einer Anarchie',
+			'fr' => 'd\'une anarchie',
+			'it' => 'Anarchia'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Demokratie bedeutet, dass die Staatsgewalt beim Volk liegt. Diese Aussage ist',
+	'fr' => 'L\'on parle de démocratie lorsque le pouvoir se trouve entre les mains du peuple. Cette affirmation est',
+	'it' => 'Democrazia significa che il potere di stato è nellle mani del popolo. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'it' => 'Giusto'
+			'fr' => 'Juste',
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Gewaltentrennung bedeutet, dass die Staatsgewalt in eine Exekutive, Legislative und Gesetzgebung unterteilt wird. Diese Aussage ist',
+	'fr' => 'L\'on parle de séparation des pouvoirs lorsque le pouvoir est subdivisé en exécutif, législatif et législation. Cette affirmation est',
+	'it' => 'La divisione dei poteri di stato significa che esiste una suddivisione in esecutico, legislativo ed un potere che fa le leggi. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Gesetze erlassen" ist Aufgabe der',
+	'fr' => 'Edicter des lois est la tâche',
+	'it' => '?Fare le leggi? è compito del'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => 'du pouvoir législatif',
+			'it' => 'Legislativo'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => 'du pouvoir exécutif',
+			'it' => 'Esecutivo'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => 'du pouvoir judiciaire',
+			'it' => 'Giudicativo'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => 'du pouvoir alternatif',
+			'it' => 'Alternativo'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Gesetze anwenden" ist Aufgabe der',
+	'fr' => 'L\'application des lois est la tâche',
+	'it' => '?Mettere in atto le leggi? è compito del'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => 'du pouvoir législatif',
+			'it' => 'Legislativo'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => 'du pouvoir exécutif',
+			'it' => 'Esecutivo'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => 'du pouvoir judiciaire',
+			'it' => 'Giudicativo'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => 'du pouvoir alternatif',
+			'it' => 'Alternativo'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Recht sprechen" ist Aufgabe der',
+	'fr' => 'L\'administration de la justice est la tâche ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => 'du pouvoir législatif',
+			'it' => 'Legislativo'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => 'du pouvoir exécutif',
+			'it' => 'Giudicativo'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => 'du pouvoir judiciaire',
+			'it' => 'Esecutivo'
+		),
+		'correct' => 'on'
+	s),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => 'du pouvoir alternatif',
+			'it' => 'Alternativo'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Gemeinderat oder Stadtrat erfüllt auf Gemeindeebene die Funktion der Exekutive. Diese Aussage ist',
+	'fr' => 'L\'Assemblée communale ou le Grand conseil est l\'exécutif communal. Cette affirmation est',
+	'it' => 'Il consiglio comunale o il consiglio cittadino adempie a livello comunale le funzioni dell\' esecutivo. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In modernen Staaten ist die Rechtsgebung wie folgt aufgebaut (Reihenfolge vom Allgemeinen zum Speziellen):',
+	'fr' => 'Dans un Etat moderne, la législation est constituée de la manière suivante (allant du général aux spécifications) :',
+	'it' => 'In stati moderni la giurisdizione è costituita come segue (in ordine dal generale allo specifico):'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gesetz, Verordnung, Verfassung, Reglement',
+			'fr' => 'lois, ordonnances d\'exécution, Constitution, règlements',
+			'it' => 'Legge, Ordinanze, Costituzione, Regolamento'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Reglement, Gesetz, Verordnung, Verfassung',
+			'fr' => 'règlements, lois, ordonnances d\'application, Constitution',
+			'it' => 'Regolamento, Legge, Ordinanza, Costituzione'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verfassung, Gesetz, Verordnung, Reglement',
+			'fr' => 'Constitution, lois, ordonnances d\'application, règlements',
+			'it' => 'Costituzione, Legge, Ordinanza, Regolamento'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Verfassung, Gesetz, Reglement, Verordnung',
+			'fr' => 'Constitution, lois, règlements, ordonnances d\'application',
+			'it' => 'Costituzione, Legge, Regolamento, Ordinanza'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn wir die Rechte und Pflichten der Bürgerinnen und Bürger in einem Staat erfahren wollen, werfen wir einen Blick in ',
+	'fr' => 'Les droits et les obligations des citoyens d\'un Etat sont contenus dans',
+	'it' => 'Se vogliamo conoscere i diritti ed i doveri di ogni cittadino in uno stato diamo uno sguardo...  '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Verordnungen',
+			'fr' => 'les ordonnances d\'application',
+			'it' => 'Alle ordinanze'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Gesetze',
+			'fr' => 'les lois',
+			'it' => 'Alle leggi'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Verfassung',
+			'fr' => 'la Constitution',
+			'it' => 'Alla costituzione'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Reglemente',
+			'fr' => 'les règlements',
+			'it' => 'Ai regolamenti'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Übernimmt der Stimmbürger legislative Aufgaben in grösserer Zahl, sprechen wir von einer direkten Demokratie. Diese Aussage ist',
+	'fr' => 'Lorsque le citoyen assume de nombreuses tâches législatives, l\'on parle de démocratie directe. Cette affirmation est',
+	'it' => 'Se all\'elettore vengono trasmessi compiti in grande numero di tipo legislativo si parla di \'democrazia diretta\'. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wieviel Ständeräte dürfen in den Halbkantonen OW, NW, BS, BL, AI und AR maximal gewählt werden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '4',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In der Schweiz werden Gesetze auf Bundesebene von der Vereinigten Bundesversammlung verabschiedet. Diese Aussage ist',
+	'fr' => 'En Suisse, les lois fédérales sont approuvées par les deux Chambres réunies. Cette affirmation est',
+	'it' => 'In Svizzera le leggi vengono emesse dall\' Assemblea Federale (Consiglio di Stato e Consiglio Nazionale insieme) Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Auf allen Ebenen haben wir in der Schweiz Berufsparlamente. Diese Aussage ist',
+	'fr' => 'La Suisse connaît à tous les niveaux des parlements professionnels. Cette affirmation est',
+	'it' => 'In Svizzera le leggi vengono emesse dall\' Assemblea Federale (Consiglio di Stato e Consiglio Nazionale insieme) Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Aus wieviel Mitgliedern besteht der Schweizer Bundesrat?',
+	'fr' => 'De combien de membres le Conseil fédéral suisse se compose-t-il ?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '3',
+			'fr' => '3',
+			'it' => '3'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '7',
+			'fr' => '7',
+			'it' => '7'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '9',
+			'fr' => '9',
+			'it' => '9'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '12',
+			'fr' => '12',
+			'it' => '12'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In welchem Land herrscht Konkordanzdemokratie?',
+	'fr' => 'Quel pays connaît la démocratie de concordance?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'USA',
+			'fr' => 'USA',
+			'it' => 'USA',
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'D',
+			'fr' => 'D',
+			'it' => 'D'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'F',
+			'fr' => 'F',
+			'it' => 'F'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'CH',
+			'fr' => 'CH',
+			'it' => 'CH'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Bund darf nur Aufgaben übernehmen, die ihm ausdrücklich in der Bundesverfassung übertragen sind. Alle anderen staatlichen Aufgaben werden von den Kantonen geregelt. Diese Aussage ist',
+	'fr' => 'La Confédération n\'assume que des tâches qui lui sont expressément déléguées par la Constitution \' toutes les autres tâches étatiques sont réglées par les cantons. Cette affirmation est',
+	'it' => 'La confederazione  può solo occuparsi di compiti che le sono state conferite espressamente dalla costituzione; tutti gli altri compiti nello stato vengono regolati dai cantoni. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Alle Schweizerinnen und Schweizer ab 20 Jahre haben das aktive und passive Wahlrecht. Diese Aussage ist',
+	'fr' => 'Tous les citoyens suisses ont le droit de vote actif et passif à partir de 20 ans. Cette affirmation est',
+	'it' => 'Tutti gli svizzeri a partire dai 20 anni hanno il diritto di voto attivo e passivo. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter "passivem Wahlrecht" wird das Recht "gewählt zu werden" verstanden. Diese Aussage ist',
+	'fr' => 'Le droit de vote \'passif\' est celui d\'être élu. Cette affirmation est',
+	'it' => 'Col ?diritto passivo di voto? s?intende il diritto di poter essere eletti. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wer wählen darf ist auch stimmberechtigt. Diese Aussage ist',
+	'fr' => 'Celui qui a le droit d\'élire ses représentants a aussi le droit de voter sur des objets. Cette affirmation est',
+	'it' => 'Col ?diritto passivo di voto? s?intende il diritto di poter essere eletti. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wann ist die Schweiz der UNO beigetreten?',
+	'fr' => 'Quand la Suisse a-t-elle adhéré à l\'ONU?',
+	'it' => 'Quando la Svizzera è aderita alla UN?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1945',
+			'fr' => '1945',
+			'it' => '1945'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '1968',
+			'fr' => '1968',
+			'it' => '1968'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '2002',
+			'fr' => '2002',
+			'it' => '2002'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2005',
+			'fr' => '2005',
+			'it' => '2005'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Zu den Hauptaufgaben der UN gehören die Sicherung des Weltfriedens, der Schutz der Menschrechte und die Beachtung des Völkerrechts. Diese Aussage ist',
+	'fr' => 'Le maintien de la paix au niveau mondial, la sauvegarde des droits humains et le respect du droit international public font partie des missions principales de l\'ONU. Cette affirmation est',
+	'it' => 'Tra i compiti principali della UN vi sono la sicurezza della pace nel mondo, protezzione dei diritti dell\'uomo ed il rispetto del diritto internazionale. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Schweizer Post ist im Besitz des Bundes. Diese Aussage ist',
+	'fr' => 'La Poste suisse appartient à la Confédération. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die meisten Elektrizitätswerke sind im Besitz des Bundes. Diese Aussage ist',
+	'fr' => 'La plupart des centrales électriques appartiennent à  la Confédération. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Schweizerischen Bundesbahnen (SBB) gehören dem Bund. Diese Aussage ist',
+	'fr' => 'Les Chemins de fer fédéraux (CFF) appartiennent à  la Confédération. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei einer der folgenden Personen handelt es sich NICHT um einen Bundesrat bzw. einer Bundesrätin. Bei welcher?',
+	'fr' => 'Laquelle de ces personnes n\'est PAS membre du Conseil fédéral? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Didier Burkhalter',
+			'fr' => 'Didier Burkhalter',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Simonetta Sommaruga',
+			'fr' => 'Simonetta Sommaruga',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => 'Ueli Maurer',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Christoph Blocher',
+			'fr' => 'Christoph Blocher',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Bundesräte ist der amtsjüngste?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Doris Leuthard',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Simonetta Sommaruga',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Didier Burkhalter',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei welcher der folgenden Persönlichkeiten handelt es sich um eine Bundesrätin?',
+	'fr' => 'Laquelle de ces personnalités est membre du Conseil fédéral?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Corina Casanova',
+			'fr' => 'Corina Casanova',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Doris Leuthard',
+			'fr' => 'Doris Leuthard',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Corine Mauch',
+			'fr' => 'Corine Mauch',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Christine Goll',
+			'fr' => 'Christine Goll',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei welchem der folgenden Politiker handelt es sich um einen Bundesrat?',
+	'fr' => 'Lequel de ces politiciens est membre du Conseil fédéral?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Filippo Leutenegger',
+			'fr' => 'Filippo Leutenegger',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => 'Ueli Maurer',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Christian Levrat',
+			'fr' => 'Christian Levrat',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fulvio Pelli',
+			'fr' => 'Fulvio Pelli',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Didier Burkhalter ist Vorsteher des folgenden Departements:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFI',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => 'DFF',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => 'DFAE',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Micheline Calmy-Rey ist Vorsteherin des folgenden Departements:',
+	'fr' => 'Micheline Calmy-Rey est cheffe de ce département:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => 'DFI',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => 'DFF',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => 'DFAE',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Ueli Maurer steht folgendem Departement vor:',
+	'fr' => 'Ueli Maurer est à  la tête de ce département:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'VBS, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport',
+			'fr' => 'DDPS',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => 'DFE',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UVEK, Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation',
+			'fr' => 'DETEC',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EJPD, Eidgenössisches Justiz- und Polizeidepartement',
+			'fr' => 'DFJP',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Motion: Der Bundesrat erhält von den eidgenössischen Räten den Auftrag ein Gesetz auszuarbeiten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei einem Gegenentwurf des Parlaments zu einem Initiativtext werden dem Volk drei Fragen auf dem Stimmzettel vorgelegt:
+1.) Initiativtext, 2.) Gegenentwurf, 3.) Stichfrage, welcher Vorlage den Vorrang zu geben ist, wenn Initiativtext und Gegenentwurf angenommen werden.
+Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Parlament kann dem Volk einem Gegenentwurf zu einer Volksinitiative unterbreiten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Eine Änderung unserer Bundesverfassung (BV) kann über eine Volksinitiative und über ein obligatorisches Referendum erreicht werden. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Konkurrenzdemokratie: Eine Partei allein oder mehrere Parteien zusammen bilden eine Koalition und wollen damit die Mehrheit im Parlament erreichen mit dem Ziel, die Regierung zu stellen. Diese Aussage ist',
+	'fr' => 'Politique de la concurrence: Un ou plusieurs partis forment une coalition et veulent ainsi obtenir une majorité au parlement, ceci dans le but de constituer un gouvernement. p. ex. Allemagne, Italie',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wer erlässt in einem Kanton sicher keine Gesetze?',
+	'fr' => 'Quel organe cantonal n\'édicte en aucun cas des lois?',
+	'it' => 'Chi in un cantone sicuramente non emette nessuna legge?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Regierungsrat',
+			'fr' => 'le Conseil d\'Etat',
+			'it' => 'Il governo cantonale'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Kantonsrat',
+			'fr' => 'le Conseil cantonal',
+			'it' => 'Il consiglio cantonale'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der grosse Rat',
+			'fr' => 'le Grand conseil',
+			'it' => 'Il gran consiglio'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Landsgemeinde',
+			'fr' => 'la Landsgemeinde',
+			'it' => 'La Landsgemeinde'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Regierungsrat heisst in einigen Kantonen Staatsrat. Diese Aussage ist',
+	'fr' => 'Dans quelques cantons, le Gouvernement s\'appelle le Conseil d\'Etat. Cette affirmation est',
+	'it' => 'Il consiglio cantonale in altri cantoni si chiama diversamente, p. es. Consiglio Cittadino. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Ein Vermittler oder eine Friedensrichterin erfüllen die judikative Funktion auf Kantonsebene. Diese Aussage ist',
+	'fr' => 'Un médiateur ou un juge de paix remplit une fonction judiciaire au niveau cantonal. Cette affirmation est',
+	'it' => 'Un giudice di pace o un mediatore adempiono la funzione del giudicativo a livello cantonale. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Unterschied zwischen der direkten und der parlamentarischen Demokratie besteht darin, dass die Souveränität entweder beim Volk oder beim Parlament liegt. Diese Aussage ist',
+	'fr' => 'La différence entre une démocratie directe et une démocratie parlementaire est que le pouvoir se trouve soit entre les mains du peuple, soit entre les mains du parlement. Cette affirmation est',
+	'it' => 'La diferenza tra la democrazia diretta e quella parlamentare consiste nel fatto che la sovranità sta presso il parlamento o presso il popolo. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Kantone stellt nur je einen National- und Ständerat?',
+	'fr' => 'Lequel des cantons suivants n\'a qu\'un conseiller national et qu\'un conseiller aux Etats?',
+	'it' => 'Quale dei seguenti cantoni mette a disposizione solamente un consigliere nazionale ed un consigliere di stato? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Glarus',
+			'fr' => 'Glaris',
+			'it' => 'Glarona'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Genf',
+			'fr' => 'Genève',
+			'it' => 'Ginevra'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Graubünden',
+			'fr' => 'le canton des Grisons',
+			'it' => 'Grigioni '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sankt Gallen',
+			'fr' => 'St-Gall',
+			'it' => 'Nessuno dei tre'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Ständerat ist die kleine Kammer auf Bundesebene, d.h. diese Parlamentarier vertreten in erster Linie die Interessen ihrer Kantone. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher Funktionsträger wird NICHT von der Vereinigten Bundesversammlung gewählt?',
+	'fr' => 'Quelle personne n\'est pas élue par les Chambres réunies ?',
+	'it' => 'Quale carica NON viene eletta dall\'Assemblea Federale? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bundeskanzler',
+			'fr' => 'le Chancelier de la Confédération',
+			'it' => 'Cancelliere Federale'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bundesrichter',
+			'fr' => 'un juge fédéral',
+			'it' => 'Giudice Federale'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bundesrat',
+			'fr' => 'un conseiller fédéral',
+			'it' => 'Consigliere Federale'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bundesweibel',
+			'fr' => 'l\'huissier fédéral',
+			'it' => 'Usciere Federale'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Alle Gesetzgebungsvorhaben auf  Bundesebene werden in beiden Kammern behandelt und müssen von beiden Kammern angenommen werden. Im sogenannten Differenzbereinigungsverfahren werden allenfalls unterschiedliche Beschlüsse zu einem Konsens geführt. Diese Aussage ist',
+	'fr' => 'Tous les projets de lois au niveau fédéral sont traités dans les deux Chambres et doivent être approuvés par l\'une et l\'autre. En cas de différents éventuels, une procédure d\'élimination des divergences tente de résoudre les conflits. Cette affirmation est',
+	'it' => 'Tutte le leggi a livello federale vengono trattate da ambo le camere e devono essere accettate da quest?ultime. In un processo di ?chiarimento delle differenze? le divergenze esistenti vengono discuse e portate a reciproco consenso. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die folgenden Bundesräte führen 2011 die anschliessend aufgezählten Departemente: Calmy-Rey, Burkhalter, Leuthard, Maurer.',
+	'fr' => 'En 2010, les conseillers fédéraux Calmy-Rey, Burkhalter, Leuthard, Maurer sont à la tête des départements suivants :',
+	'it' => 'Nel 2010 i seguenti Consiglieri Federali sono a capo dei seguenti dipartimenti:  Calmy, Burkhalter, Leuthard, Maurer.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDA, EDI, EVD, EFD',
+			'fr' => 'DFAE, DFI, DFE, DFF',
+			'it' => 'DFAE, DFI, DFE, DFF'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EDA, UVEK, EJPD, VBS',
+			'fr' => 'DFAE, DETEC, DFJP, DDPS',
+			'it' => 'DFAE, DATEC, DFGP, DDPS'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EDA, EDI, UVEK, VBS',
+			'fr' => 'DFAE, DFI, DFE, DDPS',
+			'it' => 'DFAE, DFI, DFE, DDPS'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, EVD, VBS, EDI',
+			'fr' => 'DFAE, DFE, DDPS, DFI',
+			'it' => 'DFAE, DFE, DDPS, DFI'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Schweizer Staatsoberhaupt ist der Bundespräsident. Diese Aussage ist',
+	'fr' => 'Le chef de l\'Etat suisse est le président de la Confédération. Cette affirmation est',
+	'it' => 'A capo della Svizzera c?è il presidente della confederazione. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+		'correct' => 'on'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Hauptvorteile des Föderalismus sind der intensive (Standort-)Wettbewerb  der Kantone und der geringere Verwaltungsaufwand. Diese Aussage ist',
+	'fr' => 'Les avantages principaux du fédéralisme sont la concurrence intense entre les différents cantons et des charges administratives plus basses. Cette affirmation est',
+	'it' => 'I vantaggi principali del federalismo sono la forte concorreza (di luogo) dei cantoni e la ridotta burocrazia. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn ein Stimmbürger bei Nationalratswahlen eine eigene Liste mit Kandidatennamen aus unterschiedlichen Parteien zusammenstellt, nennt man dies',
+	'fr' => 'Le procédé utilisé par le citoyen qui compose sa propre liste de candidats de partis différents pour l\'élection des conseillers nationaux s\'appelle',
+	'it' => 'A capo della Svizzera c?è il presidente della confederazione. Giusto o falso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kumulieren',
+			'fr' => 'le cumul',
+			'it' => 'Cumulare'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Panaschieren',
+			'fr' => 'le panachage',
+			'it' => 'Panachage'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Multiplizieren',
+			'fr' => 'la multiplication',
+			'it' => 'Multiplicare'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Integrieren',
+			'fr' => 'l\'intégration',
+			'it' => 'Integrare'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wann braucht es KEIN Volks- und Ständemehr?',
+	'fr' => 'Quand une majorité du peuple et des Etats n\'est-elle PAS requise?',
+	'it' => 'Quando non è necessaria la maggioranza degli elettori e quella degli stati?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bei Verfassungsänderungen',
+			'fr' => 'modifications constitutionnelles',
+			'it' => 'Cambiamenti della costituzione'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bei obligatorischen Referenden',
+			'fr' => 'référendums obligatoires',
+			'it' => 'Nei referendum obbligatori'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Beim Beitritt zu internatinalen Organisationen',
+			'fr' => 'adhésion à des organisations internationales',
+			'it' => 'Per l\'aderenza ad organizzazioni internazionali'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bei Gesetzesänderungen',
+			'fr' => 'modifications de lois',
+			'it' => 'Per cambiamenti di leggi'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Referenden werden oft als "Motor der Politik" bezeichnet. Diese Aussage ist',
+	'fr' => 'Les référendums sont souvent qualifiés de « moteurs de la politique ». Cette affirmation est',
+	'it' => 'I referendum vengono chiamati spesso il ?motore della politica?. 
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist gemäss ihrer Wählerstärke auf Bundesebene die grösste?',
+	'fr' => 'Lequel de ces partis est le plus grand au niveau fédéral en termes d\'électeurs?',
+	'it' => 'Quale partito è secondo la loro forza elettorale a livello federale la più forte? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'SVP',
+			'fr' => 'UDC',
+			'it' => 'UDC'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => 'PSS',
+			'it' => 'PS'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => 'PDC',
+			'it' => 'PPD'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'FDP',
+			'fr' => 'PLR',
+			'it' => 'PLR'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist die älteste der Schweiz?',
+	'fr' => 'Lequel de ces partis est le plus ancien de la Suisse?',
+	'it' => 'Quale partito è secondo la loro forza elettorale a livello federale la più forte? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'SVP',
+			'fr' => 'UDC',
+			'it' => 'UDC'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => 'PSS',
+			'it' => 'PS'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => 'PDC',
+			'it' => 'PPD'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'FDP',
+			'fr' => 'PLR',
+			'it' => 'PLR'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist auf Bundesebene die jüngste?',
+	'fr' => 'Lequel de ces partis est le plus jeune au niveau fédéral?',
+	'it' => 'Quale partito a livello federale è il più giovane? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'GLP',
+			'fr' => 'PVL',
+			'it' => 'PES'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => 'PSS',
+			'it' => 'PS'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => 'PDC',
+			'it' => 'PPB'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'BDP',
+			'fr' => 'PBD',
+			'it' => 'PBD'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche dieser Nationen hat KEIN Vetorecht im UN-Sicherheitsrat?',
+	'fr' => 'Laquelle de ces nations n\'a PAS le droit de veto au Conseil de sécurité de l\'ONU?',
+	'it' => 'Quale di queste nazioni NON ha un diritto di veto nel consiglio di sicurezza dell?\'UN? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Frankreich',
+			'fr' => 'la France',
+			'it' => 'Francia'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Grossbritannien',
+			'fr' => 'la Grande-Bretagne',
+			'it' => 'Inghilterra'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Deutschland',
+			'fr' => 'l\'Allemagne',
+			'it' => 'Germania'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'China',
+			'fr' => 'la Chine',
+			'it' => 'Cina'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welches ist eine Sonderorganisation der UNO?',
+	'fr' => '@',
+	'it' => 'Quale delle seguenti organizzazzioni è una organizzazione specifica dell\' UNO?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'UNICEF',
+			'fr' => '@',
+			'it' => 'UNICEF'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'UNESCO',
+			'fr' => '@',
+			'it' => 'UNESCO'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UNHCR',
+			'fr' => '@',
+			'it' => 'UNHCR'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'UNEP',
+			'fr' => '@',
+			'it' => 'UNEP'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '@',
+	'fr' => 'Le Conseil des Etats est la Chambre haute au niveau fédéral ; les parlementaires y représentent en première ligne les intérêts de leurs cantons. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Il Consiglio di Stato è la ?camera piccola? a livello federale. Lì i parlamentari perseguono in prima linea gli interessi del proprio cantone. Giusto o falso? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);

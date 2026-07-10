@@ -1,0 +1,754 @@
+
+$question = array(
+	'de' => 'Ab wann ist eine Aktiengesellschaft handlungsfähig?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wenn die Aktiengesellschaft im Handelsregister eingetragen ist.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn das Kapital von Fr. 100\'000.- einbezahlt worden ist.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wenn die Statuten der Aktiengesellschaft geschrieben sind.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn der Präsident gewählt wurde.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wie hoch muss der jährliche Umsatz eines kaufmännisch geführten Einzelunternehmens sein, damit es sich in das Handelsregister eintragen muss?',
+	'fr' => '@',
+	'it' => 'A quale somma deve ammontare il giro d\'affari di un\'impresa individuale perchè debba registrarsi nel registro di commercio?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Fr. 50\'000.-',
+			'fr' => '@',
+			'it' => '50\'000.-'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Fr. 100\'000.-',
+			'fr' => '@',
+			'it' => '100\'000.-'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Fr. 20\'000.-',
+			'fr' => '@',
+			'it' => '20\'000.-'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fr. 150\'000.-',
+			'fr' => '@',
+			'it' => '150\'000.-'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Welches Medium müssten die Unternehmen täglich lesen, damit sie über die rechtlichen Veränderungen in der Unternehmenswelt orientiert sind?',
+	'fr' => '@',
+	'it' => 'Quale giornale devono leggere le imprese regolarmente per rimanere informati sui cambiamenti del mondo commerciale che li circonda?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'das Amtsblatt',
+			'fr' => '@',
+			'it' => 'il gazzettino ufficiale'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'den kantonalen Schuldenregisterauszug',
+			'fr' => '@',
+			'it' => 'il registro cantonale delle persecuzioni'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die schweizerische Wirtschaftszeitung',
+			'fr' => '@',
+			'it' => 'il giornale commerciale svizzero'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'das schweizerische Handelsamtsblatt',
+			'fr' => '@',
+			'it' => 'la gazzetta della camera di commercio svizzera'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wer haftet bei der Aktiengesellschaft für die Gesellschaftsschulden?',
+	'fr' => '@',
+	'it' => 'Chi risponde in una società anonima per i debiti della società?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Aktionäre',
+			'fr' => '@',
+			'it' => 'gli azionisti'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'das Aktienkapital',
+			'fr' => '@',
+			'it' => 'solo il patrimonio sociale'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'der Verwaltungsrat',
+			'fr' => '@',
+			'it' => 'il consiglio d\'amministrazione'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Revisionsstelle',
+			'fr' => '@',
+			'it' => 'l\'ufficio di revisione'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Für Gesellschaftsschulden der Genossenschaft haftet nur das Genossenschaftsvermögen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Per i debiti della società cooperativa risponde solamente il capitale della società.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Livia ist der Meinung, dass die Anzahl Personen in einer Genossenschaft begrenzt ist. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Livia è dell\'opinione che il numero dei societari di una cooperativa è limitata.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Denise will sich selbständig machen und gründet eine AG. Dorothea ist der Meinung, es brauche mindestens 2 Personen dazu und sie würde sich als weitere Aktionärin zur Verfügung stellen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Karin vuole mettersi in proprio e fonda una società anonima. Nicola è dell\'opinione che ci vogliono almenno due persone per farlo.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Genossenschafter, die zusammen mindestens 10 % des Anteilscheinkapitals vertreten, können eine ordentliche Revision der Jahresrechnung durch eine Revisionsstelle verlangen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Societari di una cooperativa che insieme possiedono almeno il 10% del capitale cooperativo possono richiedere una revisione ordinaria del conteggio annuale tramite un?ufficio di revisione.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Nur diejenigen Gesellschafter der GmbH, welche mehr als 30 % des Stammkapitals halten, können die Geschäftsführung ausüben. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Solamente i societari in una società a garanzia limitata che possiedono più del 30% del capitale possono dirigere la società.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Jeder Gesellschafter der GmbH muss mindestens mit einem Stammanteil an der Gesellschaft beteiligt sein, sonst kann er kein Gesellschafter sein. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Ogni societario di una società a garanzia limitata deve partecipare alla società con almeno una quota sociale, altrimenti non può essere societario.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Was haben AG und Genossenschaft gemeinsam?',
+	'fr' => '@',
+	'it' => 'osa hanno in comune società cooperativa e società anonima?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zur Gründung braucht es ein Mindestkapital.',
+			'fr' => '@',
+			'it' => 'Per la fondazione ci vuole un capitele minimo.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Beide erlangen das Recht der Persönlichkeit erst mit dem Eintrag in das Handelsregister.',
+			'fr' => '@',
+			'it' => 'Ambedue costituiscono la loro personalità con la registrazione nel registro di commercio'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Beide sind juristische Personen.',
+			'fr' => '@',
+			'it' => 'Ambedue sono persone giuridiche.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Beide geben Aktien aus.',
+			'fr' => '@',
+			'it' => 'Ambedue rilasciano azioni.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wie entsteht die Kollektivgesellschaft?',
+	'fr' => '@',
+	'it' => 'Come si forma una società collettiva?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Durch Abschluss eines Gesellschaftsvertrages',
+			'fr' => '@',
+			'it' => 'Tramite un contratto di società. (2 o più persone)'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Durch Eintragung in das Handelsregister',
+			'fr' => '@',
+			'it' => 'Tramite registrazione nel registro commerciale.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Durch Eintragung ins Schweizerische Handelsamtsblatt',
+			'fr' => '@',
+			'it' => 'Tramite registrazione nella Gazzetta della Camera di Commercio Svizzera.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Es braucht keine besondere Form für die Entstehung.',
+			'fr' => '@',
+			'it' => 'Non è necessaria nessuna forma particolare.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wer kann Kollektivgesellschafter werden?',
+	'fr' => '@',
+	'it' => 'Chi può diventare socio in una società colletiva?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'juristische Personen',
+			'fr' => '@',
+			'it' => 'Chiunque'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'mündige Personen',
+			'fr' => '@',
+			'it' => 'Solo persone maggiorenni'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'juristische und natürliche Personen',
+			'fr' => '@',
+			'it' => 'Solo persone naturali con la facoltà dell\'esercicio dei diritti civili'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'natürliche Personen',
+			'fr' => '@',
+			'it' => 'Persone giuridiche e naturali con la facoltà dell\'esercicio dei diritti civili'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Welches sind die Organe einer Aktiengesellschaft?',
+	'fr' => '@',
+	'it' => 'Quale sono gli organi di una società anonima?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kommission, Revisionstelle und Kader',
+			'fr' => '@',
+			'it' => 'L\'assemblea generale, Il direttivo della società, l\'ufficio di revisione'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Revisionsstelle, Verwaltungsrat und Generalversammlung',
+			'fr' => '@',
+			'it' => 'L\'ufficio di revisione, il consiglio d\'amministrazione e l\'assemblea generale'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Revisionsstelle, CEO und Kader',
+			'fr' => '@',
+			'it' => 'Il direttivo, l\'assemlea generale e il consiglio d\'amministrazione'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Generalversammlung und CEO',
+			'fr' => '@',
+			'it' => 'L\'assemblea generale, la revisione interna e il direttivo'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wie viel Prozent des Jahresgewinnes muss die Aktiengesellschaft so lange der allgemeinen Reserve zuweisen, bis diese 20 % des einbezahlten Aktienkapitals erreicht?',
+	'fr' => '@',
+	'it' => 'Quanti  % del guadagno annuale devono essere rimessi nelle riserve generali di una società anonima fino a quando questa arriva al 20% del capitale azionario immesso?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '10%',
+			'fr' => '@',
+			'it' => '10%'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2%',
+			'fr' => '@',
+			'it' => '2%'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '15%',
+			'fr' => '@',
+			'it' => '15%'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '5%',
+			'fr' => '@',
+			'it' => '5%'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Worin besteht die Pflicht des Aktionärs?',
+	'fr' => '@',
+	'it' => 'In cosa consiste il dovere dell\'azionista?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'im Liberieren (= Einzahlen) des Aktienkapitals',
+			'fr' => '@',
+			'it' => 'Nel liberare (= pagare) il capitale azionario'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'in der Treuepflicht gegenüber der AG',
+			'fr' => '@',
+			'it' => 'Nella fedeltà verso la società'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'in der Sorgfaltspflicht an der GV',
+			'fr' => '@',
+			'it' => 'Nel controllare che gli affari della società siano legali'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Er hat keine Pflicht.',
+			'fr' => '@',
+			'it' => 'Non ha nessun dovere verso la società'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Der Eintrag ins Handelsregister hat u.a. folgende Rechtswirkungen: Firmenschutz, Betreibung auf Konkurs, Buchführungspflicht. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'La registrazione nel registro commerciale ha le seguenti conseguenze legali: protezione dell\'impresa, perseguibilità per concorso, obbligo alla contabilità e di conservazione dei documenti, pubblicizzazione dell\'impresa, tassabilità dell\'impresa.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Die einfache Gesellschaft ist die vertragsmässige Verbindung von zwei oder mehreren Personen zur Erreichung eines gemeinsamen Zweckes mit gemeinsamen Kräften oder Mitteln. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'La società semplice è un contratto col quale due o più persone si riuniscono per conseguire con forze e mezzi comuni uno scopo comune.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Peter meint, dass Stiftungen immer im Handelsregister eingetragen sind. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Pietro è dell\'opinione che anche una fondazione deve registrarsi nel registro di commercio.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Die Führungskompetenz einer Aktiengesellschaft besitzt der Verwaltungsrat. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'La direzione principale e le direttive finali sono nella competenza del consiglio d\'amministrazione e non può essere delegata o revocata.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Die Inhaberaktien lauten immer auf den Namen des Aktionärs. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Le azioni sono sempre proviste col nome dell\'azionista.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Malermeister Ueli betreibt ein Einzelunternehmen. Er schuldet Alex aus einer Wette noch Fr. 10\'000.-. Ueli kann diesen Betrag jedoch nicht aufbringen. Alex meint, Ueli müsse wahrscheinlich sein Geschäft verkaufen, um die Privatschulden zu tilgen. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'L\'imbianchino Rossi ha un\'impresa individuale. Deve ancora ad Alex per una scommessa CHF 100\'000.?. Alex è dell\'avviso che Rossi risponde anche col suo capitale privato ai debiti.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Wie viele Personen braucht es für die Gründung einer GmbH?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'mindestens 5 Personen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'mindestens 1 natürliche oder juristische Person',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '5 Personen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2 Personen und 1 Notar',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);
+
+$question = array(
+	'de' => 'Der Eintrag ins Handelsregister hat u.a. folgende Rechtswirkungen: Firmenschutz, Betreibung auf Konkurs, Buchführungspflicht. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'La registrazione nel registro commerciale ha le seguenti conseguenze legali: protezione dell\'impresa, perseguibilità per concorso, obbligo alla contabilità e di conservazione dei documenti, pubblicizzazione dell\'impresa, tassabilità dell\'impresa.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][11]);

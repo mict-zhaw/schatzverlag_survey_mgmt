@@ -1,0 +1,2636 @@
+$question = array(
+	'de' => 'Konkordanzdemokratie heisst, dass alle führenden Parteien (von links bis rechts) in einer Regierung vertreten sind. Dies im Unterschied zur Konkurrenzdemokratie. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche der folgenden Eigenschaften gehört NICHT zu den unverzichtbaren Kriterien eines Staates?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Territorium',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gesetzgebung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Souveränität',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Armee',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter "Souveränität" verstehen wir den Willen eines Staates zur Einheit, Unabhängigkeit und Freiheit. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Souveränität gegen Innen bedeutet, im Besitz der Staatsgewalt zu sein, d.h. zu bestimmen, was gilt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Souveränität gegen Innen bedeutet, dass ein Staat mit andern Staaten auf gleichberechtigter Ebene verhandeln, Verträge abschliessen und über Krieg oder Frieden entscheiden kann. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn die Staatsgewalt von einer gewählten Gruppe ausgeübt wird, sprechen wir  ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'von einer Diktatur',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'von einer Monarchie',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'vom Parlament',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'von einer Anarchie',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Demokratie bedeutet, dass die Staatsgewalt beim Volk liegt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Gewaltentrennung bedeutet, dass die Staatsgewalt in eine Exekutive, Legislative und Gesetzgebung unterteilt wird. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Gesetze erlassen" ist Aufgabe der',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Gesetze anwenden" ist Aufgabe der',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => '"Recht sprechen" ist Aufgabe der',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Legislative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Exekutive',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Judikative',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alternative',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Gemeinderat oder Stadtrat erfüllt auf Gemeindeebene die Funktion der Exekutive. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In modernen Staaten ist die Rechtsgebung wie folgt aufgebaut (Reihenfolge vom Allgemeinen zum Speziellen):',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gesetz, Verordnung, Verfassung, Reglement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Reglement, Gesetz, Verordnung, Verfassung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verfassung, Gesetz, Verordnung, Reglement',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Verfassung, Gesetz, Reglement, Verordnung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn wir die Rechte und Pflichten der Bürgerinnen und Bürger in einem Staat erfahren wollen, werfen wir einen Blick in ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Verordnungen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Gesetze',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Verfassung',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Reglemente',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Übernimmt der Stimmbürger legislative Aufgaben in grösserer Zahl, sprechen wir von einer direkten Demokratie. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wieviel Ständeräte dürfen in den Halbkantonen OW, NW, BS, BL, AI und AR maximal gewählt werden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '4',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In der Schweiz werden Gesetze auf Bundesebene von der Vereinigten Bundesversammlung verabschiedet. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Auf allen Ebenen haben wir in der Schweiz Berufsparlamente. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Aus wieviel Mitgliedern besteht der Schweizer Bundesrat?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '3',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '7',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '9',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '12',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'In welchem Land herrscht Konkordanzdemokratie?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'USA',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'D',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'F',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'CH',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Bund darf nur Aufgaben übernehmen, die ihm ausdrücklich in der Bundesverfassung übertragen sind. Alle anderen staatlichen Aufgaben werden von den Kantonen geregelt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Alle Schweizerinnen und Schweizer ab 20 Jahre haben das aktive und passive Wahlrecht. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter "passivem Wahlrecht" wird das Recht "gewählt zu werden" verstanden. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wer wählen darf ist auch stimmberechtigt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wann ist die Schweiz der UNO beigetreten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1945',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '1968',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '2002',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2005',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Zu den Hauptaufgaben der UN gehören die Sicherung des Weltfriedens, der Schutz der Menschrechte und die Beachtung des Völkerrechts. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Schweizer Post ist im Besitz des Bundes. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die meisten Elektrizitätswerke sind im Besitz des Bundes. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Schweizerischen Bundesbahnen (SBB) gehören dem Bund. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei einer der folgenden Personen handelt es sich NICHT um einen Bundesrat bzw. einer Bundesrätin. Bei welcher?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Didier Burkhalter',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Simonetta Sommaruga',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Christoph Blocher',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Bundesräte ist der amtsjüngste?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Doris Leuthard',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Simonetta Sommaruga',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Didier Burkhalter',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei welcher der folgenden Persönlichkeiten handelt es sich um eine Bundesrätin?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Corina Casanova',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Doris Leuthard',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Corine Mauch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Christine Goll',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei welchem der folgenden Politiker handelt es sich um einen Bundesrat?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Filippo Leutenegger',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ueli Maurer',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Christian Levrat',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fulvio Pelli',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Didier Burkhalter ist Vorsteher des folgenden Departements:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Micheline Calmy-Rey ist Vorsteherin des folgenden Departements:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössisches Departement des Innern',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössisches Finanzdepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössisches Departement für auswärtige Angelegenheiten',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Ueli Maurer steht folgendem Departement vor:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'VBS, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössisches Volkswirtschaftsdepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UVEK, Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EJPD, Eidgenössisches Justiz- und Polizeidepartement',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Motion: Der Bundesrat erhält von den eidgenössischen Räten den Auftrag ein Gesetz auszuarbeiten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Bei einem Gegenentwurf des Parlaments zu einem Initiativtext werden dem Volk drei Fragen auf dem Stimmzettel vorgelegt:
+1.) Initiativtext, 2.) Gegenentwurf, 3.) Stichfrage, welcher Vorlage den Vorrang zu geben ist, wenn Initiativtext und Gegenentwurf angenommen werden.
+Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Parlament kann dem Volk einem Gegenentwurf zu einer Volksinitiative unterbreiten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Eine Änderung unserer Bundesverfassung (BV) kann über eine Volksinitiative und über ein obligatorisches Referendum erreicht werden. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Konkurrenzdemokratie: Eine Partei allein oder mehrere Parteien zusammen bilden eine Koalition und wollen damit die Mehrheit im Parlament erreichen mit dem Ziel, die Regierung zu stellen. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wer erlässt in einem Kanton sicher keine Gesetze?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Regierungsrat',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Kantonsrat',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der grosse Rat',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Landsgemeinde',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Regierungsrat heisst in einigen Kantonen Staatsrat. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Ein Vermittler oder eine Friedensrichterin erfüllen die judikative Funktion auf Kantonsebene. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Unterschied zwischen der direkten und der parlamentarischen Demokratie besteht darin, dass die Souveränität entweder beim Volk oder beim Parlament liegt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Kantone stellt nur je einen National- und Ständerat?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Glarus',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Genf',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Graubünden',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sankt Gallen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Der Ständerat ist die kleine Kammer auf Bundesebene, d.h. diese Parlamentarier vertreten in erster Linie die Interessen ihrer Kantone. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher Funktionsträger wird NICHT von der Vereinigten Bundesversammlung gewählt?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bundeskanzler',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bundesrichter',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bundesrat',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bundesweibel',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Alle Gesetzgebungsvorhaben auf  Bundesebene werden in beiden Kammern behandelt und müssen von beiden Kammern angenommen werden. Im sogenannten Differenzbereinigungsverfahren werden allenfalls unterschiedliche Beschlüsse zu einem Konsens geführt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die folgenden Bundesräte führen 2011 die anschliessend aufgezählten Departemente: Calmy-Rey, Burkhalter, Leuthard, Maurer.',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDA, EDI, EVD, EFD',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EDA, UVEK, EJPD, VBS',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EDA, EDI, UVEK, VBS',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, EVD, VBS, EDI',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Schweizer Staatsoberhaupt ist der Bundespräsident. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Hauptvorteile des Föderalismus sind der intensive (Standort-)Wettbewerb  der Kantone und der geringere Verwaltungsaufwand. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wenn ein Stimmbürger bei Nationalratswahlen eine eigene Liste mit Kandidatennamen aus unterschiedlichen Parteien zusammenstellt, nennt man dies',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kumulieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Panaschieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Multiplizieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Integrieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Wann braucht es KEIN Volks- und Ständemehr?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bei Verfassungsänderungen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bei obligatorischen Referenden',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Beim Beitritt zu internatinalen Organisationen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bei Gesetzesänderungen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Referenden werden oft als "Motor der Politik" bezeichnet. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist gemäss ihrer Wählerstärke auf Bundesebene die grösste?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'SVP',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'FDP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist die älteste der Schweiz?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'SVP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'FDP',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Partei ist auf Bundesebene die jüngste?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'GLP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'SP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CVP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'BDP',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche dieser Nationen hat KEIN Vetorecht im UN-Sicherheitsrat?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Frankreich',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Grossbritannien',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Deutschland',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'China',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Welches ist eine Sonderorganisation der UNO?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'UNICEF',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'UNESCO',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'UNHCR',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'UNEP',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Sicherheit der Bevölkerung und des Landes ist die wichtigste Aufgabe des Bundes. Einzig der Bund setzt sich dafür ein. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Schweiz beteiligt sich an den sicherheitspolitischen Massnahmen der Organisation für Sicherheit und Zusammenarbeit (OSZE). Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Eine der folgenden Grössen ist NICHT Instrument der Schweizer Sicherheitspolitik. Welche?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Armee',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Aussenpolitik',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Informatik und EDV',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Staatsschutz und Polizei',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'In Krisenlagen besteht die Gefahr, dass lebenswichtige Güter knapp werden. Welches Instrument der Schweizer Sicherheitspolitik versucht dies zu verhindern?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Armee',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wirtschaftspolitik',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wirtschaftliche Landesversorgung',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bevölkerungs- und Staatsschutz',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Wer hat den Auftrag, Bedrohungen, z.B. durch Terrorismus, frühzeitig zu erkennen und zu verhindern?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Armee',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Staatsschutz',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Aussenpolitik',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bevölkerungsschutz',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Mit ihrer Wirtschaftspolitik setzt sich die Schweiz für den freien Welthandel ein, um die Unterschiede zwischen Arm und Reich weltweit zu verkleinern. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Welches ist KEIN Teilauftrag der Schweizer Armee?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Raumsicherung und Verteidigung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Internationale Friedenssicherung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bewältigung von Naturkatastrophen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hilfsdienst bei sportlichen Grossanlässen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Jeder Schweizer ist verpflichtet, Militärdienst zu leisten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Schweiz hat eine Berufsarmee. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Schweiz hat eine Milizarmee. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Militärdiensttaugliche, die den Militärdienst nicht mit ihrem Gewissen vereinbaren können, leisten einen Einsatz',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'in der Armee.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'im Zivilschutz.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'im Zivildienst.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'im Landdienst.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Schweizer Militärdienstuntaugliche leisten in der Regel einen Einsatz',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'in der Armee.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'im Zivildienst.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'im Zivilschutz.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'im Landdienst.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Für Schweizerinnen ist der Militärdienst wie auch der Dienst im Zivilschutz freiwillig. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Frauen stehen in der Armee dieselben Möglichkeiten offen wie den Männern, d.h. sie können jede Funktion und jeden Dienstgrad übernehmen. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Ein "Durchdiener" leistet den grossen Teil seiner Militärdienstpflicht "an einem Stück" und hat deshalb nur noch wenige Wiederholungskurse zu absolvieren. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Durchdiener können sich ab 21 Jahren ganz ihrer Ausbildung oder dem Beruf widmen, d.h. sie haben keinen Militärdienst mehr zu leisten. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Der Vorteil einer Kaderausbildung in der Armee besteht im frühen Aneignen von Führungserfahrung. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Risiko wird definiert als das Produkt von Eintretenswahrscheinlichkeit multipliziert mit:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Auswirkung einer Gefahr oder Bedrohung',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dringlichkeit einer Gefahr oder Bedrohung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Angst vor einer Gefahr oder Bedrohung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wahrscheinlichkeit einer Gefahr oder Bedrohung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche der folgenden Gefahren wird als die wahrscheinlichste eingeschätzt:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Unruhen im Landesinnern',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Naturkatastrophen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Militärische Auslandskonflikte',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Terrorangriffe',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Schweiz engagiert sich für Sicherheit und Frieden auch im Ausland, aber unter Wahrung ihrer',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Souveränität',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bonität',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kredibilität',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Neutralität',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Was muss von der Armee im Rahmen der Raumsicherung NICHT geschützt werden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Landesgrenze',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Stadtzentren',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verkehrsachsen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Luftraum',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Welches ist der Hauptvorteil von Armeeeinsätzen bei Naturkatastrophen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Schnelle Verfügbarkeit',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Hohe Professionalität',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Niedrige Kosten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Milizsystem',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);
+
+$question = array(
+	'de' => 'Das Hauptargument der Befürworter von Armee-Einsätzen im Ausland zur Friedenssicherung lautet: "Eine friedlichere Welt kommt auch der Schweiz zugute." Diese Aussage ist:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][2]);

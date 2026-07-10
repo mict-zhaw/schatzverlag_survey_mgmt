@@ -1,0 +1,874 @@
+
+$question = array(
+	'de' => 'Die schweizerische Rechtsordnung besteht aus vier Hauptgruppen: dem Obligationenrecht, dem Strafrecht, den Völkerrechtsbestimmungen mit der UNO und dem Prozessrecht.',
+	'fr' => 'L\'ordre juridique suisse est composé de quatre groupes principaux: le droit des obligations, le doit pénal, le droit international public de l\'ONU et le droit de procédure',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Beim wem liegt im Strafprozess die Beweislast?',
+	'fr' => 'Qui a le fardeau de la preuve dans une procédure pénale?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zeugen',
+			'fr' => 'l\'accusation',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Staat',
+			'fr' => 'l\'Etat',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Anwalt',
+			'fr' => 'l\'avocat',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ankläger',
+			'fr' => 'le témoin',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Die Anstandsfibel "Knigge" umfasst eine altrechtliche Sammlung von Verhaltensregeln in schriftlicher Form, welche rechtlich durchsetzbar sind. Richtig oder falsch?',
+	'fr' => 'Les règles de la bienséance, dont certaines sont très anciennes, sont impératives lorsqu\'elles sont formulées par écrit.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Bei welchem Beispiel spricht man von zwingendem Recht?',
+	'fr' => 'Dans quel exemple parle-t-on de droit impératif?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Rechnungen sind innert 10 Tagen zu bezahlen.',
+			'fr' => 'les factures sont à payer dans les 10 jours',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Alle Personen, d.h. Frauen und Männer müssen Militärdienst leisten.',
+			'fr' => 'toute personne, c\'est à dire hommes et femmes, doit effectuer son service militaire',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vertragliche Abmachungen müssen immer schriftlich abgeschlossen werden.',
+			'fr' => 'les conventions contractuelles doivent toujours être faites par écrit',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Vermieter muss dem Mieter mit einem amtlichen Formular kündigen.',
+			'fr' => 'le bailleur doit résilier le contrat du locataire au moyen du formulaire officiel',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Die Arbeit mit den Gesetzen hat das Ziel, einen konkreten Sachverhalt einem gesetzlichen Tatbestand unterzuordnen und daraus eine Rechtsfolge zu ermitteln, wobei die Auswirkung dieser Rechtsfolge Sache des Gerichtes ist.',
+	'fr' => 'Le travail du juge a pour but de mettre un état de fait concret en rapport avec un état de fait abstrait contenu dans la loi et d\'en déduire une conséquence juridique. Les effets concrets de cette conséquence juridique sont de la compétence du juge.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Im Zivilprozess unterscheidet man zwischen Offizialdelikt und Antragsdelikt. Richtig oder falsch?',
+	'fr' => 'Dans la procédure civile on différencie entre les délits poursuivis d\'office et les délits poursuivis sur plainte',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welcher Sachverhalt gehört ins öffentliche Recht?',
+	'fr' => 'Quel état de fait appartient au droit public?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kaufvertrag',
+			'fr' => 'Celui qui, intentionnellement, cause un dommage à  autrui est tenu de le réparer.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Betreibung',
+			'fr' => 'Le débiteur doit être mis en poursuite à   son domicile.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vereinsgründung',
+			'fr' => 'L\'assemblée générale est le pouvoir suprême de l\'association',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Aktienkauf',
+			'fr' => 'Le capital-actions d\'une SA doit être au moins 100\'000 francs',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welchem Teil des ZGB ist folgende Aussage zuzuorden: Wer Eigentümer einer Sache ist, kann in den Schranken der Rechtsordnung über sie nach seinem Belieben verfügen.',
+	'fr' => 'A quelle partie du CC attribue-t-on l\'affirmation suivante: "Le propriétaire d\'une chose a le droit d\'en disposer librement, dans les limites de la loi."',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Dem 2. Teil - Familienrecht',
+			'fr' => 'au livre deuxième: droit de la famille',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dem 4. Teil - Sachenrecht',
+			'fr' => 'au livre quatrième: des droits réels',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Dem 1. Teil - Personenrecht',
+			'fr' => 'au livre premier: droit des personnes',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Dem 3. Teil - Erbrecht',
+			'fr' => 'au livre troisième: des successions',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welcher Rechtsvorgang gehört ins private Recht?',
+	'fr' => 'Quel acte juridique appartient au droit privé?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sie heiraten.',
+			'fr' => 'Vous vous mariez.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie werden wegen Falschparkierens gebüsst.',
+			'fr' => 'Vous recevez une amende pour un parcage interdit.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Sie füllen die Steuererklärung aus.',
+			'fr' => 'Vous remplissez votre déclaration d\'impôt.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sie reichen Klage auf Schadenersatz beim Kreisgericht ein.',
+			'fr' => 'Vous introduisez une action en dommage-intérêts auprès du tribunal d\'arrondissement.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Was ist ein Offizialdelikt?',
+	'fr' => 'Qu\'est-ce qu\'un délit poursuivi d\'office?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Vergehen, das man bei der Polizei melden muss.',
+			'fr' => 'un délit qu\'il faut annoncer à la police',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Vergehen, das von vielen Personen begangen wird.',
+			'fr' => 'un délit commis par plusieurs personnes',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bei schweren Delikten wird der Staat von sich aus tätig und leitet einen entsprechenden Prozess ein.',
+			'fr' => 'pour un délit grave, l\'État intervient spontanément et entâme les procédures incidentes',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Vergehen, bei dem eine polizeiliche Untersuchung manchmal gefordert werden muss.',
+			'fr' => 'un délit où il faut explicitement exiger une enquête policière',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Bezeichnen Sie die juristische Person nach OR.',
+	'fr' => 'Identifiez la personne morale selon le CO.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Notar',
+			'fr' => 'notaire',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gerichtspräsident',
+			'fr' => 'Président de tribunal',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Aktiengesellschaft',
+			'fr' => 'société anonyme',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Rechtsanwalt',
+			'fr' => 'avocat',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Bei Eintritt ins Gymnasium mit 16 Jahren bin ich:',
+	'fr' => 'En entrant au gymnase à 16 ans:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'testamentfähig',
+			'fr' => 'je suis capable de faire un testament',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'beschränkt handlungsfähig',
+			'fr' => 'j\'ai partiellement l\'exercice des droits civils',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'mündig',
+			'fr' => 'je suis majeur',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'nicht urteilsfähig',
+			'fr' => 'je suis incapable de discernement',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welche Sicherheiten können im Bedarfsfall bei einem Vertragsabschluss verlangt werden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'mündliche Zusage',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Bürgschaft',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Leihgabe',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Beteiligungspapier',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'In welchem Fall spricht man von ergänzendem (d.h. dispositivem) Recht?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Arbeitgeber gewährt dem Arbeitnehmer 5 Tage mehr Ferien als die gesetzlichen 4 Wochen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Arbeitgeber zahlt eine Reparatur für den Arbeitnehmer.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Es müssen unentgeltlich Überstunden geleistet werden.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Es gibt kein dispositives Recht.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Was versteht man unter Gewohnheitsrecht?',
+	'fr' => 'Qu\'entend-on par droit coutumier?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zusatzparagraphen im Gesetz',
+			'fr' => 'des paragraphes supplémentaires dans la loi',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'mündliche Vereinbarungen',
+			'fr' => 'des conventions écrites',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Regeln, die sich mit der Zeit entwickelt und dadurch Geltung erreicht haben.',
+			'fr' => 'des règles qui se déveleoppent au fil du temps et obtiennent ainsi une validité',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'erzwingbare Gesetze für den Notfall',
+			'fr' => 'des lois imposables en cas de nécessité',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Steht ein Gesetzesartikel im Widerspruch zu einem Verfassungsartikel, so wird der Gesetzesartikel nicht angewandt. Richtig oder falsch?',
+	'fr' => 'Si un article de loi contredit un article de la Constitution, cet article de loi n\'est pas applicable. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig ',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Um welchen Prozess handelt es sich bei einem Rekurs gegen eine Steuerveranlagung?',
+	'fr' => 'Quel genre de procédure utilise-t-on dans le cas d\'un recours contre un avis de taxation?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Um einen politischen Prozess.',
+			'fr' => 'une procédure politique',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Um einen Strafprozess.',
+			'fr' => 'une procédure pénale',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Um einen Verwaltungsprozess.',
+			'fr' => 'une procédure adminsitrative',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Um einen Zivilprozess.',
+			'fr' => 'une procédure civile',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welches Prinzip ist ein Rechtsgrundsatz nach ZGB?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Beweisregel besagt, dass derjenige das Vorhandensein einer falschen Tatsache zu beweisen hat, der aus ihr Rechte ableitet.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Paretoprinzip besagt, dass 80 % der Ergebnisse in 20 % der Gesamtzeit eines Projekts erreicht werden, wobei die verbleibenden 20 % der Ergebnisse die meiste Arbeit verursachen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wer bei der Aufmerksamkeit, wie sich nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '-',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welche Gesellschaft gilt als Kapitalgesellschaft?',
+	'fr' => 'Quelle société est dite société de capitaux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kollektivgesellschaft',
+			'fr' => 'société en nom collectif',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Genossenschaft',
+			'fr' => 'société anonyme',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Einfache Gesellschaft',
+			'fr' => 'société simple',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kommanditgesellschaft',
+			'fr' => 'société en commandite',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Welche Gesellschaft gilt als Personengesellschaft?',
+	'fr' => 'Quelle société est une société de personnes?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gesellschaft mit beschränkter Haftung',
+			'fr' => 'société à  responsabilité limitée',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Einzelunternehmen',
+			'fr' => 'entreprise individuelle',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kollektivgesellschaft',
+			'fr' => 'société en nom collectif',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Aktiengesellschaft',
+			'fr' => 'société anonyme',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Die zivilrechtlichen Vorschriften haben meistens zwingenden Charakter. Richtig oder falsch?',
+	'fr' => 'Les dispositions de droit civil sont souvent de genre impératif',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Die 10 FIS-Regeln über das Verhalten auf der Skipiste gehören zum Gewohnheitsrecht. Richtig oder falsch?',
+	'fr' => 'Les 10 règles FIS (Fédération internationale de ski) sur le comportement sur une piste de ski font-elles partie du droit coutumier?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'oui',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'non',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Zwingendes Recht bedeutet, dass solche Normen nicht von den Vertragsparteien abgeändert werden dürfen, ansonsten solche Vereinbarungen nichtig sind. Richtig oder falsch?',
+	'fr' => 'Droit impératif signifie que des normes ne peuvent être modifiées par convention, car de tels arrangements seraient nuls.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Öffentliche Register (z.B. Grunduch)sowie öffentliche Urkunden erbringen den vollen Beweis, solange nicht die Unrichtigkeit ihres Inhaltes nachgewiesen werden kann. Richtig oder falsch?',
+	'fr' => 'Les registres publics (p.ex. le registre foncier) et les actes authentiques sont destinés et propres à prouver un fait tant qu\'une erreur de contenu n\'a pas été démontrée.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'Die Verfassung bildet das Fundament der Gesetzgebung, wobei sie die wichtigsten Gebiete lediglich in den Grundzügen regelt.',
+	'fr' => 'La Constitution est le fondement de la législation. Cependant, elle ne traite les domaines importants que dans les grandes lignes',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);
+
+$question = array(
+	'de' => 'In welcher Situation ist ein Vertrag ungültig?',
+	'fr' => 'Dans quel cas un contrat est-il nul?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'bei mündlichem Abschluss',
+			'fr' => 's\'il est conclu par oral',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'bei schriftlichem Abschluss',
+			'fr' => 's\'il est conclu par écrit',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'bei einem unmöglichen oder widerrechtlichen Inhalt',
+			'fr' => 's\'il a un contenu impossible ou illicite',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'nur bei einem unmöglichen Inhalt',
+			'fr' => 'seulement s\'il a un contenu impossible',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][3]);

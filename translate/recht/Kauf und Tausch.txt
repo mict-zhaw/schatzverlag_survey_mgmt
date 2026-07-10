@@ -1,0 +1,885 @@
+
+$question = array(
+	'de' => 'Geldschulden sind "Bringschulden"? Richtig oder falsch?',
+	'fr' => 'Une dette pécuniaire est-elle payable au domicile du créancier?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Was versteht man unter "Gattungskauf"?',
+	'fr' => 'Qu\'entend-on par vente d\'une chose de genre?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Einen Ehevertrag',
+			'fr' => 'un contrat de mariage',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Kauf von Kleidern ab Lager',
+			'fr' => 'l\'achat d\'habit dans un stock',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kauf eines einmaligen Rennpferdes',
+			'fr' => 'l\'achat d\'un cheval de course unique',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Einen Arbeitsvertrag',
+			'fr' => 'un contrat de travail',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Wie lange hat der Verkäufer die Gewährleistung gemäss OR Art. 219 Abs. 3 für Mängel am Gebäude zu übernehmen?',
+	'fr' => '@',
+	'it' => 'Per quanto tempo un venditore di un\'immobile è tenuto a risarcire i danni scoperti a quest\'ultimo secondo l\'Art. 219, 3 del CO? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1 Jahr',
+			'fr' => '@',
+			'it' => '1 anno '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '5 Jahre',
+			'fr' => '@',
+			'it' => '5 anni'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '20 Jahre',
+			'fr' => '@',
+			'it' => '20 anni'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '12 Jahre',
+			'fr' => '@',
+			'it' => '12 anni '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter "Eigentumsvorbehalt"?',
+	'fr' => 'Qu\'entendez-vous par "réserve de propriété"?',
+	'it' => 'Cosa s?intende per riserva della proprietà? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bei Anzahlung der Kaufsache gehört die Ware dem Käufer.',
+			'fr' => 'un contrat d\'achat moderne',
+			'it' => 'A pagamento di un acconto per la cosa, la cosa passa in proprietà del compratore. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Ware kann nach dem Kauf nicht mehr zurückgegeben werden.',
+			'fr' => 'que l\'acheteur peux emporter la chose immédiatement à la maison',
+			'it' => 'La cosa/merce non può essere restituita dopo la compra. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Ware gehört erst dann dem Käufer, wenn dieser den ganzen Kaufpreis bezahlt hat.',
+			'fr' => 'que le vendeur reste propriétaire de la chose jusqu\'à ce que l\'acheteur ait payé l\'entier du prix',
+			'it' => 'La cosa è del compratore solamente a pagamento totale della cosa. '
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Ware gehört bis zur vollständigen Bezahlung beiden.',
+			'fr' => 'une condition spéciale pour le paiement entre acheteur et vendeur',
+			'it' => 'La cosa appartiene sia al compratore che al venditore fino a pagamento totale effettuato'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Beate möchte sich ihre Traumreise erfüllen und nimmt hierzu einen Kredit bei der Bank X auf. Innerhalb welcher Zeit sollte sie den Kredit nach dem Gesetz zurückbezahlt haben?',
+	'fr' => '@',
+	'it' => 'Maria vuole partire per i Caraibi ed esaudirsi il suo viaggio da sogno; per tanto fà un credito presso la banca X. Entro quale lasso di tempo dovrebbe restituire il credito seconde la legge?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'nach 30 Monaten',
+			'fr' => '@',
+			'it' => 'dopo 30 mesi '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'nach 36 Monaten',
+			'fr' => '@',
+			'it' => 'dopo 36 mesi '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'nach 6 Monaten',
+			'fr' => '@',
+			'it' => 'dopo 6 mesi '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'nach 28 Monaten',
+			'fr' => '@',
+			'it' => 'dopo 28 mesi '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Sabine hält das gutmütige Reitpferd Sunshine in Pflege und bekommt nun von der Eigentümerin ein Kaufangebot offeriert. Um welche Art von Kauf handelt es sich?',
+	'fr' => '@',
+	'it' => 'Sabina tiene in custodia il cavallo da sella ?Sunshine?. La proprietarie le fà una proposta di vendita. Di che tipo di vendita si tratterebbe?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Spezieskauf',
+			'fr' => '@',
+			'it' => 'Vendita di cosa specifica '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Einzelkauf',
+			'fr' => '@',
+			'it' => 'Vendita singola'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gattungskauf',
+			'fr' => '@',
+			'it' => 'Vendita di cosa generica'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Tierkauf',
+			'fr' => '@',
+			'it' => 'Vendita di animali '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter "Warenschulden sind Holschulden"?',
+	'fr' => '@',
+	'it' => 'Cosa s?intende con ?debiti di merce sono debiti franco partenza?? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Transportkosten gehen zu Lasten des Verkäufers.',
+			'fr' => '@',
+			'it' => 'Eventuali costi di trasporto vanno a carico del venditore. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Transportkosten gehen zu Lasten des Käufers.',
+			'fr' => '@',
+			'it' => 'Eventuali costi di trasporto vanno a carico del compratore. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Transportkosten gehen zu Lasten des Käufers oder des Verkäufers.',
+			'fr' => '@',
+			'it' => 'Eventuali costi di trasporto vanno a carico del compratore o del venditore.  '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Transportkosten sind auf die Parteien aufzuteilen.',
+			'fr' => '@',
+			'it' => 'Eventuali costi di trasporto sono da dividere in pari parti. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Gabi kauft sich ein gebrauchtes Fahrrad. Hierüber besteht ein mündlicher Kaufvertrag. Nadine meint, dass dieser gesetzlich nicht genügt. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Karin si compra una bici usata facendo un contratto senza forma specifica. La sua amica dice che per via di legge questo non basta.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Welche Möglichkeit bei Mängel einer Sache trifft nicht zu?',
+	'fr' => 'De quel moyen ne dispose-t-on pas lors de la réclamation d\'un défaut?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zurücksenden',
+			'fr' => 'la rédhibition',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ersatztlieferung',
+			'fr' => 'renvoyer à l\'expéditeur',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Preisminderung',
+			'fr' => 'réduction du prix',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wandelung',
+			'fr' => 'remplacement',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Welche moderne Vertragsart ist im Konsumkreditgesetz (KKG)  erwähnt?',
+	'fr' => 'Quel type de contrat moderne est traité dans la loi sur le crédit à la consommation (LCC)?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Leihe',
+			'fr' => 'le prêt',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Pachtvertrag',
+			'fr' => 'le bail à ferme',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kaufvertrag',
+			'fr' => 'le contrat d\'achat',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Leasingvertrag',
+			'fr' => 'le contrat de leasing',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Paula hat immer pünktlich ihre Raten des Konsumkredites bezahlt. Zufällig gewinnt sie im Lotto und möchte nun all ihre Schulden begleichen. Sie geht davon aus, dass sie bei einer vorzeitiger Rückzahlung der Restschuld ein Erlass (z.B. der Zinsen und eine angemessene Ermässigung der Kosten) herausholen kann. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Paula ha sempre pagato puntualmente le sue rate del suo credito. Casualmente vince al lotto e vuole pagare subito tutti i suoi debiti. Pensa che il pagamento di tutte le rate in una volta sia più vantaggioso. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Carlos hat seiner Frau einen neuen Dampfkochtopf gekauft. Nach drei Monaten ist bereits das Ventil defekt. Frau Emma meint, dass Carlos Anrecht auf Garantie hat, dabei spiele es keine Rolle, dass er keinen Garantieschein sondern nur die Originalquittung vorweisen kann. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Carlo ha comprato a sua moglie una pentola a pressione nuova. Dopo tre mesi la valvola di pressione già difetta. La moglie è dell\'opinione che Carlo ha il diritto di garanzia indipendentemente dal fatto che non ha più la cedola di garanzia ma solamente la ricevuta originale.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Was versteht man unter einem "Leasingvertrag"?',
+	'fr' => '@',
+	'it' => 'Cosa s?intende con un contratto leasing? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ein in Teilbeträgen bezahltes Entgelt',
+			'fr' => '@',
+			'it' => 'un pagamento del debito a rate '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ein Barkredit',
+			'fr' => '@',
+			'it' => 'un contratto di credito '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ein Darlehensschuldvertrag',
+			'fr' => '@',
+			'it' => 'un pagamento del debito a rate '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ein günstiger Geldverleih',
+			'fr' => '@',
+			'it' => 'un prestatore di soldi economico '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Beim Konsumkreditvertrag KKG liegt der Höchstzinsatz bei:',
+	'fr' => 'Dans le contrat de crédit à la consommation, le taux d\'intérêt maximal est de:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => ' 8 %',
+			'fr' => '8%',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '15 %',
+			'fr' => '15%',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '20 %',
+			'fr' => '20%',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '22 %',
+			'fr' => '22%',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Offerte: Wann ist eine Offerte verbindlich?',
+	'fr' => 'Offre: quand est-on lié par une offre?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Anfragen am Telefon ',
+			'fr' => 'au téléphone',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Preisänderungen vorbehalten',
+			'fr' => 'sous réserve de modification de prix',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Schriftlich abgefasste, unterzeichnete mit Ort u. Datum versehene Offerten / verbindliche Preisangaben in Schaufensterauslagen',
+			'fr' => 'offre/indication de prix dans vitrine écrite et signée avec indication du lieu et de la date',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Abmachungen, bei denen Preise und Lieferfristen noch nicht definitiv fest stehen',
+			'fr' => 'conventions dans lesquelles le prix et les délais de livraison ne sont pas encore fixés',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Tom kauft sich in einem Fabrikgelände eine Loft, welche kurz zuvor wohntauglich gemacht wurde. Nach vier Jahren muss Tom diverse Wasserdurchlässigkeiten in den Wänden und an der Decke feststellen. Er sucht Rat bei Jurastudentin Theres, welche ihm sagt, dass er den Eigentümer früher zur Verantwortung hätte ziehen müssen, jetzt sei die Sache verjährt. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Nicola compra un loft in una vecchia zona industriale che è appena stato ristrutturato e reso abitabile. Dopo quattro anni si accorge di diverse perdite d\'acqua dai muri e dalla volta. Chiede un parere a Sandra, la sua ragazza e studentessa di diritto, che gli dice che avrebbe dovuto responsabilizzare il proprietario prima e che oramai la cosa è caduta in prescrizione.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Andreas glaubt, dass der Übergang von Nutzen und Gefahr beim Grundstückkaufvertrag bei Abschluss des Vertrages (d.h. bei der öffentlichen Beurkundung) übergeht und nicht mit Schlüsselübergabe. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Andrea crede di sapere che il passaggio di usufrutto e responsabilità in un contratto di vendita di un?immobile avviene già con la firma del contratto (atto notarile pubblico) e non solo al momento del ritiro delle chiavi. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Welche Formvorschriften müssen erfüllt werden, damit ein Grundstückkauf rechtsgültig zustande kommt?',
+	'fr' => '@',
+	'it' => 'Quale forme ufficiali devono essere attuate in modo che un\'atto di vendita di un?immobile sia giuridicamente svolto in forma corretta?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Öffentliche Beurkundung des Grundstückkaufs und Eintragung ins Grundbuch',
+			'fr' => '@',
+			'it' => 'Atto notarile pubblico del contratto (rogito) e registrazione nel catasto '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Öffentliche Beurkundung des Kaufvertrages und Eintragung ins Handelsregister',
+			'fr' => '@',
+			'it' => 'Atto notarile pubblico del contratto (rogito) e registrazione nel registro di commercio '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Öffentliche Beglaubigung des Kaufvertrages und Eintragung ins Grundbuch',
+			'fr' => '@',
+			'it' => 'Autentificazione ufficiale del contratto di vendita e registrazione nel catasto '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Qualifizierte Schriftlichkeit und Eintragung ins Grundbuch',
+			'fr' => '@',
+			'it' => 'Scritturalità qualificata e registrazione nel catasto '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Quentin kauft sich eine Harley Davidson. Nach sechs Monaten bemerkt er motorbedingte Probleme. Wie sollte er nun vorgehen?',
+	'fr' => '@',
+	'it' => 'Giovanni si compra una Harley Davidson. Dopo sei mesi si accorge di problemi al motore. Cosa deve fare? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Den Mangel sofort rügen und eine Minderung des Kaufpreises verlangen',
+			'fr' => '@',
+			'it' => 'Annunciare il difetto e chiedere una riduzione del prezzo. (azione estimatoria CO 205) '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Den Mangel rügen und eine Wandelung verlangen',
+			'fr' => '@',
+			'it' => 'Annunciare il difetto e chiedere la risoluzione della vendita. (azione redibitoria CO 205) '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vom Vertrag zurücktreten',
+			'fr' => '@',
+			'it' => 'Ritirarsi dal contratto. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Den Mangel sofort rügen einen neuen Motor (Nachbesserung) verlangen',
+			'fr' => '@',
+			'it' => 'Annunciare il difetto e chiedere un nuovo motore. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Kann von einem gültig geschlossenen Kaufvertrag nachträglich zurückgetreten werden?',
+	'fr' => '@',
+	'it' => 'Ci si può ritirare da un contratto di vendita stipulato correttamente? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja, jederzeit. Dies ist in der Vertragsfreiheit begründet.',
+			'fr' => '@',
+			'it' => 'Sì, sepre ed in ogni momento. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nein, korrekt geschlossene Verträge sind immer zu halten.',
+			'fr' => '@',
+			'it' => 'No, contratti stipulati correttamente sono sempre validi e vanno mantenuti. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Grundsätzlich nein, korrekt geschlossene Verträge sind zu halten, wobei das Gesetz auch Ausnahmen vorsieht.',
+			'fr' => '@',
+			'it' => 'In linea generale no, contratti stipulati correttamente sono validi e bisogna attenersi, ma la legge prevede anche delle eccezioni.  '
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ja, der Vertrag muss aufgekündigt werden.',
+			'fr' => '@',
+			'it' => 'Sì, basta disdire il contratto.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Welcher Form bedarf der Vorvertrag über einen Grundstückkauf?',
+	'fr' => '@',
+	'it' => 'Quale forma necessita una premessa di contratto sulla vendita di un\'immobile?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'der öffentlichen Beurkundung',
+			'fr' => '@',
+			'it' => 'Atto notarile pubblico'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'der öffentlichen Beglaubigung',
+			'fr' => '@',
+			'it' => 'Autentificazione ufficiale'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'der einfachen Schriftlichkeit',
+			'fr' => '@',
+			'it' => 'Scritturalità semplice'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'der qualifizierten Schriftlichkeit',
+			'fr' => '@',
+			'it' => 'Scritturalità qualificata '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Mathilde kauft ihr Nachbargrundstück, welches vor kurzem von der Grünzone in die Landwirtschaftszone umgezont wurde. Zwei Jahre später möchte sie es mit Gewinn an Theo verkaufen, der jedoch rechtliche Bedenken äussert. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Matilda compra il terreno dei vicini che poco tempo fà è stato spostato da zona verde a zona agricola. Due anni dopo vuole vendere con guadagno lo stesso terreno a Giuseppe che però ha delle perplessità giuridiche sulla vendita. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Das Konsumkreditgesetz umfasst auch Konsumkredite, welche an natürliche Personen ausbezahlt werden, die den Kredit für einen beruflichen oder gewerblichen Zweck benutzen. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'La legge del credito al consumo include anche crediti che vengono emessi a persone naturali per scopi professionali o industriali. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Beim Konsumkreditvertrag besteht die Möglichkeit, den offenen Saldo in Raten zu begleichen. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Come credito al consumo conta anche una carta di credito o una carta clienti con l\'opzione di credito, cioè con la possibilità di pagare il saldo in rate.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Der Kaufvertrag ist ein mehrseitiges Rechtsgeschäft. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Il contratto di vendita è un negozio che coinvolge sempre molte parti.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Sandro ist der Meinung, dass der Konsumkreditvertrag eine Art des Kaufvertrages ist und dementsprechend auch mündlich abgeschlossen werden kann. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Sandro è dell\'opinione che un contratto di credito al consumo sia una specie di contratto di vendita e che di consegueza può essere fatto anche oralmente. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);
+
+$question = array(
+	'de' => 'Der Kreditnehmer eines Konsumkredites hat bei stillschweigend akzeptierter Kontoüberziehung kein Widerrufsrecht innert 7 Tagen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Colui che fà und credito al consumo e oltrepassa il suo limite di credito rinuncia inespressamente alla possibilità di potersi ritirare dal contratto entro 7 giorni. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][5]);

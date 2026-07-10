@@ -1,0 +1,640 @@
+
+$question = array(
+	'de' => 'Es gibt drei Arten von Betreibung:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Pfändung, Pfandverwertung und Kollokation',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Pfändung, Pfandverwertung und Konkurs',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Anschlusspfändung, Pfandverwertung und Konkurs',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Pfändung, Pfandausfall und Konkurs',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Welches ist wohl die sicherste Betreibung für den Gläubiger?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Pfandverwertung',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Konkurs',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Nachlassstundung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Pfändung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Wo müssen sie die Betreibung einer Aktiengesellschaft einleiten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Am Wohnsitz des Geschäftsführers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Am Wohnsitz des Verwaltungsratspräsidenten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Am Gesellschaftssitz der Aktiengesellschaft',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Am Wohnsitz des Gläubigers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Pietro besitzt als Faustpfand eine Ming-Vase des Schuldners Marcello. Dieser hat ein Einzelunternehmen und kann seine Rechnungen nicht mehr begleichen. Welche Art von Betreibung muss Pietro einleiten und vor allem, wo muss Pietro diese einleiten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Konkurs und am Wohnsitz von Pietro',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Pfändung und am Gesellschaftssitz der Einzelunternehmung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Pfandverwertung und am Wohnsitz von Pietro',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Betreibung auf Konkurs und am Ort des gelegenen Faustpfandes',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Wozu dienen die Anfechtungsklagen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Rechtsgeschäfte des Schuldners anzufechten, die vorgenommen wurden, um sich oder dritte zu begünstigen und die Gläubiger zu schädigen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Rechtsgeschäfte des Gläubigers anzufechten, die vorgenommen wurden, um sich oder dritte zu begünstigen und die Schuldner zu schädigen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Rechtsgeschäfte des Schuldners anzufechten, die vorgenommen wurden, um sich, dritte oder die Gläubiger zu schädigen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Rechtsgeschäfte des Schuldners anzufechten, die vorgenommen wurden, um nur die Gläubiger zu schädigen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Auf dem Weg der Zwangsvollstreckung können nur Geldforderungen geltend gemacht werden. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Unter "Arrest" ist die private Beschlagnahmung von Vermögensstücken des Schuldners in einem beschleunigten Verfahren zu verstehen. Richtig oder falsch?  ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Im Nachlassverfahren werden drei Arten von Nachlassverträgen unterschieden: der private Nachlassvertrag, der ordentliche Nachlassvertrag und der Nachlassvertag mit Vermögensabtretung. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => '"Nachlass" bedeutet Zahlungsaufschub für den Schuldner. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Lea ist 17 Jahre alt und wird wegen offener Wettschulden von Theo betrieben. Lea macht geltend, dass sie noch nicht mündig und deshalb nicht betreibungsfähig ist. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter dem "Kollokationsplan"?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Plan, der die Rangordnung der angemeldeten Forderungen der Gläubiger aufzeigt',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Plan, der die noch offenen Forderungen der Gläubiger aufzeigt',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Reihenfolge der Schuldner, in welcher sie ihre Anforderungen anmelden müssen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Eine Kategoriesierung der Gläubiger im Konkurs',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Remo ist hoffnungslos verschuldet und möchte sich sanieren. Welche Vorgehensweise ist wohl am sinnvollsten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Beim Konkursrichter eine einvernehmliche private Schuldenbereinigung anfragen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Insolvenz erklären',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Land verlassen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gar nichts unternehmen und weiter Schulden machen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Wann gelten die Betreibungsferien?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '7 Tage vor und nach Ostern und Weihnachten, sowie vom 15. bis 31. Juli',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '7 Tage vor und nach Pfingsten und Weihnachten, sowie vom 15. bis 31. Juli',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '7 Tage vor und nach Pfingsten und an staatlichen Feiertagen, sowie vom 15. bis 31. Juli',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '7 Tage vor und nach Ostern und an Weihnachten, sowie vom 15. bis 30. Juli',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Die Wechselbetreibung ist die Folge der Wechselstrenge und zeichnet sich vor allem durch kürzere Fristen und ein strengeres Verfahren aus. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Lorette erhält unverhofft einen Zahlungsbefehl über Fr. 10\'000.-. Sie ist der Meinung, dass sie entweder innert 10 Tagen die Schuld begleichen muss oder aber innert 20 Tagen Rechtsvorschlag erheben sollte. Ist ihre Annahme richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Natalie rät Klara die provisorische Rechtsöffnung beim Richter zu beantragen, wenn sie eine schriftliche Schuldanerkennung oder aber ein Verlustschein aus einer früheren Pfändung vorweisen kann. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Ralf behauptet, dass er gegen eine Person, die ihm nichts schuldet, ja die er gar nicht kennt, die Betreibung einleiten kann. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Was erhält der Gläubiger, wenn er aus der Pfändung nicht voll gedeckt wurde? Marlene meint, einen Verlustschein, der nach 20 Jahren verjährt und unverzinslich ist. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Welche drei Arten der Anfechtungsklagen gibt es?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Schenkungsanfechtung, Absichtsanfechtung, Übervorteilungsanfechtung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Absichtsanfechtung, Überschuldungsanfechtung, Schenkungsanfechtung',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Überschuldungsanfechtung, Geschenkgsanfechtung, Absichtsanfechtung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Geschenksanfechtung, Willensanfechtung, Übervorteilungsanfechtung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);
+
+$question = array(
+	'de' => 'Was ist der Sinn eines "Nachlassverfahrens"?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein wichtiges Instrument der Sanierung von juristischen Personen, welches an die Stelle der Zwangsvollstreckung tritt und den Konkurs und damit den teilweisen Ruin verhindern will',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein wichtiges Instrument der Sanierung von natürlichen Personen, welches an die Stelle der Zwangsvollstreckung tritt und die Pfändung und damit den vollkommenen Ruin verhindern will',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ein wichtiges Instrument des Konkurses von natürlichen und juristischen Personen, welches an die Stelle der Zwangsvollstreckung tritt und damit den vollkommenen Ruin verhindern will',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein wichtiges Instrument der Sanierung von natürlichen und juristischen Personen, welches an die Stelle der Zwangsvollstreckung tritt und den Konkurs und damit den vollkommenen Ruin verhindern will',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][13]);

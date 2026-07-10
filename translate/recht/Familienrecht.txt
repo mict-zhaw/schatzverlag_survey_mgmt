@@ -1,0 +1,871 @@
+
+$question = array(
+	'de' => 'Um die Familienwohnung zu kündigen, braucht es die Unterschrift beider Ehegatten.',
+	'fr' => 'Il faut la signature des deux époux pour résilier l\'appartement familial.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Die Ehegatten haben eine gegenseitige Auskunftspflicht über Schulden, Einkommen und Vermögen. Richtig oder falsch?',
+	'fr' => 'Les époux ont un devoir mutuel d\'information sur leurs dettes, revenus et fortunes. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Das Verlöbnis ist ein privates Versprechen zweier Menschen, in der Zukunft die Ehe einzugehen.',
+	'fr' => 'Les fiançailles sont la promesse privée de deux personnes de se marier dans l\'avenir. ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Zum Heiraten braucht es nach Gesetz eine kirchliche Trauung. Richtig ode falsch?',
+	'fr' => 'Il faut se marier à l\'église pour être marié légalement.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Eine Eheschliessung verlangt eine zivile Trauung mit zwei Zeugen auf dem Zivilstandesamt. Richtig oder falsch?',
+	'fr' => 'Un mariage requiert une célébration civile avec deux témoins devant l\'office de l\'état civil',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Jeder Ehegatte kann die eheliche Gemeinschaft für die laufenden Bedürfnisse der Familie vertreten; es haftet jedoch immer nur derjenige Ehegatte, der ein Rechtsgeschäft unterschrieben hat.',
+	'fr' => 'Chaque époux peut représenter le couple pour les besoins courants de la famille; toutefois, c\'est celui qui a signé un acte qui en répond.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Was heisst "Rechtsfähigkeit"?',
+	'fr' => 'Que signifie jouissance des droits civils?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Möglichkeit, nach rechts abzubiegen.',
+			'fr' => 'la possibilité de biffurquer à droite',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Rechtsfähigkeit heisst Pflichten erfüllen.',
+			'fr' => 'remplir ses devoirs',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Mit der Mündigkeit wird man rechtsfähig.',
+			'fr' => 'on jouit des droits civils dès la majorité',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Rechtsfähig ist jedermann.',
+			'fr' => 'chacun jouit des droits civils',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Was heisst "ordentlicher Güterstand" bei einer Eheschliessung?',
+	'fr' => 'Comment s\'appelle le régime matrimonial ordinaire?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gütertrennung',
+			'fr' => 'séparation des biens',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Errungenschaftsbeteiligung',
+			'fr' => 'participation aux acquêts',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Eheversprechen',
+			'fr' => 'promesse de mariage',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gütergemeinschaft',
+			'fr' => 'communauté de biens',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Ist ein noch nicht geborenes Kind erbfähig?',
+	'fr' => 'Un enfant pas encore né peut-il hériter?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja, unter der Voraussetzung, dass es eine Stunde am Leben bleibt.',
+			'fr' => 'à condition qu\'il reste en vie une heure au moins',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erst nach einem Lebensjahr.',
+			'fr' => 'après une année de vie',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, unter der Voraussetzung, dass es lebendig geboren wird.',
+			'fr' => 'à condition de naître vivant',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein, erst das geborene Kind ist erbfähig.',
+			'fr' => 'non, seul un enfant né peut hériter',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Wie kann die Wirtin Klara erkennen, dass Olaf wegen seiner Spielsucht unter Vormundschaft steht?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Im Amtsblatt die Veröffentlichungen der Vormundschaft lesen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Auf das Grundbuchamt gehen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Handelsregister konsultieren',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Tageszeitung lesen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Was bedeutet ein Leben im Konkubinat?',
+	'fr' => 'Que signifie vivre en concubinage?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gütergemeinschaft',
+			'fr' => 'communauté de biens',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ehevertrag',
+			'fr' => 'contrat de mariage',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Eheversprechen',
+			'fr' => 'promesse de mariage',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Zusammenleben ohne Trauschein',
+			'fr' => 'vie commune sans mariage',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter welchem Güterstand leben die meisten Ehen?',
+	'fr' => 'À quel régime matrimonial sont soumis la plupart des couples mariés? ',
+	'it' => 'Sotto quale stato patrimoniale vive la maggioranza dei coniugi in Svizzera?  '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Errungenschaftsbeteiligung',
+			'fr' => 'participation aux acquêts',
+			'it' => 'Partecipazione agli acquisti (CC 196-220)'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gütertrennung',
+			'fr' => 'séparation des biens',
+			'it' => 'Separazione dei beni (CC 247-251)'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gütergemeinschaft',
+			'fr' => 'communauté de biens',
+			'it' => 'Comunione dei beni (CC 221-246)'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Unter keinem Güterrecht',
+			'fr' => 'à aucun régime matrimonial',
+			'it' => 'Sotto nessuno stato coniugale '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Konsequenz ist nach ZGB bei Trunksucht zu erwarten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Man wird aus der Krankenkasse ausgeschlossen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Man wird unter Vormundschaft gestellt.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Pass wird beschlagnahmt.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Franchise bei der Krankenkasse wird erhöht.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Was bedeutet "Pflichtteil"?',
+	'fr' => 'Que signifie "réserve"?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Erbberechtigter wird bevorzugt.',
+			'fr' => 'un héritier est privilégié',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nur der überlebende Ehegatte erhält einen Pflichtteil.',
+			'fr' => 'seul le conjoint survivant bénéficie d\'une réserve',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Pflichtteil wird durch das Testament festgelegt.',
+			'fr' => 'la réserve est fixée par le testament',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Teil des Nachlasses muss an die Nachkommen gehen.',
+			'fr' => 'une partie de l\'héritage doit aller aux descendants',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Marc hat eine aussereheliche Tochter. Ist er mit dieser verwandt?',
+	'fr' => 'Marc a une fille née hors mariage. Est-ce que les deux ont un lien de parenté? ',
+	'it' => 'Marco ha una figlia extraconiugale. Si trova in uno stato di parentela con questa figlia?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nein, da die Verwandtschaft zum Kind nur durch Heirat entstehen kann.',
+			'fr' => 'Non, car un lien de parenté avec un enfant ne peut se créer que par un mariage. ',
+			'it' => 'No, giacchè la parentela verso la figlia avviene solamente tramite matrimonio.  '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ja, aber das Kindsverhältnis zum Vater entsteht erst durch Anerkennung oder Vaterschaftsurteil.',
+			'fr' => 'Oui, mais le lien parenté n\'existe que par reconnaissance de la fille par le père ou par jugement. ',
+			'it' => 'Sì, se la figlia viene riconosciuta da Marco o dal tribunale (accertamento della paternità). '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, das Kindsverhältnis entsteht mit der Geburt.',
+			'fr' => 'Oui, le lien de parenté existe dès la naissance. ',
+			'it' => 'Sì,  la parentela con la figlia avviene automaticamente con la nascita di quest\'ultima.  '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein, das Kindsverhältnis entsteht erst mit der Mündigkeit des Kindes.',
+			'fr' => 'Non, le lien de parenté naît avec la majorité de l\'enfant. ',
+			'it' => 'No, la parentele avviene solamente con il compimento dei 18 anni.  '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Ein Lehrling möchte vier Monate nach Vertragsabschluss (Lehrvertrag) aus dem Vertrag aussteigen und beruft sich auf seine Unmündigkeit.',
+	'fr' => 'Un apprenti aimerait se départir de son contrat d\'apprentissage après quatre mois. Il invoque le fait qu\'il est encore mineur.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Lehling handelt rechtsmissbräuchlich, was vom Gesetz nicht geschützt wird.',
+			'fr' => 'l\'aprenti commet un abus de droit, ce qui n\'est pas protégé par la loi',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Lehling handelt nicht vertragsbrüchig.',
+			'fr' => 'l\'apprenti ne viole pas le contrat',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Lehrling bzw. sein Vormund hätte den Vertrag nie unterschreiben dürfen.',
+			'fr' => 'l\'apprenti, resp. son représentant légal, n\'auraient jamais dû signer le contrat',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Lehrvertrag ist grundsätzlich missbräuchlich.',
+			'fr' => 'un contrat d\'apprentissage est par définition abusif',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Was umfasst die Errungenschaft des Ehegatten?',
+	'fr' => 'Que sont les acquêts?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sachen zum persönlichen Gebrauch',
+			'fr' => 'objets à usage personnel',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erträge aus dem Eigengut',
+			'fr' => 'ensemble des biens acquis par les époux pendant le mariage',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ersatzanschaffung aus dem Eigengut',
+			'fr' => 'biens acquis en remploi des biens propres',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Eingebrachte Vermögenswerte',
+			'fr' => 'actifs apportés lors du mariage',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Heirat ist zulässig?',
+	'fr' => 'Quel mariage est licite?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Cousin Karl heiratet Cousine Rahel.',
+			'fr' => 'le cousin Charles épouse sa cousine Rahel',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Stiefmutter Sophia heiratet Stiefsohn Julius.',
+			'fr' => 'la belle-mère (nouvelle mère) Sophia épouse son beau-fils Julius',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Schwiegermutter Maria heiratet Schwiergersohn Brian.',
+			'fr' => 'la belle-mère Maria épouse son beau-fils Brian',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Vater Josef heiratet Adoptivtochter Anna.',
+			'fr' => 'le père Joseph épouse sa fille adoptive Anna',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Hans möchte sich von Rita scheiden lassen. Er packt also seine sieben Sachen und nimmt sich ein Hotelzimmer. Am Tag darauf reicht er seine Scheidungsklage beim Gericht ein. Rita möchte noch eine Bedenkzeit haben. Kann Hans sofort die Scheidung verlangen?',
+	'fr' => 'Jean aimerait divorcer de Rita. Il plie bagage et va à l\'hôtel. Le jour suivant, il dépose sa demande de divorce au tribunal. Rita aimerait un temps de réflexion. Jean peut-il demander le divorce immédiatement?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja',
+			'fr' => 'oui',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nein, die Ehegatten müssen mindestens zwei Jahre getrennt gelebt haben.',
+			'fr' => 'non, les époux doivent vivre séparés pendant au moins 2 ans',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Nein, die Ehegatten müssen nur ein Jahr getrennt gelebt haben.',
+			'fr' => 'non, les époux doivent avoir vécu séparément pendant 1 an',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ja, wenn er Rita eine hohe Abgeltungssumme zahlt.',
+			'fr' => 'oui, si Rita paie une indemnisation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Mike und Susan sind mitten im Scheidungsverfahren, sie haben ein gemeinsames Begehren um Scheidung eingereicht und hatten bereits vor dem Gericht gesprochen. Nun verunfallt Mike tödlich. Kann die Ehe als geschieden angeschaut werden?',
+	'fr' => 'Mike et Susan sont en instance de divorce. Ils ont déposé une requête commune et ont déjà été entendus par le tribunal. Mike meurt dans un accident. Le mariage est-il (théoriquement) considéré comme dissout par divorce?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Richtig',
+			'fr' => 'oui',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Falsch. Nein da das Endurteil noch nicht gesprochen wurde, ist die Ehe noch rechtsgültig.',
+			'fr' => 'non; puisque le jugement n\'a pas encore été rendu, le mariage demeure valable',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Sandra (Hausfrau) und Mirko (Banker) haben vor der Ehe die Gütertrennung vereinbart. Sandra erwartet nun ein Kind und wird so schnell nicht mehr in die Berufswelt einsteigen. Ein Freund erklärt, die Gütertrennung sei, falls Mirko sich scheiden lassen will, nicht vorteilhaft. Richtig oder falsch? ',
+	'fr' => 'Sandra (femme au foyer) et Mirko (banquier) se sont mariés sous le régime de la séparation de biens. Sandra est enceinte et ne reprendra pas de travail prochainement. Un ami lui explique que, si Mirko veut divorcer, la séparation de biens n\'est pas à son avantage. Vrai ou faux? ',
+	'it' => 'Sandra (casalinga) e Mirko (banchiere) hanno stabilito prima del matrimonio la separazione dei beni. Sandra ora aspetta un bambino e non rientrerà così presto nel mondo del lavoro. Un amico le spiega, che la separazione dei beni non è vantaggioso per lei nel caso che Mirko chiedesse il divorzio.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Esther und Hugo sind verheiratet und unterstehen dem ordentlichen Güterstand der Errungenschaftsbeteiligung. Wie ist die Verwaltung und Nutzung des Vermögens in der Ehe gesetzlich geregelt?',
+	'fr' => 'Esther et Hugo sont mariés et sont soumis au régime ordinaire de la participation aux acquêts. Comment sont réglées la gestion et la jouissance de la fortune dans la loi? ',
+	'it' => 'Paolo e Francesca sono sposati e vivono con la Partecipazione agli acquisti (CC 196-220). Com\'è regolata la custodia e l\'usufrutto del patrimonio coniugale?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Jeder verwaltet sein Vermögen alleine.',
+			'fr' => 'Les époux gèrent la fortune ensemble.',
+			'it' => 'I coniugi custodiscono il patrimonio coniugale insieme.  '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Ehegatten verwalten das Vermögen gemeinsam.',
+			'fr' => 'Chacun gère sa propre fortune.',
+			'it' => 'Ognuno custodisce il proprio patrimonio da solo.  '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Hugo verwaltet als Mann und Haupt der Familie das ganze Vermögen.',
+			'fr' => 'Hugo, chef de famille, gère toute la fortune.',
+			'it' => 'Paolo come uomo si occupa del patrimonio coniugale.  '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Esther ist emanzipiert und verwaltet das eheliche Vermögen.',
+			'fr' => 'Esther, émancipée, gère la fortune du couple.',
+			'it' => 'Francesca è emancipata e così custodisce lei il patrimonio coniugale.  '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Unter "Vorschlag" ist das während der Ehe gemeinsam Ersparte zu verstehen. Richtig oder falsch? ',
+	'fr' => 'Par "bénéfice", on entend les économies communes faites pendant le mariage. Vrai ou faux? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Ein aussereheliches Kind erhält sofort nach der Geburt einen Beistand, der die Rechte des Kindes (z.B. Kindsverhältnis zum Vater) wahrnimmt. Richtig oder falsch? ',
+	'fr' => 'Immédiatement après la naissance d\'un enfant né hors mariage, on lui nomme un curateur qui défend ses droits (p.ex. le lien de filiation avec le père).',
+	'it' => 'Un bambino nato extraconiugalmente riceve immediatamente dopo la nascita un curatore che  veglia sui diritti del neonato (p. es. contatti col padre). '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so kann das Gericht dessen Arbeitgeber anweisen, den Lohn teilweise an den anderen Ehegatten zu leisten. Richtig oder falsch? ',
+	'fr' => 'Si un époux viole son obligation d\'entretien envers la famille, un tribunal peut ordonner à son employeur de verser une partie du salaire directement à l\'autre conjoint. Vrai ou faux? ',
+	'it' => 'Se un coniuge non adempie i suoi obbligi alimentari verso la famiglia il tribunale può attenere il rispettivo datore di lavoro di versare in parte la paga direttamente all\'altro coniuge. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => 'Leo und Tina befinden sich im Scheidungsverfahren. Tina erklärt Leo, dass sie den gemeinsamen Haushalt zumindest für die Dauer des Verfahrens aufheben möchte und ausziehen will. Leo erwidert, dass das ungesetzlich sei, da sie ja noch verheiratet seien. Richtig oder falsch?',
+	'fr' => 'Olivier et Tina sont en instance de divorce. Tina explique à Leo qu\'elle désire dissoudre le ménage commun et lui communique son intention de déménager. Leo répond que c\'est contraire à la loi, car ils sont encore mariés. Vrai ou faux? ',
+	'it' => 'Leo e Tina si stanno divorziando. Tina spiega a Leo, che vorrebbe dissolvere la comune dimora, per lo meno durante la durata del divorzio e loggiare presso un?amica. Leo replica che questo è contro la legge giacchè sono ancora sposati. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Con ?aumento? s?intende la somma racimolata durante gli anni di matrimonio dai due coniugi. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][1]);

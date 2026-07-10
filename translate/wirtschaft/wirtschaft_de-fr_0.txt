@@ -1,0 +1,3695 @@
+$question = array(
+	'de' => 'Ein Bedürfnis ist ein Mangelgefühl.  Diese Aussage ist',
+	'fr' => 'Un besoin est la sensation d’un manque. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Versicherungen und Banken sind Teil des sekundären Sektors.  Diese Aussage ist',
+	'fr' => 'Les assurances et les banques font partie du secteur secondaire. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das ökonomische Prinzip besagt, dass',
+	'fr' => 'Le principe économique implique ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Mitteleinsatz im Verhältnis zum Ergebnis gross sein soll',
+			'fr' => 'qu\'il faut beaucoup de ressources pour atteindre un résultat. ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Input und Output in einem vernünftigen Verhältnis stehen sollen',
+			'fr' => 'que le rapport entre l\'input et l\'output doit être raisonnable.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das anzustrebende Ergebnis jeden Mitteleinsatz rechtfertigt',
+			'fr' => 'que le résultat visé justifie toutes les ressources employées.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Input im Idealfall exakt dem gewollten Output entspricht',
+			'fr' => 'que, dans un cas idéal, l\'input correspond à l\'output.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Wir sprechen vom Maximierungsprinzip, wenn',
+	'fr' => 'On parle de principe de maximisation lorsque ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der minimierte Input dem maximalen Output entspricht',
+			'fr' => 'l’input minimisé correspond à  l’output maximisé.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wir den Input maximieren und den Output minimieren',
+			'fr' => 'nous maximisons l’input et minimisons l’output.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wir den Output bei einem gegebenem Input maximieren',
+			'fr' => 'nous maximisons le résultat à  partir d’une quantité de ressources donnée.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wir sowohl den Output als auch den Input maximieren',
+			'fr' => 'nous maximisons l’input et l’output.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Koch hat sich für seinen Beruf ein teures Messerset angeschafft.  Dieses Set ist für den Koch ein',
+	'fr' => 'Un cuisinier s\'est acheté un ensemble de couteaux. Pour lui cet ensemble est un ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Investitionsgut',
+			'fr' => 'bien de production',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Konsumgut',
+			'fr' => 'bien de consommation',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verbrauchsgut',
+			'fr' => 'bien de consommation non durable',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gebrauchsgut',
+			'fr' => 'bien de consommation durable ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Strukturwandel im Bezug auf die Wirtschaftssektoren besagt, dass',
+	'fr' => 'L’évolution structurelle des secteurs d’activité signifie que',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Immer mehr Leute im Primären Sektor arbeiten, und immer weniger in den anderen',
+			'fr' => 'de plus en plus de personnes travaillent dans le secteur primaire, et de moins en moins dans les autres secteurs.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Immer mehr Leute im Sekundären Sektor arbeiten, und immer weniger in den anderen',
+			'fr' => 'de plus en plus de personnes travaillent dans le secteur secondaire, et de moins en moins dans les autres secteurs.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Immer mehr Leute im Tertiären Sektor arbeiten, und immer weniger in den anderen',
+			'fr' => 'de plus en plus de personnes travaillent dans le secteur tertiaire, et de moins en moins dans les autres secteurs.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Immer mehr Leute im Quartären Sektor arbeiten, und immer weniger in den anderen',
+			'fr' => 'de plus en plus de personnes travaillent dans le secteur quaternaire, et de moins en moins dans les autres secteurs.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Unternehmen ist der Zusammenschluss von Menschen mit dem Ziel,  für sich Güter und Dienstleistungen bereitzustellen. Diese Definition ist ',
+	'fr' => 'Une entreprise est un groupement de plusieurs individus ayant pour but de mettre des biens ou des services à  la disposition de tiers. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine der folgenden Grössen ist KEIN Produktionsfaktor. Welche?',
+	'fr' => 'Qu’est-ce qui n’est PAS un facteur de production? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Arbeit',
+			'fr' => 'Travail',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wissen',
+			'fr' => 'Savoir-faire',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapital',
+			'fr' => 'Capital',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Energie',
+			'fr' => 'Énergie',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Unter "Wertschöpfung" verstehen wir die Steuerpolitik eines Landes. Diese Politik regelt, wie Werte "abgeschöpft" werden. Diese Aussage ist',
+	'fr' => 'Par "création de valeur" on entend la politique fiscale d\'un pays. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Was zählt NICHT zum Sachkapital?',
+	'fr' => 'Qu’est-ce qui ne fait PAS partie du capital physique?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Maschinen',
+			'fr' => 'machines',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Anlagen',
+			'fr' => 'installations',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Buchgeld',
+			'fr' => 'argent comptable',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Werkzeuge',
+			'fr' => 'outils',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Kürzel "SBB" steht im Prozesswesen für "schneller, besser, billiger". Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Bitte ergänzen Sie: Ein Prozess ist ein Zusammenzug verschiedener Aktivitäten,',
+	'fr' => 'Veuillez compléter: "Un processus est un enchaînement de différentes activités,',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'um der Unternehmung Gewinne zu verschaffen.',
+			'fr' => 'dans le but de créer des bénéfices à  l’entreprise."',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'um für den Kunden etwas von Wert zu schaffen.',
+			'fr' => 'dans le but de créer une valeur pour le client."',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'um die Mitarbeiter zu beschäftigen.',
+			'fr' => 'dans le but d’occuper les travailleurs."',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'um den Fortbestand des Unternehmens zu sichern.',
+			'fr' => 'dans le but d’assurer l’existence de l’entreprise."',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Organigramm gibt Antwort auf die Frage: "An wen wende ich mich bei Problemen?". Diese Aussage ist',
+	'fr' => 'Un organigramme répond à  la question "Comment dois-je le faire?" Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Unternehmungsorganisation ist nötig, weil wir Arbeitsteilung haben. Wir müssen die verschiedenen Tätigkeiten aufeinander abstimmen. Diese Aussage ist',
+	'fr' => 'L\'organisation de l\'entreprise est nécessaire à cause de la division du travail. Les différentes activités doivent être coordonnées. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Unternehmen muss, um langfristig überleben zu können, Gewinne erwirtschaften. Diese Aussage ist',
+	'fr' => 'Afin de survivre à  long terme, une entreprise doit réaliser des profits. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche Grösse zählt in der Regel NICHT zu den Anspruchsgruppen einer Unternehmung',
+	'fr' => 'Qui ne fait PAS partie des parties prenantes d’une entreprise?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kunden',
+			'fr' => 'Clients',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Lieferanten',
+			'fr' => 'Fournisseurs',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Eigentümer',
+			'fr' => 'Propriétaires',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Haushalte',
+			'fr' => 'Ménages',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine Umweltanalyse befasst sich mit den Gegebenheiten innerhalb und ausserhalb eines Unternehmens. Diese Aussage ist',
+	'fr' => 'Une analyse de l\'environnement a pour but de déceler les tendances qui pourraient avoir une influence sur l\'entreprise. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'In wie viele Bereiche gliedert das St. Galler Unternehmungsmodell die Umwelt einer Organisation?',
+	'fr' => 'En combien de domaines le modèle de St-Gall divise-t-il l’environnement d’une entreprise? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'In zwei',
+			'fr' => 'Deux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'In vier',
+			'fr' => 'Quatre',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'In fünf',
+			'fr' => 'Cinq',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'In sieben',
+			'fr' => 'Sept',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche der folgenden Grössen ist KEIN Bestandteil des Geldstroms im volkswirtschaftlichen Kreislauf?',
+	'fr' => 'Laquelle de ces valeurs ne fait PAS partie du flux financier dans le circuit économique?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Lohn',
+			'fr' => 'Salaire',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Zins',
+			'fr' => 'Intérêts',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Miete',
+			'fr' => 'Loyers',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kapital',
+			'fr' => 'Capital',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Produktionsfaktoren sind Teil des Güterstroms im volkswirtschaftlichen Kreislauf und fliessen von den Unternehmen zu den Haushalten. Diese Aussage ist',
+	'fr' => 'Les facteurs de production font partie des flux réels dans le circuit économique et vont des entreprises vers les ménages. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die beiden Pole im einfachen volkswirtschaftlichen Kreislauf sind die Unternehmen einerseits und die Familien andererseits. Diese Aussage ist',
+	'fr' => 'Les deux pôles dans le circuit économique simplifié sont, d’une part, les entreprises et, d’autre part, les familles. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches ist die korrekte Definition des BIP?',
+	'fr' => 'Quelle est la définition correcte du PIB?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das BIP gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die von Inländern innerhalb einer definierten Periode im In- und Ausland hergestellt werden.',
+			'fr' => 'Le PIB est un indicateur de tous les biens et services nouvellement crées, à  leur prix de marché, produits durant une période définie par des travailleurs nationaux à  l’intérieur du pays ainsi qu’à  l’étranger.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das BIP gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die von hier wohnhaften Einwohnern innerhalb einer definierten Periode im Inland hergestellt werden.',
+			'fr' => 'Le PIB est un indicateur de tous les biens et services nouvellement crées, à  leur prix de marché, produits durant une période définie par des agents résidant dans un pays dans ce pays.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das BIP gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die im Inland innerhalb einer definierten Periode von In- und Ausländern hergestellt werden.',
+			'fr' => 'Le PIB est un indicateur de tous les biens et services nouvellement crées, à  leur prix de marché, produits durant une période définie par des agents résidant dans un pays.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das BIP gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die im Ausland innerhalb einer definierten Periode von In- und Ausländern hergestellt werden.',
+			'fr' => 'Le PIB est un indicateur de tous les biens et services nouvellement crées, à  leur prix de marché, produits durant une période définie par des travailleurs nationaux et étrangers à  l’extérieur du pays.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche Aussage trifft zu?',
+	'fr' => 'Quelle affirmation est correcte?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das nominelle BIP übertrifft betragsmässig das reale BIP.',
+			'fr' => 'Le PIB nominal est supérieur le PIB réel.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das nominelle BIP entspricht betragsmässig dem realen BIP.',
+			'fr' => 'Le PIB nominal correspond au PIB réel.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das reale BIP übertrifft  betragsmässig das nominelle BIP.',
+			'fr' => 'Le PIB réel est supérieur le PIB nominal.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das reale BIP entspricht betragsmässig dem nominellen BIP.',
+			'fr' => 'Le PIB réel correspond au PIB nominal.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Je höher der sogenannte Gini-Index, desto',
+	'fr' => 'Plus l’indice de Gini est élevé, plus ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Uneinheitlicher ist die Einkommensverteilung',
+			'fr' => 'la répartition des revenus est inégale.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gleichmässiger ist die Einkommensverteilung',
+			'fr' => 'la répartition des revenus est régulière.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Angemessener ist die Einkommensverteilung',
+			'fr' => 'la répartition des revenus est bien adaptée.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Harmonischer ist die Einkommensverteilung',
+			'fr' => 'la répartition des revenus est harmonique.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Lorenzkurve zeigt, wieviel Prozent der Haushalte wieviel Prozent des Einkommens erzielen. Diese Aussage ist',
+	'fr' => 'La courbe de Lorenz est une représentation graphique qui permet de mesurer les inégalités de revenus. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Volkseinkommen (VE) ist die Summe aller von Inländern im Laufe eines Jahres aus dem In- und Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne. Diese Aussage ist',
+	'fr' => 'Le revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source nationale ou étrangère, obtenus par des habitants en l’espace d’une année. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Volkseinkommen (VE) ist die Summe aller von Inländern im Laufe eines Jahres aus dem Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne. Diese Aussage ist',
+	'fr' => 'Le Revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source étrangère, obtenus par des travailleurs nationaux en une année. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das BIP ist die Summe aller von Inländern im Laufe eines Jahres aus dem In- und Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne. Diese Aussage ist',
+	'fr' => 'Le PIB est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source nationale ou étrangère, obtenus par des travailleurs nationaux en l’espace d’une année. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches ist die korrekte Definition des VE?',
+	'fr' => 'Quelle est la définition correcte du RN?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das Volkseinkommen (VE) ist die Summe aller von In- und Ausländern im Laufe eines Jahres aus dem In- und Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne.',
+			'fr' => 'Le revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source nationale ou étrangère, obtenus par des travailleurs nationaux et étrangers en l’espace d’une année.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Volkseinkommen (VE) ist die Summe aller von Inländern im Laufe eines Jahres aus dem Inland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne.',
+			'fr' => 'Le revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source nationale, obtenus par des travailleurs nationaux en l’espace d’une année.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Volkseinkommen (VE) ist die Summe aller von Inländern im Laufe eines Jahres aus dem Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne.',
+			'fr' => 'Le revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source étrangère, obtenus par des travailleurs nationaux en l’espace d’une année.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das Volkseinkommen (VE) ist die Summe aller von Inländern im Laufe eines Jahres aus dem In- und Ausland bezogenen Erwerbs- und Vermögenseinkommen, wie Löhne, Zinsen, Mieten, Pachten und Gewinne.',
+			'fr' => 'Le revenu national (RN) est la somme de tous les revenus du travail et de la fortune (salaires, intérêts, loyers, bénéfices, etc.), de source nationale ou étrangère, obtenus par des habitants en l’espace d’une année.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Markt ist der Ort des Zusammentreffens von Angebot und Nachfrage. Diese Aussage ist',
+	'fr' => 'Le marché est le lieu de rencontre entre l’offre et la demande. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ist das Angebot grösser als die Nachfrage, sinkt in einem freien, dem Wettbewerb ausgesetzten Markt der Preis. Diese Aussage ist ',
+	'fr' => 'Dans un marché libre, lorsque l\'offre est supérieure à la demande, le prix baisse. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ist die Nachfrage grösser als das Angebot, steigt in einem freien, dem Wettbewerb ausgesetzten Markt der Preis. Diese Aussage ist ',
+	'fr' => 'Dans un marché libre, lorsque la demande est supérieure à  l\'offre, le prix augmente. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Führt eine geringe Preisänderung zu einer markanten Zu- oder Abnahme der nachgefragten Menge, spricht man von',
+	'fr' => 'Si une légère modification du prix conduit à  une hausse ou une baisse importante de la quantité demandée, on parle  ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'einem unelastischen Angebot',
+			'fr' => 'd’offre inélastique ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'einem elastischen Angebot',
+			'fr' => 'd’offre élastique',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'einer unelastischen Nachfrage',
+			'fr' => 'de demande inélastique ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'einer elastischen Nachfrage',
+			'fr' => 'de demande élastique',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Preiselastizität der Nachfrage / des Angebots gibt an, wie stark sich eine Preisänderung auf die Nachfrage bzw. auf das Angebot auswirkt. Diese Aussage ist',
+	'fr' => 'L’élasticité de l’offre / de la demande indique dans quelle mesure une variation de prix se répercute sur l’offre / la demande. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ist der Güterstrom grösser als der Geldstrom, entsteht',
+	'fr' => 'Si les flux réels sont supérieurs aux flux monétaires, il se crée',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Inflation',
+			'fr' => 'une inflation',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Deflation',
+			'fr' => 'une déflation',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Stagflation',
+			'fr' => 'une stagflation',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Irritation',
+			'fr' => 'une irritation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ist der Güterstrom kleiner als der Geldstrom, entsteht',
+	'fr' => 'Si les flux réels sont inférieurs aux flux monétaires, il se crée',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Inflation',
+			'fr' => 'une inflation',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Deflation',
+			'fr' => 'une déflation',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Stagflation',
+			'fr' => 'une stagflation',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Irritation',
+			'fr' => 'une irritation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Inflation bezeichnet einen andauernden Anstieg des Preisniveaus. Der Wert des Geldes sinkt. Diese Aussage ist',
+	'fr' => 'Par" inflation" on entend une augmentation générale et durable du niveau des prix. Elle se traduit par une dépréciation de la monnaie. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Deflation bezeichnet einen andauernden Rückgang der Preise für Güter und Dienste. Die Kaufkraft des Geldes nimmt ab. Diese Aussage ist',
+	'fr' => 'Par "déflation" on entend un recul général et durable des prix des biens et services. Elle se traduit par une dépréciation de la monnaie. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Für die Stabilität des Geldwertes sorgt / sorgen bei uns',
+	'fr' => 'Qui chez nous s’occupe de la stabilité de la valeur monétaire?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bund, Kantone und Gemeinden',
+			'fr' => 'Confédération, cantons et communes ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Unternehmungen und Haushalte',
+			'fr' => 'entreprises et ménages ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Raiffeisen- und Regionalbanken',
+			'fr' => 'la banque Raiffeisen et les banques régionales ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Schweizerische Nationalbank',
+			'fr' => 'la Banque Nationale Suisse ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Staat (Bund, Kantone und Gemeinden) erfüllt eine der folgenden Aufgaben nicht direkt, sondern hat diese delegiert. Welche?',
+	'fr' => 'L\'État a délégué une des tâches suivantes. Laquelle? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Erteilen von öffentlichen Aufträgen',
+			'fr' => 'l\'attribution de contrats publics ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Regulierung der Geldmenge',
+			'fr' => 'la régulation de la masse monétaire ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ausschütten von Subventionen',
+			'fr' => 'le versement de subventions ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gewährung von Direktzahlungen',
+			'fr' => 'l\'octroi de paiements directs ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die wirtschaftliche Funktion der Versicherungen ist die des Risikoausgleichs nach dem Grundsatz der kollektiven Risikoübernahme. Diese Aussage ist ',
+	'fr' => 'Le rôle économique des assurances consiste en la prise en charge des risques selon le principe de la mutualisation. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Versicherungsvertrag entsteht wie im Vertragswesen üblich, d.h. die Versicherungsfirma unterbreitet dem Interessenten eine Offerte, und falls dieser akzeptiert, ist der Vertrag zustande gekommen. Diese Aussage ist',
+	'fr' => 'Un contrat d\'assurance se forme comme un contrat usuel, c\'est-à-dire que l\'assureur soumet une offre à l\'intéressé et si ce dernier accepte, le contrat est créé. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Wenn Sie bei Ihrer Bank Schweizer Franken in Fremdwährung umtauschen, handelt es sich bei diesem Austausch aus der Sicht der Bank um ein',
+	'fr' => 'Les opérations de change représentent pour une banque  ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aktivgeschäft',
+			'fr' => 'des opérations actives',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Passivgeschäft',
+			'fr' => 'des opérations passives',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Indifferentes Geschäft',
+			'fr' => 'des opérations bancaires hors bilan',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fluktuierendes Geschäft',
+			'fr' => 'des opérations fluctuantes',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Entgegennahme von Geldern, welche der Bank zur Aufbewahrung anvertraut werden, nennt man',
+	'fr' => 'Pour la banque, les dépôts des clients sont',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aktivgeschäft',
+			'fr' => 'des opérations actives',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Passivgeschäft',
+			'fr' => 'des opérations passives',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Indifferentes Geschäft',
+			'fr' => 'des opérations bancaires hors bilan',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fluktuierendes Geschäft',
+			'fr' => 'des opérations fluctuantes',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Gewährt die Bank einen Kredit gegen Verzinsung, so spricht man vom',
+	'fr' => 'Si la banque accorde un crédit en demandant un intérêt, on appelle cela ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aktivgeschäft',
+			'fr' => 'opération active',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Passivgeschäft',
+			'fr' => 'opération passive',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Indifferenten Geschäft',
+			'fr' => 'opération bancaire hors bilan',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Fluktuierenden Geschäft',
+			'fr' => 'opération fluctuante',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Banken übernehmen wichtige volkswirtschaftliche Funktionen.  Welche der nachfolgend aufgeführten gehört NICHT dazu?',
+	'fr' => 'Les banques remplissent des fonctions importantes dans le circuit économique. Qu’est-ce qui ne fait PAS partie de ces fonctions?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Stabilisierungsfunktion',
+			'fr' => 'Stabilisation',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Verteilungsfunktion',
+			'fr' => 'Distribution',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ballungsfunktion',
+			'fr' => 'Concentration',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Vertrauensfunktion',
+			'fr' => 'Confiance',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Banken sind Mittler zwischen Anlegern und Kreditsuchenden; man spicht hier von der Ballungsfunktion. Diese Aussage ist',
+	'fr' => 'Les banques sont les intermédiaires entre les investisseurs et les preneurs de crédits. On parle de concentration. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Banken schaffen einen Ausgleich zwischen den vielen kleinen Einlagen und den Grosskrediten; man spricht hier von der Ballungsfunktion. Diese Aussage ist',
+	'fr' => 'Les banques opèrent une compensation entre les nombreux petits dépôts et les gros crédits. On parle de concentration. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der wichtigste Konjunktur-Indikator ist',
+	'fr' => 'Quel est le principal indicateur de la conjoncture? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'der BSP-Verlauf',
+			'fr' => 'L\'évolution du PNB',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'der VE-Verlauf',
+			'fr' => 'L\'évolution du RN',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'der Gini-Verlauf',
+			'fr' => 'L\'évolution du Gini',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'der BIP-Verlauf',
+			'fr' => 'L\'évolution du PIB',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Konjunkturzyklus weist vier Phasen auf:  Aufschwung (Expansion), Höhepunkt (Hochkonjunktur), Abschwung (Rezession) und Tiefpunkt (Depression). Diese Aussage ist',
+	'fr' => 'Un cycle conjoncturel consiste en quatre phases: l’essor (expansion), conjoncture haute (boom), ralentissement (récession) puis une dépression. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Konjunkturpolitik ist darauf ausgerichtet, die Konjunktur zu glätten und ein möglichst gleichmässiges Wirtschaftswachstum zu bewirken. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches der nachfolgend aufgeführten Ziele ist NICHT Teil des "magischen Sechsecks" der Konjunkturpolitik?',
+	'fr' => 'Lequel de ces buts ne fait PAS partie de l\'Hexagone magique de la politique conjoncturelle? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Preisstabilität',
+			'fr' => 'La stabilité des prix',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wohlfahrt',
+			'fr' => 'La protection sociale',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vollbeschäftigung',
+			'fr' => 'Le plein emploi',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wirtschaftswachstum',
+			'fr' => 'La croissance économique',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Kapitalverkehr gleicht die Saldi der Ertragsbilanz aus. Diese Aussage ist',
+	'fr' => 'Les opérations en capital équilibrent les soldes des transactions courantes. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Begriff "Weichwährung" wird verwendet für:',
+	'fr' => 'On appelle devises semi-convertibles:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'frei konvertierbare Devisen',
+			'fr' => 'les devises librement convertibles ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'stark nachgebende Devisen',
+			'fr' => 'les devises qui s’affaiblissent fortement',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'beschränkt konvertierbare Devisen',
+			'fr' => 'les devises pas toujours échangeables ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'nicht konvertierbare Währungen',
+			'fr' => 'les devises non convertibles ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Abwertung einer Währung bedeutet einen Verlust der Wettbewerbsfähigkeit der inländischen Unternehmen. Diese Aussage ist',
+	'fr' => 'La dévalorisation d’une monnaie entraîne toujours une perte de compétitivité des entreprises nationales. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der folgende Faktor hat in der Regel KEINEN Einfluss auf den Wechselkurs einer Währung:',
+	'fr' => 'Ce facteur n’a généralement PAS d’influence sur le cours de change d’une monnaie:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Markterwartungen',
+			'fr' => 'Les expectatives du marché ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Zinspolitik',
+			'fr' => 'La politique des taux d’intérêts',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Weltpolitische Lage',
+			'fr' => 'La situation politique au niveau mondial',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Klima',
+			'fr' => 'Le climat',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'In einer Schweizer Wechselstube sehe ich die folgenden USD-Kurse angegeben: Ankauf 1.047, Verkauf 1.072. Für 50 Schweizer Franken kriege ich in diesem Fall wieviele US-Dollar?',
+	'fr' => 'Dans un bureau de change suisse sont affichés les cours suivant pour USD: Achat: 1.047, Vente 1.072. Combien de dollars américains obtient-on pour CHF 50? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'US$ 47.75',
+			'fr' => 'US$ 47.75',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'US$ 46.64',
+			'fr' => 'US$ 46.64',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'US$ 52.35',
+			'fr' => 'US$ 52.35',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'US$ 53.60',
+			'fr' => 'US$ 53.60',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Dank weltweiten Handel (Globalisierung)  gehen Armut und Hunger insgesamt zurück, d.h. der globale Wohlstand wird gefördert. Diese Aussage ist',
+	'fr' => 'Grâce au marché mondial (globalisation), la pauvreté et la famine ont tendance à diminuer, élevant ainsi le niveau de vie global. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Globalisierung fördert den Wohlstand insgesamt, doch erfolgt dessen Verteilung in manchen Ländern einseitig. Diese Aussage ist',
+	'fr' => 'La globalisation promeut la prospérité de manière générale, mais la répartition de cette dernière se fait de manière  très inégale. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche der folgenden internationalen Organisationen hat sich dem Abbau von Handelshemmnissen verschrieben?',
+	'fr' => 'Quelle organistion a pour but le démantèlement des restrictions au commerce?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'UNO',
+			'fr' => 'ONU',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'IWF',
+			'fr' => 'FMI',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'WTO',
+			'fr' => 'OMC',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Weltbank',
+			'fr' => 'Banque mondiale',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Hat ein Staat wirtschaftliche Probleme und benötigt einen grösseren Kredit, um seine internationale Zahlungsfähigkeit zu bewahren, wendet er sich an:',
+	'fr' => 'Lorsqu’un État a des problèmes économiques et nécessite un grand crédit pour assurer sa solvabilité internationale, il s’adresse à :',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'UNO',
+			'fr' => 'ONU',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'IWF',
+			'fr' => 'FMI',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'WTO',
+			'fr' => 'OMC',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Weltbank',
+			'fr' => 'Banque mondiale',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Standortwettbewerb ist die Konkurrenz von Standorten um die Produktionsfaktoren Boden, Arbeit, Kapital. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Standortwettbewerb ist die Konkurrenz von Standorten um die mobilen Produktionsfaktoren Arbeit, Kapital und Wissen. Diese Aussage ist',
+	'fr' => 'La concurrence entre sites économiques a pour objectif d\'attirer les facteurs de production mobiles (travail, capital et savoir-faire). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Einer der folgenden Faktoren ist KEINE Stärke der Schweiz im internationalen Wettbewerb:',
+	'fr' => 'Un de ces facteurs n’est pas un point fort de la Suisse dans la compétition internationale. Lequel? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Moderne Infrastruktur',
+			'fr' => 'Infrastructures modernes',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gute Arbeitsmoral',
+			'fr' => 'Bon état d’esprit au travail',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Hohe Lebensqualität',
+			'fr' => 'Très bonne qualité de vie',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Viele Rohstoffe',
+			'fr' => 'Abondance en matières premières',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Europäische Union (EU) ist ein Staatenverbund von 27 Ländern mit rund 500 Millionen Einwohnern. Diese Aussage ist',
+	'fr' => 'L’Union européenne (UE) une confédération d’États de 27 États regroupant près de 500 millions d’habitants. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Innerhalb der EU gelten die so genannten vier Freiheiten. Welche der nachfolgend aufgezählten gehört NICHT dazu?',
+	'fr' => 'Au sein de l’UE s’appliquent les quatre libertés de circulation. Laquelle n’en fait PAS partie?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Freier Personenverkehr',
+			'fr' => 'Libre circulation des personnes',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Freier Warenverkehr',
+			'fr' => 'Libre circulation des biens',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Freier Kapitalverkehr',
+			'fr' => 'Libre circulation des capitaux',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Freier Strassenverkehr',
+			'fr' => 'Libre circulation routière',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches der folgenden Abkommen ist KEIN Teil der Bilateralen Verträge I mit der EU?',
+	'fr' => 'Lequel des ces domaines n\'a PAS fait l\'objet des accords bilatéraux I avec l\'UE?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zinsbesteuerung',
+			'fr' => 'La fiscalité de l\'épargne',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Personenverkehr',
+			'fr' => 'La circulation des personnes ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Landwirtschaft',
+			'fr' => 'L\'agriculture',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Luftverkehr',
+			'fr' => 'Le transport aérien',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches der folgenden Abkommen ist KEIN Teil der Bilateralen Verträge II mit der EU?',
+	'fr' => 'Lequel des ces domaines n\'a PAS fait l\'objet des accords bilatéraux II avec l\'UE?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zinsbesteuerung',
+			'fr' => 'La fiscalité de l\'épargne',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Personenverkehr',
+			'fr' => 'La circulation des personnes',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Umwelt',
+			'fr' => 'L\'environnement',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bildung',
+			'fr' => 'La formation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Versicherten haben in der Grundversicherung einen prozentualen Anteil bei ambulanter und stationärer Behandlung zu bezahlen. Diesen Anteil  nennt man:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Franchise',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Provision',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Selbstbehalt',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Prämie',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Bei einer wöchentlichen Arbeitszeit von mindestens 8 Stunden sind mit dem UFG auch Unfälle in der Freizeit mitversichert. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Unfall ist die plötzliche, nicht beabsichtigte schädigende Einwirkung eines ungewöhnlichen äusseren Faktors auf den menschlichen Körper, die eine Beeinträchtigung  der körperlichen, geistigen oder psychischen Gesundheit oder den Tod zur Folge hat. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Sie wollen kommendes Wochenende nach Pristina fliegen, um Verwandte zu besuchen, und suchen nun den günstigsten Flug im Internet. Ihre Handlung ist ein Beispiel für',
+	'fr' => 'Lorsque vous envisagez de prendre l\'avion pour faire un voyage, vous recherchez le vol le moins cher sur Internet. Votre comportement est un exemple ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das Maximierungsprinzip',
+			'fr' => 'du principe de maximisation',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Minimierungsprinzip',
+			'fr' => 'du principe de minimisation',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Mini-Maxi-Prinzip',
+			'fr' => 'du principe mini-max',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das Optimierungsprinzip',
+			'fr' => 'du principe d\'optimisation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Personal Computer decken bei uns heutzutage das folgende Bedürfnis ab',
+	'fr' => 'Les ordinateurs personnels couvrent aujourd’hui le besoin suivant:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Luxusbedürfnis',
+			'fr' => 'besoin de luxe ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Kollektivbedürfnis',
+			'fr' => 'besoin collectif',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Existenzbedürfnis',
+			'fr' => 'besoin primaire',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kulturbedürfnis',
+			'fr' => 'besoin culturel',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine der folgenden Eigenschaften gehört in der Regel NICHT zu einer Dienstleistung',
+	'fr' => 'Une des propriétés suivantes n’est, en principe, PAS attribuable à  un service ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nicht lagerbar',
+			'fr' => 'non stockable',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erzeugung zeitgleich mit Verbrauch',
+			'fr' => 'production en même temps que la consommation ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verhandelbar',
+			'fr' => 'négociable',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Immateriell',
+			'fr' => 'immatériel ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches der folgenden Güter / welche der folgenden Dienstleistungen deckt KEIN Kollektivbedürfnis ab',
+	'fr' => 'Lequel des biens suivants ne couvre PAS un besoin collectif? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Multiplex-Kino',
+			'fr' => 'cinéma multiplexe',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Mehrzweckhalle',
+			'fr' => 'salle polyvalente',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Schienennetz',
+			'fr' => 'réseau ferroviaire',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bildungssystem',
+			'fr' => 'système de formation',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Acht Arbeitskräfte stellen in Achtstundentagen pro Woche (à 5 Arbeitstage) in Handarbeit 5760 Paar Ski her. Die Arbeitsproduktivität beträgt',
+	'fr' => 'A raison de huit heures par jour et de cinq jours par semaine, huit travailleurs produisent 5\'760 paires de ski. La productivité par heure de travail est de  ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '720 Paar pro Stunde',
+			'fr' => '720 paires',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '90 Paar pro Stunde',
+			'fr' => '90 paires',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '18 Paar pro Stunde',
+			'fr' => '18 paires',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2,25 Paar pro Stunde',
+			'fr' => '2,25 paires',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Strukturwandel in Bezug auf die Wirtschaftssektoren ist auf die fortschreitende Automatisierung zurückzuführen. Im primären und sekundären Sektor kann mit weniger Arbeitskräften immer mehr produziert werden. Somit stehen mehr Arbeitskräfte für den Dienstleistungssektor zur Verfügung, wo Automatisierung nicht so gut möglich ist. Diese Aussage ist',
+	'fr' => 'L\'évolution structurelle est due à l\'automatisation croissante. Dans les secteurs primaire et secondaire, on produit davantage avec un engagement de moyens humains toujours plus réduit; un nombre croissant d\'actifs sont alors disponibles pour le tertiaire, dans lequel l\'automatisation est moins facile à instaurer. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Je mehr in einer Volkswirtschaft gespart und je weniger investiert wird, umso gesünder ist sie. Diese Aussage ist',
+	'fr' => 'Dans un système économique, plus on épargne et moins on investit, plus le système est sain. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Strukturwandel hat den grössten Einfluss auf den folgenden Produktionsfaktor:',
+	'fr' => '',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Boden',
+			'fr' => 'Sol',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Arbeit',
+			'fr' => 'Travail',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapital',
+			'fr' => 'Capital',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wissen',
+			'fr' => 'Savoir-faire',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Staatliche Regulierungen sind AM WENIGSTEN nötig bei folgendem Produktionsfaktor:',
+	'fr' => 'Des réglementations étatiques sont LE MOINS nécessaires dans ce facteur de production:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Arbeit',
+			'fr' => 'Travail',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Boden',
+			'fr' => 'Sol',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapital',
+			'fr' => 'Capital',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wissen',
+			'fr' => 'Savoir-faire',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Herr Müller arbeitet in der Qualitätskontrolle des Industriebetriebs X AG. Seine Aufgabe ist Teil des ',
+	'fr' => 'Monsieur Dupont travaille dans le contrôle de qualité de l’entreprise X SA. Son travail fait partie ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Unterstützungsprozesses',
+			'fr' => 'des processus de support',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Geschäftsprozesses',
+			'fr' => 'des processus opérationnels',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Managementprozesses',
+			'fr' => 'des processus de management',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Förderungsprozesses',
+			'fr' => 'des processus de promotion',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Was Unternehmen für die Produktionsfaktoren zahlen (in Form von Mieten, Löhnen und Zinsen), muss weniger sein als was sie für ihre Güter und Dienste einnehmen. Die Differenz nennen wir',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gewinn',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Verlust',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Negativ-Gewinn',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Schwarze Null',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche der aufgeführten Anspruchsgruppen ist am ehesten an einem "fairen Verhalten" einer Unternehmung interessiert?',
+	'fr' => 'Laquelle de ces parties prenantes est la plus intéressée à l\'attitude loyale d\'une entreprise?  ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Eigentümer',
+			'fr' => 'les propriétaires',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Konkurrenz',
+			'fr' => 'la concurrence',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Staat',
+			'fr' => 'l\'Etat',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Öffentlichkeit',
+			'fr' => 'la société',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Volkseinkommen (VE) entspricht im einfachen volkswirtschaftlichem Kreislauf der Grösse',
+	'fr' => 'Le revenu national (RN) correspond, dans le circuit économique simplifié, ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Des Entgelts für die Produktionsfaktoren',
+			'fr' => 'aux coûts des facteurs de production ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Produktionsfaktoren selbst',
+			'fr' => 'aux facteurs de productions eux-mêmes',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Des Entgelts für Güter und Dienste',
+			'fr' => 'des coûts pour biens et services ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Güter und Dienste selbst',
+			'fr' => 'aux biens et services eux- mêmes ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Bruttosozialprodukt (BSP) gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die im Inland innerhalb einer definierten Periode von In- und Ausländern hergestellt werden. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Bruttoinlandprodukt (BIP) gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die im Inland innerhalb einer definierten Periode von In- und Ausländern hergestellt werden. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Bruttosozialprodukt (BSP) gibt alle neu zur Verfügung stehenden Güter und Dienstleistungen zu ihren Marktpreisen an, die von hier wohnhaften Einwohnern innerhalb einer definierten Periode im In- und Ausland hergestellt werden. Diese Aussage ist',
+	'fr' => 'Le produit national brut (PNB) correspond à la production annuelle de biens et de services créés par un pays, que cette production se déroule sur le sol national ou à l\'étranger. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Unentgeltlich erbrachte Tätigkeiten (z.B. Kindererziehung oder Vereinsarbeit) fliessen nicht ins BIP. Diese Aussage ist',
+	'fr' => 'Les activités fournies gratuitement (p.ex l’éducation des enfants ou le travail associatif) n’entrent pas dans le PIB. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein Verkehrsunfall erhöht das BIP. Diese Aussage ist',
+	'fr' => 'Un accident de la circulation hausse le PIB. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Ungarn hat einen Gini-Index von 24,4 %, Mazedonien einen solchen von 28,2 %, d.h. die Einkommensverteilung ist in Mazedonien gleichmässiger als in Ungarn. Diese Aussage ist ',
+	'fr' => 'La Hongrie a un indice de Gini de 24,4%, celui de la Macédoine est de 28,2%. Cela signifie que la répartition des revenus est plus égale en Macédoine qu\'en Hongrie. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'R.B. ist in anerkannter Flüchtling, der in der Schweiz arbeitet und Teile seines Einkommens nach Hause schickt. Welche Aussage trifft zu?',
+	'fr' => 'R.B. est un réfugié reconnu qui travaille en Suisse et envoie une partie de son revenu dans son pays. Quelle affirmation est juste?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das Schweizer Volkseinkommen vermindert sich um diese Zahlungen.',
+			'fr' => 'Le revenu national suisse est réduit à  hauteur de ces versements.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Volkseinkommen seines Heimatlandes vergrössert sich um diese Zahlungen.',
+			'fr' => 'Le revenu national de son pays d’origine est augmenté à  hauteur de ces versements.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Schweizer Volkseinkommen vermindert sich auf Kosten des fremden VE\'s.',
+			'fr' => 'Le reveneu national suisse est réduit au bénéfice du RN étranger.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Beide Volkseinkommen bleiben davon unberührt.',
+			'fr' => 'Aucun deux revenus nationaux n’est touché par ces versements',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche Voraussetzung muss für die Bildung von Gleichgewichtspreisen nicht unbedingt gegeben sein?',
+	'fr' => 'Quelle condition ne doit pas être remplie pour atteindre le prix d’équilibre?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'viele Anbieter',
+			'fr' => 'beaucoup d’offreurs',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'viele Nachfrager',
+			'fr' => 'beaucoup de demandeurs',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ein Markt',
+			'fr' => 'un marché',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'viel Geld',
+			'fr' => 'beaucoup d’argent',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Wenn der Staat hohe Mindestlöhne festlegt, die über den Gleichgewichtslöhnen liegen, besteht die Gefahr ',
+	'fr' => 'Si l\'Etat fixe un salaire minimal supérieur au salaire d\'équilibre, il y a un risque ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'eines Angebotsüberhangs',
+			'fr' => 'd\'un surplus de l\'offre',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'eines Nachfrageüberhangs',
+			'fr' => 'd\'un surplus de la demande',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'eines Arbeitskräftemangels',
+			'fr' => 'd\'un manque de personnel',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'einer Rezession',
+			'fr' => 'd\'une récession',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Wenn der Staat einen tiefen Benzinpreis vorschreibt, der unter dem Gleichgewichtspreis liegt, besteht die Gefahr',
+	'fr' => 'Si l\'Etat fixe un prix d\'essence bas qui est inférieur au prix d\'équilibre il y a un risque',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'eines Angebotsüberhangs',
+			'fr' => 'd\'un surplus de l\'offre',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'eines Nachfrageüberhangs',
+			'fr' => 'd\'un surplus de la demande ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'einer Benzinschwemme',
+			'fr' => 'd\'un très net excédent d\'essence (pléthore d\'essence)',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'einer Rezession',
+			'fr' => 'd\'une récession',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welcher Faktor hat KEINEN Einfluss auf die Nachfrageelastizität?',
+	'fr' => 'Quel facteur n’influence PAS l’élasticité de la demande?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Preisentwicklung der Ersatzprodukte',
+			'fr' => 'L’évolution des prix des biens de substitution',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Periodenlänge der Preisanpassung',
+			'fr' => 'La longueur de la période d’adaptation du prix',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die allgemeine Konjunkturlage',
+			'fr' => 'la conjoncture actuelle',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'das Wohlstandsniveau',
+			'fr' => 'la prospérité générale',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Akteure hat bei einer Inflation einen Nachteil?',
+	'fr' => 'Qui est désavantagé en cas d\'inflation?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sparer',
+			'fr' => 'l\'épargnant',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Schuldner',
+			'fr' => 'le débiteur',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Staat',
+			'fr' => 'l\'État',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hauseigentümer',
+			'fr' => 'le propriétaire d\'une maison',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Welcher der folgenden Akteure profitiert von einer Deflation ?',
+	'fr' => 'Qui profite d\'une déflation?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sparer',
+			'fr' => 'l\'épargnant',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Schuldner',
+			'fr' => 'le débiteur',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Staat',
+			'fr' => 'l\'État',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hauseigentümer',
+			'fr' => 'le propriétaire d\'une maison',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine der folgenden Tätigkeiten ist KEINE Aufgabe des Investment Bankings:',
+	'fr' => 'Laquelle des activités suivantes n\'est PAS une tâche de l\'Investment Banking?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Handel mit Devisen und Wertschriften',
+			'fr' => 'la négociation de titres et de monnaies étrangères',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Beratung und Finanzierung von Firmenübernahmen',
+			'fr' => 'la gestion de reprises et fusions d\'entreprises',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kreditvergabe an Unternehmungen und Private',
+			'fr' => 'l\'octroi de crédits aux entreprises et aux particuliers',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Arrangieren von Anleihen von Firmen und Staaten',
+			'fr' => 'la gestion de prêts sous forme de titres provenant de sociétés et d\'États',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'In folgender Konjunkturphase ist das Sparen in der Regel grösser als das Investieren',
+	'fr' => 'Dans cette phase, l’épargne est généralement plus grande que l’investissement:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aufschwung',
+			'fr' => 'Essor',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Rezession',
+			'fr' => 'Récession',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Boom',
+			'fr' => 'Boom',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hochkonjunktur',
+			'fr' => 'Conjoncture haute',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'In einer Rezession ist die Stimmung allgemein',
+	'fr' => 'En phase de récession, le moral est généralement',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Optimistisch',
+			'fr' => 'optimiste',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Euphorisch',
+			'fr' => 'euphorique',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Unsicher',
+			'fr' => 'incertain',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Pessimistisch',
+			'fr' => 'pessimiste',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Nationalbank sollte in der folgenden Konjunkturphase die Zinsen senken',
+	'fr' => 'La Banque nationale devrait baisser le taux d’intérêts en cas',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aufschwung',
+			'fr' => 'd’essor',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Hochkonjunktur',
+			'fr' => 'de conjoncture haute',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Abschwung',
+			'fr' => 'de récession',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Tiefpunkt',
+			'fr' => 'de dépression',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Staat sollte in der folgenden Konjunkturphase Überschüsse bilden',
+	'fr' => 'L’État devrait constituer des excédents budgétaires en cas ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Aufschwung',
+			'fr' => 'd’essor',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Hochkonjunktur',
+			'fr' => 'de conjoncture haute',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Abschwung',
+			'fr' => 'de récession',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Tiefpunkt',
+			'fr' => 'de dépression',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Ansicht, dass der Staat via Auftragsvergabe steuernd ins Wirtschaftsgeschehen eingreifen soll, nennt man',
+	'fr' => 'La théorie selon laquelle l\'État doit intervenir activement dans la vie économique en agissant sur la demande et en injectant davantage d\'argent dans les marchés publics est appelée ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Monetarismus',
+			'fr' => 'le monétarisme',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Fiskalismus',
+			'fr' => 'l\'étatisme',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapitalismus',
+			'fr' => 'le capitalisme',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kommunismus',
+			'fr' => 'le communism',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die "angebotsorientierte Konjunkturpolitik" steht für den',
+	'fr' => 'La "politique de l\'offre" est représentée par',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Monetarismus',
+			'fr' => 'le monétarisme',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Fiskalismus',
+			'fr' => 'l\'étatisme',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapitalismus',
+			'fr' => 'le capitalisme',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kommunismus',
+			'fr' => 'le communisme',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => '"Service Public" fördert in erster Linie den Wohlstand. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => '"Service Public" fördert in erster Linie die Wohlfahrt. Diese Aussage ist',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die folgende Bilanz ist NICHT Teil der Ertragsbilanz:',
+	'fr' => 'Laquelle de ces balances ne fait PAS partie des soldes des transactions courantes:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Handelsbilanz',
+			'fr' => 'La balance commerciale',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dienstleistungsbilanz',
+			'fr' => 'La balance des services',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Kapitalverkehrsbilanz',
+			'fr' => 'La balance des paiements',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bilanz der Arbeits- und Kapitaleinkommen',
+			'fr' => 'La balance des revenus du travail et du capital',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die folgende Bilanz der Schweizer Ertragsbilanz ist traditionellerweise defizitär:',
+	'fr' => 'Cette balance des soldes des transactions courantes suisses est traditionnellement déficitaire:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Handelsbilanz',
+			'fr' => 'La balance commerciale',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dienstleistungsbilanz',
+			'fr' => 'La balance des services',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bilanz der Arbeits- und Kapitaleinkommen',
+			'fr' => 'La balance des revenus du travail et du capital',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bilanz der laufenden Uebertragungen',
+			'fr' => 'La balance des transferts courants',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Rentenbezug eines Schweizers, der in Spanien lebt, wird in unserer Ertragbilanz in folgender Teilbilanz erfasst:',
+	'fr' => 'Dans les soldes des transactions courantes, les rentes versées à  un Suisse qui vit en Espagne figurera dans la balance suivante:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Handelsbilanz',
+			'fr' => 'La balance commerciale ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dienstleistungsbilanz',
+			'fr' => 'La balance des services',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bilanz der Arbeits- und Kapitaleinkommen',
+			'fr' => 'La balance des revenus du travail et du capital',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bilanz der laufenden Übertragungen',
+			'fr' => 'La balance des transferts courants',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Wenn der Schweizer Franken gegenüber dem Euro erstarkt, dann ist dies gut für',
+	'fr' => 'Lorsque le franc suisse est fort face à l\'euro, cela avantage',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'den Schweizer Exporteur',
+			'fr' => 'l\'exportateur suisse',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'den Schweizer Importeur',
+			'fr' => 'l\'importateur suisse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Schweizer Wettbewerbstärke',
+			'fr' => 'la compétitivité suisse ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'den Schweizer Tourismus',
+			'fr' => 'le tourisme suisse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Europäische Union (EU) ist ein Bundesstaat von 27 Ländern mit rund 500 Millionen Einwohnern. Diese Aussage ist',
+	'fr' => 'L’Union européenne (UE) est un État fédéral de 27 États regroupant près de 500 millions d’habitants. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);
+
+$question = array(
+	'de' => 'Die sieben Verträge  der Bilateralen I mit der EU wurden durch die "Guillotine-Klausel" miteinander verbunden. Diese Klausel besagt, dass beim Scheitern eines Abkommens alle anderen automatisch hinfällig werden. Diese Aussage ist',
+	'fr' => 'Les sept accords bilatéraux I ont été assortis d’une "clause guillotine", selon laquelle, en cas d’échec ou dénonciation de l’un des accords, les autres accords devenaient également caducs. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][0]);

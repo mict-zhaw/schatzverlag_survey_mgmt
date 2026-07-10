@@ -1,0 +1,1169 @@
+$question = array(
+	'de' => 'Der Staat finanziert unter anderem unsere Landesverteidigung. Die notwendigen Gelder dazu erhebt er mittels',
+	'fr' => 'L\'Etat finance entre autres la défense de notre pays. Il récolte l\'argent nécessaire grâce à  ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zöllen',
+			'fr' => 'des droits de douane',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Steuern',
+			'fr' => 'des impôts',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gebühren',
+			'fr' => 'des émoluments',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Kausalabgaben',
+			'fr' => 'des taxes causales',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Unter "Steuerhoheit" versteht man das Recht, Steuern zu erheben. Diese Aussage ist',
+	'fr' => 'Par "Souveraineté fiscale" on entend le droit de prélever des impôts. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die folgende Steuer wird auf Bundesebene erhoben:',
+	'fr' => 'Cet impôt est prélevé au niveau fédéral:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Mehrwertsteuer',
+			'fr' => 'Taxe sur la valeur ajoutée',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erbschaftssteuer',
+			'fr' => 'Impôt sur les successions ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Motorfahrzeugsteuer',
+			'fr' => 'Impôt sur les véhicules à  moteur',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Grundstücksgewinnsteuer',
+			'fr' => 'Impôt sur les gains immobiliers',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die folgende Steuer wird auf Kantons- bzw. Gemeindeebene erhoben:',
+	'fr' => 'Cet impôt est prélevé au niveau cantonal resp. communal:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Alkoholsteuer',
+			'fr' => 'Impôt sur l’alcool',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Mineralölsteuer',
+			'fr' => 'Impôt sur les huiles minérales',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Mehrwertsteuer',
+			'fr' => 'Taxe sur la valeur ajoutée',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Motorfahrzeugsteuer',
+			'fr' => 'Impôt sur les véhicules à  moteur',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Bei der direkten Steuer bezahlt eine Person (Steuerschuldner) und eine andere liefert ab (Steuerträger). Diese Aussage ist',
+	'fr' => 'Pour un impôt direct, il y a une personne qui paie (le débiteur de l’impôt) et c’est une autre personne qui le livre (le porteur d’impôt). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Verrechnungssteuer ist eine Quellensteuer. Diese Aussage ist',
+	'fr' => 'L\'impôt anticipé est un impôt à la source. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Bei der folgenden Steuer steht der Lenkungszweck im Vordergrund:',
+	'fr' => 'Pour cet impôt, l\'objectif primaire est incitatif:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Tabaksteuer',
+			'fr' => 'l\'impôt sur le tabac',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Mehrwertsteuer',
+			'fr' => 'la TVA',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Erbschaftssteuer',
+			'fr' => 'l\'impôt sur les successions',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Einkommenssteuer',
+			'fr' => 'l\'impôt sur le revenu',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Von welchem Faktor hängt die Höhe der Einkommenssteuer NICHT ab?',
+	'fr' => 'De quel facteur le montant de l\'impôt sur le revenu ne dépend-il PAS?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wohnort',
+			'fr' => 'du lieu de domicile',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Zivilstand',
+			'fr' => 'de l\'état civil',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Geschlecht',
+			'fr' => 'du sexe',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Einkommenshöhe',
+			'fr' => 'du revenu',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Je mehr das Einkommen ansteigt, desto höher wird der Steuersatz. Dies nennt man',
+	'fr' => 'Plus le revenu est élevé, plus le taux d’imposition est important. On appelle cela',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Steuerimpression',
+			'fr' => 'impression fiscale',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Steuerprogression',
+			'fr' => 'progression fiscale',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Steuerdegression',
+			'fr' => 'dégression fiscale',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Steuerzession',
+			'fr' => 'cession fiscale',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => '"Kalte Progression" ist eine proportionale Steuer, die im Winter erhoben wird. Diese Aussage ist',
+	'fr' => 'On appelle "progression à  froid" une taxe proportionnelle perçue en hiver. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Mehrwertsteuer ist ein Beispiel einer indirekten Steuer. Diese Aussage ist',
+	'fr' => 'La taxe sur la valeur ajoutée est un exemple pour impôt indirect. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Welche der folgenden Steuern ist die wichtigste Einkommensquelle des Bundes?',
+	'fr' => 'Laquelle de ces taxes est la recette la plus importante de la Confédération?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Zollgebühren',
+			'fr' => 'Les droits de douane ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Stempelabgabe',
+			'fr' => 'Les droits de timbre ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Mehrwertsteuer',
+			'fr' => 'la TVA ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Alkoholsteuer',
+			'fr' => 'L\'impôt sur l\'alcool ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Zollverwaltung ist Teil des folgenden Departements:',
+	'fr' => 'L\'administration des douanes fait partie du département suivant:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EDI, Eidgenössische Departement des Innern',
+			'fr' => 'DFI, Département fédéral de l\'intérieur',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'EFD, Eidgenössische Finanzdepartement',
+			'fr' => 'DFF, Département fédéral des finances',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'EVD, Eidgenössische Volkswirtschaftsdepartement',
+			'fr' => 'DFE, Département fédéral de l\'économie',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'EDA, Eidgenössische Departement für auswertige Angelegenheiten',
+			'fr' => 'DFAE, Département fédéral des affaires étrangères',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Wie hoch ist der Normalsatz der Schweizer Mehrwertsteuer?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '19 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '8 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Schweizer Hotellerie profitiert bei der Mehrwertsteuer von einem reduzierten Satz. Dieser beträgt:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '19 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '7,6 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3,8 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2,0 %',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Staatsquote wird meistens definiert als das Verhältnis der Summe der Haushaltsausgaben der öffentlichen Hand (Bund, Kantone und Gemeinden) sowie der gesetzlichen Sozialsysteme (AHV, IV, EO) zum Bruttoinlandsprodukt (BIP). Diese Aussage ist
+',
+	'fr' => 'On appelle "quote-part de l\'État" le rapport entre la somme des dépenses étatiques (Confédération, cantons et communes) ainsi que des dépenses des assurances sociales (AVS, AI, APG) et le produit intérieur brut (PIB). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => '"Flat Tax" heisst, dass alle Einkommen mit dem gleichen Steuersatz belastet werden. Diese Aussage ist',
+	'fr' => '"Flat Tax" signifie que tous les revenus sont soumis au même taux d’imposition. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Zweck der Verrechnungssteuer ist es, Steuerhinterziehung zu bekämpfen. Diese Aussage ist',
+	'fr' => 'L’impôt anticipé vise à  combattre la fraude fiscale. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Bekanntgabe der Behörde über die Einkommens- und Vermögenseinschätzung heisst Steuerveranlagung. Sie  basiert in Regel auf der Steuererklärung und kann angefochten werden. Diese Aussage ist',
+	'fr' => 'La communication de l\'autorité de son estimation sur le revenu et sur la fortune s\'appelle avis de taxation fiscale. Elle est généralement basée sur la déclaration fiscale et on peut s\'y opposer. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Ein fehlbarer Steuerpflichtiger muss nur bei Streuerbetrug eine Busse bezahlen, nicht jedoch bei Steuerhinterziehung. Diese Aussage ist',
+	'fr' => 'En cas d\'infraction fiscale, on paie une amende pour fraude fiscale, mais non en cas d\'évasion fiscale. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Sind die Einkommensangaben in einer Steuererklärung unvollständig, liegt eine Steuerhinterziehung vor; sind die Angaben willentlich verfälscht (z.B. Fälschung eines Lohnausweises), ein Steuerbetrug. Diese Aussage ist',
+	'fr' => 'Si les indications sur les revenus sont incomplètes dans la déclaration fiscale, il y a évasion fiscale. Si les indications sont faussées intentionnellement, il y a fraude fiscale (p.ex. fausser un certificat de salaire). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'C. Meier ist zur Zeit nicht in der Lage, seine Steuern zu bezahlen. In diesem Fall verfasst er zuhanden der Behörde',
+	'fr' => 'C. Meier n’est actuellement pas en mesure de payer ses impôts. Dans ce cas, il adresse à  l’autorité fiscale',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Fristerstreckung.',
+			'fr' => 'une demande de prorogation d’échéance',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Zwischenveranlagung.',
+			'fr' => 'une demande de taxation intermédiaire',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Steuererlass.',
+			'fr' => 'une demande de remise d’impôt',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ein Stundungsgesuch.',
+			'fr' => 'une demande de sursis',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Alleinerziehende F. Schmid kündigt ihre gutbezahlte Stelle, um sich um ihr krankes Kind zu kümmern. In diesem Fall verfasst Sie zuhanden der Steuerbehörde',
+	'fr' => 'Madame F., qui élève son enfant seule, démissionne d\'un travail bien rémunéré afin de s\'occuper de son enfant malade. À cette fin, elle adresse à l\'autorité fiscale ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Fristerstreckung.',
+			'fr' => 'une demande de prorogation d\'échéance',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Zwischenveranlagung.',
+			'fr' => 'une demande de taxation intermédiaire',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ein Gesuch um Steuererlass.',
+			'fr' => 'une demande de remise d\'impôt',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ein Stundungsgesuch.',
+			'fr' => 'une demande de sursis',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Verrechnungssteuer ist eine Veranlagungssteuer. Diese Aussage ist',
+	'fr' => 'L’impôt anticipé est un impôt dit "d’autotaxation". Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches ist die Hauptabsicht einer Erbschafts- und Schenkungssteuer?',
+	'fr' => 'Quel est le but principal des impôts sur les successions et les donations? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Fiskalzweck',
+			'fr' => 'un but fiscal ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'fr' => 'une fin en soi',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Lenkungszweck',
+			'fr' => 'un effet indicatif',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Umverteilungszweck',
+			'fr' => 'un objectif de redistribution',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine zu hohe Steuerprogression gefährdet ',
+	'fr' => 'Une progression fiscale trop importante met en péril',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die soziale Gleichheit.',
+			'fr' => 'l’égalité sociale',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Steuerehrlichkeit.',
+			'fr' => 'l’honnêteté fiscale',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Leistungsfähigkeit.',
+			'fr' => 'la capacité à  contribuer',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Vergleichbarkeit.',
+			'fr' => 'la comparabilité',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches ist der grösste Ausgabenposten des Bundes?',
+	'fr' => 'Quel domaine est responsable de la plus grande dépense de la Confédération?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Landwirtschaft',
+			'fr' => 'Agriculuture',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Soziale Wohlfahrt',
+			'fr' => 'Prévoyance sociale',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Landesverteidigung',
+			'fr' => 'Défense nationale',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bildung und Forschung',
+			'fr' => 'Formation et recherche',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Der grösste Teil der Einkommenssteuer fliesst via Bund, Kantone und Gemeinden in',
+	'fr' => 'La majeure partie de l’impôt sur le revenu est utilisé, par l’intermédiaire de la Confédération, des cantons et des communes, pour',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bildung und Forschung.',
+			'fr' => 'la formation et la recherche',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die soziale Wohlfahrt.',
+			'fr' => 'la prévoyance sociale',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Verkehr und Sicherheit.',
+			'fr' => 'la circulation et la sécurité',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'das Gesundheitswesen.',
+			'fr' => 'le financement de la santé',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Steuerwettbewerb sorgt tendenziell für tiefere Steuern. Diese Aussage ist',
+	'fr' => 'La concurrence fiscale amène, en principe, des impôts plus bas. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Eines der folgenden Argumente ist KEIN Grund für den Finanzausgleich. Welches?',
+	'fr' => 'Un de ces arguments n’est PAS une cause de la péréquation financière. Lequel?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Rahmenbedingungen (z.B. geografische Lage, Wirtschaftsstruktur) sind von Kanton zu Kanton und von Gemeinde zu Gemeinde unterschiedlich.',
+			'fr' => 'Les conditions cadre (p.ex. emplacement géographique, structure économique) sont différentes d’un canton à  un autre et d’une commune à  une autre.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Mobilität der Pendler sorgt dafür, dass viele Leute in steuergünstigen Gebieten wohnen, aber die Infrastruktur zentraler Gebiete nutzen.',
+			'fr' => 'La mobilité des pendulaires fait que beaucoup de personnes résident dans des régions fiscalement avantageuses tout en profitant de l’infrasctructure des grands centres.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Durch den Zuzug von wohlhabenden Steuerzahlern sinkt die Steuerbelastung pro Kopf, was noch mehr Reiche anzieht; es findet ein sich selbst verstärkender Prozess statt.',
+			'fr' => 'Par l’arrivée de contribuables fortunés, la contribution par habitant baisse. Cela attire encore plus de personnes fortunées et ce processus s’auto ampliphie.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Stellen die Bürger bescheidene Ansprüche an die Leistungen der öffentlichen Hand, werden sie mit einer geringeren Steuerbelastung belohnt.',
+			'fr' => 'Si les citoyens sont moins exigeants quant aux prestations de l’État, ils sont récompensés par une contribution fiscale moins importante de leur part.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Welches der folgenden Länder hat die höchste Staatsquote?',
+	'fr' => 'Lequel de ces pays a la plus grande quote-part de l’État? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Frankreich',
+			'fr' => 'La France',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Deutschland',
+			'fr' => 'L’Allemagne',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Österreich',
+			'fr' => 'L’Autriche',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Italien',
+			'fr' => 'L’Italie',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Staatsquote der Schweiz beträgt rund ein Drittel des BIP, Tendenz gleich bleibend. Diese Aussage ist',
+	'fr' => 'La quote-part de l\'État en Suisse est d\'environ un tiers du PIB. Cette valeur est à tendance stable. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => 'Eine der folgenden Grössen kann in Schweizer Steuererklärungen nicht vom Erwerbseinkommen abgezogen werden. Welche?',
+	'fr' => 'Laquelle de ces dépenses ou pertes ne peut être déduite du revenu brut du travail dans une déclaration fiscale suisse?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Berufsauslagen',
+			'fr' => 'Dépenses professionnelles ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Börsenverluste',
+			'fr' => 'Pertes en bourse ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Schuldenzinsen',
+			'fr' => 'Intérêts de la dette',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ausbildungskosten',
+			'fr' => 'Frais de formation ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => '@',
+	'fr' => 'Quel est le taux normal de la TVA (jusqu\'à fin 2010)?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '19 %',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '7,6 %',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '3,6 %',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '2,0 %',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);
+
+$question = array(
+	'de' => '@',
+	'fr' => 'L’hôtellerie suisse profite d’un taux réduit pour la taxe sur la valeur ajoutée. Ce taux est de (jusqu’à  fin 2010):',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '19 %',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '7,6 %',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '3,6 %',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '2,0 %',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[1]['id'], $topic_ids[1]['subs'][0]);

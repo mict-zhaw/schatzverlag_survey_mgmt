@@ -1,0 +1,651 @@
+$question = array(
+	'de' => 'Ökologie meint die "Lehre vom Haushalt der Natur" und Ökonomie das "Gesetz des Haushaltens". Diese Aussage ist',
+	'fr' => 'L\'écologie se réfère aux « principes de la gestion de la nature »  et l\'économie aux « principes de la gestion ». Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Nachhaltig ist ein Verhalten dann, wenn es auf Dauer ausgeübt werden kann, ohne die Chancen zukünftiger Generationen zu gefährden, sich gleich oder ähnlich zu verhalten. Diese Aussage ist',
+	'fr' => 'Un comportement n\'est qualifié de durable que lorsqu\'il permet à long terme le même comportement aux générations futures sans mettre leurs chances en danger. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Quel domaine n\'est généralement PAS concerné par le concept de durabilité ?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ökologische Nachhaltigkeit',
+			'fr' => 'Durabilité écologique',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ökonomische Nachhaltigkeit',
+			'fr' => 'Durabilité économique',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Soziale Nachhaltigkeit',
+			'fr' => 'Durabilité sociale',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Technische Nachhaltigkeit',
+			'fr' => 'Durabilité technique',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Indikatoren sind Messgrössen, die den Erfüllungsgrad in Bezug auf einen definierten Bereich angeben. Diese Aussage ist',
+	'fr' => 'Les indicateurs sont des grandeurs de mesure qui indiquent le degré atteint dans un domaine défini. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Gründe für die zunehmende Rohstoffverknappung sind das Bevölkerungswachstum und der sinkende Lebensstandard. Diese Aussage ist',
+	'fr' => 'Les raisons de la raréfaction croissante des matières premières sont l\'augmentation de la population et la baisse du niveau de vie. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Wie nennen wir Rohstoffe anorganischen oder fossilen Ursprungs, die im Bergbau gefördert werden und mengenmässig begrenzt sind?',
+	'fr' => 'Comment appelle-t-on les matières premières d\'origine anorganique ou fossile extraites des mines et quantitativement limitées ?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Industrierohstoffe',
+			'fr' => 'matières premières industrielles',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Agrarrohstoffe',
+			'fr' => 'matières premières agricoles',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Basisrohstoffe',
+			'fr' => 'matières premières de base',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Spezialrohstoffe',
+			'fr' => 'matières premières spéciales',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Das Problem bei den Agrarrohstoffen besteht in deren Übernutzung. Diese Aussage ist',
+	'fr' => 'Le problème des matières premières agricoles est qu\'elles sont surexploitées. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Welches ist KEINE schädliche Emission im ökologischen Sinn?',
+	'fr' => 'Laquelle de ces émissions n\'est PAS nocive dans un sens écologique?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bodenverschmutzung',
+			'fr' => 'la pollution du sol',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Luftverschmutzung',
+			'fr' => 'la pollution de l\'air',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Geistige Verschmutzung',
+			'fr' => 'la pollution de l\'esprit',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gewässerverschmutzung',
+			'fr' => 'la pollution des eaux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Der ökologische Fussabdruck misst den Ressourcenverbrauch von Unternehmen. Diese Aussage ist',
+	'fr' => 'L\'empreinte écologique mesure la consommation des ressources des entreprises. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Die Fähigkeit unsers Lebensraums, Rohstoffe zu erzeugen und Schadstoffe abzubauen, wird als Biokapazität bezeichnet. Diese Aussage ist',
+	'fr' => 'La biocapacité désigne la capacité de notre espace vital de produire des matières premières et de résorber les matières nuisibles. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Wie hoch ist der Anteil des Energieverbrauchs am ökologischen Fussabdruck pro Kopf in der Schweiz?',
+	'fr' => 'L\'empreinte écologique en Suisse est élevée. Quelle en est la part de consommation d\'énergie par tête?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ein Zehntel',
+			'fr' => 'un dixième',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ein Drittel',
+			'fr' => 'un tiers',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die Hälfte',
+			'fr' => 'la moitié',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'drei Viertel',
+			'fr' => 'les trois quarts',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Eine Ökobilanz zeigt die Umweltbelastung, die durch Herstellung, Anwendung und Entsorgung eines Produktes entsteht. Diese Aussage ist
+',
+	'fr' => 'Un écobilan montre la charge environnementale due à la fabrication, l\'utilisation et l\'élimination d\'un produit. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Die aseptische Technologie sorgt dafür, dass sich Nahrungsmittel ohne Kühlung lange halten. Diese Aussage ist',
+	'fr' => 'La technologie aseptique permet de conserver longtemps des denrées alimentaires sans réfrigération. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Unter "Klimawandel" wird die aktuelle Veränderung des Klimas in Form einer globalen Erkaltung verstanden (neue Eiszeit). Diese Aussage ist',
+	'fr' => 'Par « changement climatique », l\'on désigne la modification climatique actuelle (nouvelle période glaciaire). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Die Forderung, nicht über seine Verhältnisse zu Leben, gehört zum folgenden Aspekt der Nachhaltigkeit:',
+	'fr' => 'Le fait de ne pas vivre au-dessus de ses moyens fait partie de l\'aspect suivant de la durabilité:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ökologische Nachhaltigkeit',
+			'fr' => 'Durabilité écologique',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ökonomische Nachhaltigkeit',
+			'fr' => 'Durabilité économique',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Soziale Nachhaltigkeit',
+			'fr' => 'Durabilité sociale',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Technische Nachhaltigkeit',
+			'fr' => 'Durabilité technique',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Welche Messgrösse ist KEIN Indikator der ökologischen Nachhaltgkeit, wie sie im "Cercle Indicateurs" verwendet wird?',
+	'fr' => 'Quelle mesure de grandeur n\'est PAS un indicateur de la durabilité écologique telle qu\'elle est utilisée dans le "Cercle Indicateurs"?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Stromverbrauch',
+			'fr' => 'la consommation d\'électricité',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Arbeitslosenquote',
+			'fr' => 'le taux de chômage',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Überbaute Fläche',
+			'fr' => 'la surface bâtie',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Abfallmenge pro Kopf',
+			'fr' => 'la quantité de déchets par habitant',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Welche Messgrösse ist KEIN Indikator der ökonomischen Nachhaltgkeit, wie sie im "Cercle Indicateurs" verwendet wird?',
+	'fr' => 'Quelle mesure de grandeur n\'est PAS un indicateur de la durabilité économique telle qu\'elle est utilisée dans le \'Cercle Indicateurs\'?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Steuerbares Einkommen',
+			'fr' => 'le revenu imposable',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Mietpreise',
+			'fr' => 'le niveau de loyers',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Arbeitslosenquote',
+			'fr' => 'le taux de chômage',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gini-Koeffizient',
+			'fr' => 'le coefficient de Gini',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Unter dem ökologischen Fussabdruck wird die Erdfläche verstanden, die notwendig ist, um den Lebensstil und Lebensstandard eines Menschen (unter heutigen Produktionsbedingungen) dauerhaft zu ermöglichen. Diese Aussage ist',
+	'fr' => 'L\'empreinte écologique correspond à la superficie géographique nécessaire à assurer de façon durable le style et le niveau de vie d\'un être humain (dans les conditions de production actuelles). Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Bitte ergänzen Sie: Nachhaltigkeit ist dann gegeben, wenn',
+	'fr' => 'Complétez: Il y a durabilité lorsque',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Biokapazität den ökologischen Fussadruck übersteigt.',
+			'fr' => 'la biocapacité est supérieure à l\'empreinte écologique.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Biokapazität den ökologischen Fussadruck unterbietet.',
+			'fr' => 'la biocapacité est inférieure à l\'empreinte écologique.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'der ökologische Fussabdruck die Biokapazität übersteigt.',
+			'fr' => 'l\'empreinte écologique est supérieure à la biocapacité.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'sich Biokapazität und ökologischer Fussabruck im Einklang bewegen.',
+			'fr' => 'la biocapacité et l\'empreinte écologique sont en harmonie.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Der ökologische Fussabdruck pro Einwohner in der Schweiz übersteigt zur Zeit die Biokapazität um:',
+	'fr' => 'Actuellement, l\'empreinte écologique par habitant de la Suisse dépasse la biocapacité du :',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'das Zweifach',
+			'fr' => 'double.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'das Dreifache',
+			'fr' => 'triple.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'das Vierfache',
+			'fr' => 'quadruple.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'das Fünffache',
+			'fr' => 'quintuple.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);
+
+$question = array(
+	'de' => 'Die gängige Klimatheorie lautet: Kohlendioxid (CO2) wird in der Atmosphäre angereichert. Dies verändert den Strahlungsantrieb der Atmosphäre und sorgt so dafür, dass weniger Wärme von der Erdoberfäche ins Weltall abgestrahlt werden kann. Dadurch steigen die Temperaturen. Diese Aussage ist',
+	'fr' => 'Selon la théorie climatique actuelle, le dioxyde de carbone (CO2) est enrichi dans l\'atmosphère, ce qui modifie son forçage radiatif, diminuant de la sorte la diffusion de la chaleur terrestre vers l\'univers. Les températures moyennes augmentent donc. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'Juste',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'Fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][9]);

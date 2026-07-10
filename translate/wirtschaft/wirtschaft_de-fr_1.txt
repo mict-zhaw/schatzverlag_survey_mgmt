@@ -1,0 +1,283 @@
+$question = array(
+	'de' => 'Die wirtschaftliche Landesversorgung der Schweiz kümmert sich NICHT um:',
+	'fr' => 'L’approvisionnement économique du pays ne se charge pas:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'das Aufrechterhalten von Transport / Logistik wichtiger Güter',
+			'fr' => 'du maintien du transport et de la logistique de biens importants ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Versorgungssicherheit lebenswichtiger Gütern',
+			'fr' => 'de la garantie de l’approvisionnement en biens d’importance vitale ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'eine funktionierende Informationsinfrastruktur',
+			'fr' => 'du maintien d’une infrastructure de renseignements intacte ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Landesverteidigung im Angriffsfall',
+			'fr' => 'de la défense du pays en cas d’attaque',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Unsere wirtschaftliche Landesversorgung ist nach dem Milizsystem organisiert. Diese Aussage ist',
+	'fr' => 'Notre approvisionnement économique fonctionne selon le principe de milice. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Rund 300 Fachkräfte aus der Privatwirtschaft stellen freiwillige und nebenamtlich ihre Dienste für die wirtschaftliche Landesversorgung zur Verfügung, und zwar maximal während',
+	'fr' => 'Environ 300 cadres spécialisés issus de l\'économie et de l\'administration travaillent à temps partiel pour l\'approvisionnement du pays, et ceci pendant ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'einem Tag pro Jahr',
+			'fr' => 'un jour par année',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'einer Woche pro Jahr',
+			'fr' => 'une semaine par année',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'einem Monat pro Jahr',
+			'fr' => 'un mois par année',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'zwei Monate pro Jahr',
+			'fr' => 'deux mois par année',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'In der Schweiz gibt es KEIN Pflichtlager für:',
+	'fr' => 'La Suisse ne dispose pas de stocks obligatoires pour:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Stahl',
+			'fr' => 'L’acier',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erdöl',
+			'fr' => 'Le pétrole',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Medikamente',
+			'fr' => 'Les médicaments',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nahrungsmittel',
+			'fr' => 'Les denrées alimentaires',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Unser System der wirtschaftlichen Landesversorgung ist günstig. Pro Jahr fallen Kosten von weniger als zwanzig Franken pro Schweizer Einwohner an. Diese Aussage ist',
+	'fr' => 'Notre système d\'approvisionnement économique coûte moins de vingt francs par année et par habitant. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Welcher Faktor fällt hinsichtlich der Störanfälligkeit und Verletzlichkeit der Schweiz gegenüber Versorgungsenpässen kaum ins Gewicht?',
+	'fr' => 'Quel facteur est relativement négligeable pour la Suisse en termes d’approvisionnement?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'die Binnenlage',
+			'fr' => 'la situation politique interne ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'die Rohstoffarmut',
+			'fr' => 'le manque de matières premières',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'die schwierige Topografie',
+			'fr' => 'la topographie difficile',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'die Technologieabhängigkeit',
+			'fr' => 'la dépendance des moyens technologiques',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Welche Aussage trifft zu? - Die Schweiz sorgt für genügend Vorräte in Form von Pflichtlagern,',
+	'fr' => 'Quelle affirmation est juste? La Suisse dispose de réserves dans les stocks obligatoires',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'damit der Markt während drei Monaten zu 80% mit lebenswichtigen Gütern versorgt werden kann.',
+			'fr' => 'afin que le marché puisse être approvisionné en biens vitaux à  80% pendant trois mois.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'damit der Markt während sechs Monaten zu 80% mit lebenswichtigen Gütern versorgt werden kann.',
+			'fr' => 'afin que le marché puisse être approvisionné en biens vitaux à  80% pendant six mois.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'damit der Markt während sechs Monaten zu 100% mit lebenswichtigen Gütern versorgt werden kann.',
+			'fr' => 'afin que le marché puisse être approvisionné en biens vitaux à  100% pendant six mois.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'damit der Markt während einem Jahr zu 100% mit lebenswichtigen Gütern versorgt werden kann.',
+			'fr' => 'afin que le marché puisse être approvisionné en biens vitaux à  100% pendant une année.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);
+
+$question = array(
+	'de' => 'Vom Standpunkt der Versorgungssicherheit ist  die Achillesferse der Schweiz ',
+	'fr' => 'Du point de vue de la sécurité de l’approvisionnement, le point faible de la Suisse est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'der Finanzplatz',
+			'fr' => 'la place financière',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'der Lebensmittelbedarf',
+			'fr' => 'le besoin en denrées alimentaires',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'der Energieverbrauch',
+			'fr' => 'la consommation d’énergie',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'der Wasserverbrauch',
+			'fr' => 'la consommation d’eau',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][1]);

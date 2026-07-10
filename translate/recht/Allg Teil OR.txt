@@ -1,0 +1,713 @@
+
+$question = array(
+	'de' => 'In welchem Gesetz werden Strafbestimmungen behandelt?',
+	'fr' => 'Quelle loi traite de dispositions pénales?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Im schweizerischen Zivilgesetzbuch (ZGB)',
+			'fr' => 'le code civil suisse (CC)',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Im Reglement über Personalbestimmung',
+			'fr' => 'le règlement sur les directives concernant le personnel',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'In der Vollzugsverordnung',
+			'fr' => 'les ordonnances d\'exécution',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Im schweizerischen Strafgesetzbuch (StGB)',
+			'fr' => 'le code pénal suisse (CPS)',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Wo wird die Strafprozessordnung angewendet?',
+	'fr' => 'Où applique-t-on des dispositions de procédure pénale?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Täter einer Straftat kann der Strafe ausweichen.',
+			'fr' => 'l\'auteur d\'une délit grave peut éviter la peine',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Staat setzt Strafbestimmungen durch.',
+			'fr' => 'l\'État  exécute des dispositions pénales',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Das Strafrecht kann umgangen werden, und der Täter bleibt so ohne Strafe.',
+			'fr' => 'on peut éviter le droit pénal et l\'auteur reste sans peine',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Es sind Regeln unter Privatleuten.',
+			'fr' => 'ce sont des règles entre privés',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Streitigkeiten zwischen Personen führen zu einem Zivilprozess. Die beiden Parteien heissen Kläger und Beklagter. Ist die Aussage richtig oder falsch?',
+	'fr' => 'Des disputes entre privés aboutissent à une procédure civile. Les parties sont appelées demandeur et défendeur. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vraie',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Ab welchem Alter sind die Jugendlichen strafmündig? (Verweis mit Probezeit bis zu 2 Jahren)',
+	'fr' => 'À partir de quel âge des adolescents sont-ils punissables pour leurs actes?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'von 15-20 Jahren',
+			'fr' => '15 à 20 ans',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'von 10-15 Jahren',
+			'fr' => '10 à 15 ans',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'von 18-20 Jahren',
+			'fr' => '18 à 20 ans',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'von 20-25 Jahren',
+			'fr' => '19 à 25 ans',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Welche Aussage stammt aus der Bundesverfassung (BV)?',
+	'fr' => 'Quelle affirmation est issue de la Constitution fédérale (Cst.)',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Bürgerrechte und die Bürgerpflichten sind freiwillig.',
+			'fr' => 'Les droits et les devoirs civiques sont facultatifs.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Alle Menschen sind vor dem Gesetz gleich (BV Art. 8 Abs.1).',
+			'fr' => 'Tous les êtres humains sont égaux devant la loi.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Staat muss nicht in jedem Straffall die Grundsätze der Bundesverfassung (BV) anerkennen.',
+			'fr' => 'L\'État ne doit pas appliquer les principes le la Cst. dans tous les cas pénaux.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das Vertragsrecht, d.h. das Privatrecht untersteht nicht der Verfassung.',
+			'fr' => 'Le droit des contrats, c\'est-à-dire le droit privé, n\'est pas soumis à la Constitution',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Strafbare Handlungen führen zu einem Strafprozess. Ist die Aussage richtig oder falsch?',
+	'fr' => 'Toutes les infractions aboutissent à une procédure pénale. Cette affirmation est-elle vraie ou fausse?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vraie',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Bei einem Verwaltungsprozess streiten sich zwei Bürger. Ist die Aussage richtig oder falsch?',
+	'fr' => 'Lors d\'une procédure administrative, deux citoyens se querellent. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vraie',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Junge Erwachsene:
+Ab welchem Alter wird man strafmündig und wird nach dem Erwachsenenstrafgericht, d.h nach dem StGB beurteilt? (StGB Art. 9 Abs. 2)',
+	'fr' => 'À partir de quel âge est-on punissable et soumis au droit pénal des adultes, à savoir au code pénal (art. 9 al. 2 CP)?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'ab 14 Jahren',
+			'fr' => 'dès 14 ans',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'ab 18 Jahren',
+			'fr' => 'dès 18 ans',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'ab 20 Jahren',
+			'fr' => 'dès 20 ans',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ab 26 Jahren',
+			'fr' => 'dès 26 ans',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Welche der folgenden Aussagen zum Strafrecht triff nicht zu?',
+	'fr' => 'Laquelle de ces affirmations au sujet du droit pénal est fausse?',
+	'it' => 'Quale punto sul diritto penale non è esatto?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Hauptfunktion des Strafrechts ist die Wahrung des Rechts als grundlegende Ordnung unserer Gesellschaft.',
+			'fr' => 'Le rôle principal du droit pénal est le maintient du droit en tant qu\'ordre fondamental de la société.',
+			'it' => 'La funzione principale del diritto penale è la custodia del diritto come base della nostra società.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Im Gesetz sind in der Regel feste Strafen genannt, denn jeder Delinquent soll immer gleich bestraft werden.',
+			'fr' => 'La loi contient en général des sanctions fixes, car chaque délinquant doit être sanctionné de la même manière.',
+			'it' => 'Nella legge sono previste normalmente punizioni ben precise; ogni deliquente deve esssere immediatamente punito severamente. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Täter wird nur dann bestraft, wenn er auch schuldhaft gehandelt hat, also die Fähigkeit besitzt, das Unrecht der Tat einzusehen und entsprechend zu handeln.',
+			'fr' => 'L\'auteur n\'est sanctionné que s\'il est coupable, c\'est à dire qu\'il possède la faculté de reconnaître le tort de ses actes et d\'agit en conséquences.',
+			'it' => 'L\'autore del delitto viene punito solamente se ha agito consapevolmente, cioè vuol dire che possiede la capacità di capire l\'illecità della sua azione e le conseguenze che ne scaturiscono. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die drei Zwecke der Strafe sind Vergeltung, Abschreckung der Allgemeinheit und Einwirken auf den Täter selbst.',
+			'fr' => 'Les trois fonctions du droit pénal sont la rétorsion, la prévention de la société entière et un impact sur l\'auteur lui-même',
+			'it' => 'Le tre intenzioni della punizione sono: il ricambio (punizione) di un torto, intimorimento della colletività e influsso diretto sull\'autore del delitto stesso. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Es wird zwischen Verbrechen, Vergehen und Übertretungen unterschieden, wobei es für die Unterscheidung darauf ankommt, mit welcher Strafe eine stafbare Handlung bedroht ist. Diese Aussage ist',
+	'fr' => 'On différencie entre crimes, délits et contraventions. La différence réside dans la peine prévue pour l\'infraction commise. Cette affirmation est ',
+	'it' => 'La legge distingue tra delitto, infrazione e violazione. Per la differenziazione conta con quale pena viene punita l\'azione fatta. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vraie',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Welche Strafform kennt das schweizerische Strafgesetzbuch nicht?',
+	'fr' => 'Quelle sanction est étrangère au droit pénal suisse?',
+	'it' => 'Quale forma di punizione il Codice Panale Svizzero non conosce?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'An den Pranger stellen',
+			'fr' => 'le pilori',
+			'it' => 'Mettere al bando'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Geldstrafen',
+			'fr' => 'peine pécuniaire',
+			'it' => 'Punizioni pecuniarie'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Freiheitsstrafen',
+			'fr' => 'peine privative de liberté',
+			'it' => 'Reclusione'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Gemeinnützige Arbeit',
+			'fr' => 'travail d\'intérê général',
+			'it' => 'Lavoro utile alla società'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Eine Gefängnisstrafe kann auf verschiedene Weise vollzogen werden. Welche gehört nicht dazu?',
+	'fr' => 'Il y a différents modes d\'exécution d\'une peine. Laquelle n\'en fait pas partie?',
+	'it' => 'Una reclusione carceraria può essere svolta in differenti maniere. Quale maniera non è prevista in Svizzera?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Normalvollzug, bei welchem der Gefangene rund um die Uhr in der Anstalt ist',
+			'fr' => 'la détention normale, dans laquelle le détenu est incarcéré en permanence',
+			'it' => 'La reclusione normale o continuata, dove il detenuto è in carcere 24 ore su 24. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Das Arbeitsexternat, bei welchem der Gefangene tagsüber einer von der Anstalt bestimmten Arbeit ausserhalb der Anstalt nachgeht',
+			'fr' => 'la semi-détention, dans lquelle le détenu peut garder son emploi normal et passe uniquement son temps de repos et son temps libre en prison',
+			'it' => 'L\'esternamento lavorativo, dove il detenuto durante il giorno svolge un lavoro dettato dalla prigione al di fuori del carcere. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Halbgefangenschaft, bei welcher der Gefangene tagsüber seinen normalen Job behalten kann und nur die Ruhe-und Ferienzeit in der Anstalt verbringt',
+			'fr' => 'l\'externat de travail, dans lequel le détenu effectue un travail déterminé par la prison en dehors de cette dernière',
+			'it' => 'La semilibertà, dove il detenuto svolge il suo abituale lavoro quatidiano; nel tempo libero e nelle ferie però è recluso in carcere. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das Arbeitsinternat, wo der Gefangene die Arbeit in der Anstalt verrichtet, diese aber für Botengänge verlassen darf',
+			'fr' => 'l\'internat de travail, dans lequel le détenu effectue un travail dans la prison, mais peut quitter cette dernière pour des courses',
+			'it' => 'L\'internamento lavorativo, dove il detenuto lavora in prigione che però può lasciare per fare delle commissioni. '
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Bussen können bedingt ausgesprochen werden. Diese Aussage ist',
+	'fr' => 'Les amendes peuvent être assorties d\'un sursis.',
+	'it' => 'Contravvenzioni possono essere emesse con la condizionale.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Hans geht mit einem Messer auf Werner los, um ihn zu töten. Werner sieht das und kann gerade noch ausweichen. Als Hans ein weiteres Mal ausholt, um Werner niederzustechen, schafft es dieser gerade noch, Hans zu packen und festzuhalten. Dabei bricht er ihm einen Arm. Wer wird wie bestraft?',
+	'fr' => 'Jean attaque Louis avec un couteau et veut le tuer. Louis l\'évite de justesse. Lors de la deuxième tentative de Jean, Louis parvient à le saisir au bras. Ce faisant, il lui casse le bras. Comment seront sanctionnés Jean et Louis?',
+	'it' => 'Marco attacca Luca con un coltello per ucciderlo. Luca lo vede e può schivarlo all\'ultimo momento. Marco ritenta l\'attacco e Luca riesce a spingerlo per terra. Cadendo Marco si frattura un braccio. Chi verrà punito e come?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Werner hat Hans verletzt und wird wegen Körperverletzung bestraft.',
+			'fr' => 'Louis a blessé Jean et sera sanctionné pour lésions corporelles',
+			'it' => 'Luca ha ferito Marco è verrà punito per lesione. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Werner hat Hans zwar verletzt, weil er aber in Notwehr gehandelt hat, geht er straffrei aus. Hans wird wegen versuchter Tötung bestraft.',
+			'fr' => 'Louis a blessé Jean, mais puisqu\'il a agi en légitime défense, il ne sera pas puni. Jean sera condamné pour tentative d\'homicide',
+			'it' => 'Luca ha ferito Marco ma agendo per legittima difesa non verrà punito. Marco verrà condannato per tentato omicidio. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Hans wird nicht bestraft, weil er ja nichts gemacht hat.',
+			'fr' => 'Jean ne sera pas puni, car son acte n\'a pas abouti.',
+			'it' => 'Marco non verrà punito perchè ha già subito la punizione rompendosi il braccio. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Hans wird wegen versuchter Tötung bestraft, Werner wegen Körperverletzung.',
+			'fr' => 'Jean sera sanctionné pour tentative d\'homicide, Louis pour lésions corporelles.',
+			'it' => 'Marco verrà punito per tentato omicidio, Luca per lesione. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Kann sich jemand auch strafbar machen, weil er gerade nichts getan hat?',
+	'fr' => 'Est-ce que l\'on peut être sanctionné bien qu\'on n\'ait rien fait?',
+	'it' => 'Una persona può essere punita per non avere fatto nulla?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nein. Jemand kann nur bestraft werden, wenn er auch tatsächlich etwas getan hat.',
+			'fr' => 'non, on peut uniquement être sanctionné si on a fait quelque chose',
+			'it' => 'No, si può essere puniti solamente se si ha commesso un reato. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ja, wenn er pflichtwidrig untätig geblieben ist. Dies ist z.B. dann der Fall, wenn jemand ein Loch gegraben hat, dieses aber nicht sicherte und deshalb jemand hineingestürzt ist und sich verletzt hat.',
+			'fr' => 'oui, si on a omis d\'agir à l\'encontre de son devoir. Ceci est par exemple le cas si quelqeu\'un creuse un trou sans l\'assurer et que quelqu\'un se blesse en tomabtn dedans.',
+			'it' => 'Sì, se si rimane inerti senza intervenire di dovere. Questo p.es. è il caso quando si vede per primi un incidente è non si presta il dovuto soccorso o se si scava una buca e non si copre dovutamente e qualcuno vi ci cade facendosi male. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, aber nur wenn im Gesetz steht, dass man handeln muss (z.B. in StGB Art. 128: Man muss jemandem helfen, der sich in einer Notlage befindet).',
+			'fr' => 'oui, mais uniquement s\'il est écrit dans la loi que l\'on doit agir (ex. art. 128 CP: on doit aider une personne qui est en danger)',
+			'it' => 'Sì, ma solo se la legge lo prevede espressamente che si deve aiutare (p. es. Art. 128 CP: Si deve aiutare a chi si trova in una emergenza).'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein. Jeder ist frei, es kann niemand verpflichtet werden, etwas zu tun.',
+			'fr' => 'non, chacun est libre; on ne peut forcer personne à agir.',
+			'it' => 'No, ognuno è libero, nessuno può essere costretto a prestare aiuto.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+		'de' => 'André ist Franzose und zieht in die Schweiz. In der ersten Woche entsorgt er seinen Abfall im nahegelegenen Wald. Als er dafür bestraft wird, stellt er sich auf den Standpunkt, das sei in Frankreich so üblich und er habe nicht gewusst, dass dieses Verhalten verboten sei. Was sagen Sie ihm? (Schauen Sie StGB Art. 21).',
+		'fr' => 'André est français et s\'installe en Suisse. Lors de la première semaine, il dépose ses ordures dans une forêt. Lorsqu\'on le verbalise, il invoque qu\'en France cela est normal et qu\'il ne savait pas que cela était interdit. Que lui dites-vous?',
+
+		'it' => 'André è Francese e si trasferisce in Svizzera. Nella prima settimana smaltisce i suoi rifiuti in un bosco vicino. Quando viene punito per tanto si scusa dicendo che in Francia fosse normale attuare in questo modo e di non aver saputo che quì fosse proibito. Cosa dirà ad André? Consulti Art. 21 CP.'
+	
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wenn er wirklich nicht gewusst hat, dass das strafbar ist, hat er nicht schuldhaft gehandelt. Er geht straffrei aus.',
+			'fr' => 'S\'il ne savait vraiment pas que cela était punissable, il ne s\'est pas rendu coupable. Il ne sera pas puni.',
+			'it' => 'Se veramente non lo sapeva che attuare in questa maniera fosse punibile non è punibile. Non vi sarà alcuna sanzione.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Es kommt nicht darauf an, ob er gewusst hat, dass ein soches Verhalten rechtswidrig ist, oder nicht.',
+			'fr' => 'Le fait de savoir ou non que cela était punissable ne joue pas de rôle. ',
+			'it' => 'Non dipende se sapesse o non sapesse se un tale comportamento fosse punibile. Il fatto è accaduto e per tanto deve essere punito. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Auch wenn er nicht gewusst hat, dass dieses Verhalten strafbar ist, wird er dafür bestraft, weil sein Irrtum über die Rechtswidrigkeit vermeidbar war. Er hätte sich erkundigen können, wie die Abfallentsorgung in der Schweiz abläuft.',
+			'fr' => 'Même en ne sachant pas que cela était punissable, il sera sanctionné. L\'erreur était évitable. Il aurait pu s\'informer au sujet de la gestion des déchets en Suisse.',
+			'it' => 'Anche se non sapendo che un tale comportamente fosse punibile, verrà punito per tanto. Il suo sbaglio sulla illecità del suo comportamento avrebbe potuto essere evitato se si fosse informato anteriormente sul funzionamento dello smaltimento dei rifiuti in Svizzera. '
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Weil er Franzose ist, gilt das schweizerische Strafrecht für André gar nicht. Er kann nicht bestraft werden.',
+			'fr' => 'Le droit pénal suisse ne s\'applique pas à André qui est français. Il ne peut pas être sanctionné.',
+			'it' => 'Essendo Francese il Codice Penale Svizzero per André non conta. Per tanto non può essere punito. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Zwei Artikel des Strafgesetzbuchs (StGB Art. 28 und 28a) befassen sich mit den Medien. Was versteht man unter dem "Quellenschutz"?',
+	'fr' => 'Deux articles du code pénal traitent des médias (art. 28 et 28a CP). Qu\'entend-on par "protection des sources"?',
+	'it' => 'Due articoli del CP (Art. 28 e 28a CP) parlano dei Media. Cosa s?intende con ?protezione della fonte??'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Journalist, der die Identität einer Person, welche ihn mit Informationen versorgt hat, nicht preisgeben will, darf nicht bestraft werden.',
+			'fr' => 'un journaliste qui ne veut pas dévoiler l\'identité d\'une personne qui l\'a fourni en renseignements ne peut être sanctionné.',
+			'it' => 'Un giornalista che conosce l\'identità di una persona che gli ha fornito delle informazioni e non ne vuole svelare l\'identità, non può essere punito.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Journalist muss seine Quellen immer bekannt geben, weil das dazu beiträgt, Delikte aufzuklären.',
+			'fr' => 'Le journaliste doit toujours dévoiler ses sources, car cela contribue à résoudre les crimes.',
+			'it' => 'Un giornalista deve sempre svelare la sua fonte perchè solo così delitti possono essere perseguitati con successo. Questi a loro volta hanno diritto ad un programma di pretezione. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ein Journalist muss seine Informationsquellen von Gesetztes wegen schützen und darf sie niemandem bekannt geben. Andernfalls macht er sich strafbar.',
+			'fr' => 'Un journaliste doit, de par la loi, garder le secret sur ses sources, car sinon il est punissable.',
+			'it' => 'Un giornlista deve proteggere per via di legge la sua fonte e non può rivelarla a nessuno; sarebbe punibile se lo facesse. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Journalist darf seine Quellen nur dann verschweigen, wenn er sicher ist, dass diese Quelle keine strafbare Handlung begangen hat.',
+			'fr' => 'Un journaliste peut uniquement garder pour lui sa source s\'il est sûr que cette personne n\'a pas commis d\'infractions',
+			'it' => 'Un giornalista può tacere sulla sua fonte solamente se è sicuro che questa non ha commesso alcun atto illecito contro la legge. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => '"Wer vorsätzlich einen Menschen (...) an Körper oder Gesundheit schädigt, wird, auf Antrag, mit einer Freiheitsstrafe bis zu drei Jahren oder mit einer Geldstrafe bestraft"(StGB Art. 123). Was bedeutet "auf Antrag" (schauen Sie StGB Art. 30 an)?',
+	'fr' => '"Celui qui, intentionnellement, aura fait subir à une personne une [...] atteinte à l\'intégrité corporelle ou à la santé sera, sur plainte, puni d\'une peine privative de liberté de trois ans au plus ou d\'une peine pécuniaire (art. 123 CP). Que signifie "sur plainte"?',
+	'it' => '"Chiunque intenzionalmente cagiona un danno al corpo o alla salute di una persona, è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria." (Art. 123 CP). Cosa significa "punibile a querela di parte" (Consulti Art. 30 CP)?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Das Opfer muss bei der Polizei oder Staatsanwaltschaft einen Antrag stellen, wie schwer der Täter seiner Meinung nach bestraft werden soll.',
+			'fr' => 'La victime doit déposer une plainte qui indique quelle sanction elle estime justifiée pour l\'auteur.',
+			'it' => 'La vitima deve denunciare il fatto alla polizia o presso la procura ed esprimere secondo lei come deve essere punito il trasgressore. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Dies bedeutet, dass derjenige, der verletzt worden ist, beantragen muss, dass die Straftat verfolgt wird. Stellt er keinen Antrag, so wird der Täter für seine Straftat auch nicht bestraft.',
+			'fr' => 'Celui qui a été blessé doit déposer plainte. A défaut d\'une plainte, l\'auteur ne sera pas sanctionné.',
+			'it' => 'Significa che colui che è stato danneggiato deve fare una querela affinchè il fatto venga seguito dalle autorità. Se questo non avviene non succede nulla. (Dove non c\'è querela, non c\'è giudice...). '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Um das Opfer zu schützen, deshalb muss die Polizei oder Staatsanwaltschaft zuerst beim Opfer den Antrag stellen, dass die strafbare Handlung aufgeklärt werden darf.',
+			'fr' => 'Afin de protéger la victime, la police doit d\'abord lui demander son avis avant de pouvoir enquêter sur l\'infraction',
+			'it' => 'Per proteggere la vittima la polizia o la procura deve prima chiedere il permeso di poter perseguitare e risolvere il caso. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn der Täter mit der Bestrafung nicht einverstanden ist, kann er beim Opfer einen Antrag auf Strafbefreiung stellen.',
+			'fr' => 'Si l\'auteur n\'est pas satisfait de la sanction, il peut déposer plainte auprès de la victime afin d\'être blanchi.',
+			'it' => 'Se l\'autore di un delitto non è d\'accordo con la pena inflittagli può chiedere alla vittima di essere scagionato dalla pena. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Was unterscheidet den Zivil- vom Stafprozess?',
+	'fr' => 'Quelle différence y a-t-il entre la procédure civile et la procédure pénale?',
+	'it' => 'Cosa differenzia un processo civile da uno penale?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Beim Zivilprozess geht es ausschliesslich um Geldstreitigkeiten, während es beim Strafprozess um Strafen geht.',
+			'fr' => 'En procédure civile, il s\'agit de disputes financières, tandis qu\'en procédure pénale, il s\'agit de sanctions.',
+			'it' => 'Nel processo civile si infliggono esclusivamente pene pecuniarie mentre in quello penale si infliggono pene di reclusione. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Beim Zivilprozess geht es um Streitigkeiten zwischen zwei Bürgern, beim Strafprozess um Streitigkeiten zwischen einem Bürger und dem Staat.',
+			'fr' => 'En procédure civile, il s\'agit de dispute entre deux citoyens, tandis qu\'procédure pénale, il s\'agit de disputes entre un citoyen et l\'Etat.',
+			'it' => 'Nel processo civile si tratta di liti tra cittadino e cittadino, nel penale vengono trattate liti tra cittadino e lo stato. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Beim Zivilprozess geht es um Streitigkeiten zwischen zwei Bürgern, beim Strafprozess um strafbare Handlungen eines Bürgers gegen den Staat oder einen seiner Bürger.',
+			'fr' => 'En procédure civile, il s\'agit de dispute entre deux citoyens, tandis qu\'en procédure pénale, il s\'agit d\'infractions d\'un citoyen contre l\'Etat ou un citoyen.',
+			'it' => 'Nel processo civile si tratta di dispute tra due cittadini, nel penale si tratta di atti perseguibili per via d\'ufficio o per diritto di querela. '
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Beim Zivilprozess ist der Staat nicht involviert, beim Strafprozess in der Form der Polizei.',
+			'fr' => 'En procédure civile, l\'Etat n\'est pas impliqué, tandis qu\'en procédure pénale, il l\'est au moyen de la police.',
+			'it' => 'Nel processo civile lo stato non è coinvolto, nel processo penale è coinvolta la polizia. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);
+
+$question = array(
+	'de' => 'Was wird im Jugendstrafgesetz geregelt?',
+	'fr' => 'Qu\'est-ce qui est réglé dans le droit pénal des mineurs?',
+	'it' => 'Cosa viene regolato nel Codice Penale Giovanile?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Verbrechen und Vergehen, welche nur von Jugendlichen begangen werden können',
+			'fr' => 'Les crimes et délits qui peuvent uniquement être commis par des mineurs',
+			'it' => 'Reati e trasgressioni che possono essere commessi solamente da giovani. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Strafen und Massnahmen, die auf die Jugendlichen und ihre Bedüfnisse zugeschnitten sind',
+			'fr' => 'Les peines et mesures qui sont adaptés aux adolescents et leur besoins',
+			'it' => 'Punizioni e sanzioni che sono adattate ai giovani ed alle loro esigenze. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Massnahmen die ergriffen werden, wenn es sich bei einem Opfer einer Straftat um einen Jugendlichen handelt',
+			'fr' => 'Les mesures qui sont prises si la victime d\'une infraction est mineure',
+			'it' => 'Le sanzioni che vengono prese se la vittima è minorenne. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Erziehungsmassnahmen, die Eltern von straffälligen Jugendlichen auferlegt werden',
+			'fr' => 'Des sanctions éducatives qui peuvent être prises à l\'égard de parents de mineurs délinquants',
+			'it' => 'Mezzi educativi che vengono imposti ai genitori di giovani criminali. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][15]);

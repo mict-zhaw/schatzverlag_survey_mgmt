@@ -1,0 +1,640 @@
+
+$question = array(
+	'de' => 'Wie heissen die Parteien in der Bürgschaft?',
+	'fr' => 'Comment s\'appellent les parties d\'un cautionnement?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bürge und Hauptschuldner',
+			'fr' => 'La caution et le débiteur principal',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gläubiger und Staat',
+			'fr' => 'Le débiteur principal et le créancier',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gläubiger und Dritter',
+			'fr' => 'Le créancier et un tiers',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bürge und Gläubiger',
+			'fr' => 'La caution et le créancier',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter einfacher Bürgschaft?',
+	'fr' => 'Qu\'est-ce que le cautionnement simple?',
+	'it' => 'Cos?è una fideiussione?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Einem Freund finanziell unter die Arme zu greifen',
+			'fr' => 'Dépanner un ami financièrement',
+			'it' => 'Una riunione di cittadini di un comune. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Für eine Freundin die Schulden begleichen und gegenüber dem Gläubiger die Administrativarbeit erledigen',
+			'fr' => 'Eponger une dette pour une amie et régler le travail administrativ vis-à-vis du créancier',
+			'it' => 'Un credito.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Für den besten Freund gegenüber dem Gläubiger, im Falle der Zahlungsunfähigkeit des Freundes, für seine Schulden haften (Wobei der Gläubiger Sie erst zur Zahlung anhalten kann, wenn er Ihren Freund erfolglos betrieben hat.)',
+			'fr' => 'épondre des dettes de quelqu\'un en cas d\'insolvabilité de ce dernier vis-à-vis d\'un créancier, celui-ci ne pouvant vous saisir qu\'une fois qu\'il aura en vain intenté des poursuites contre cette personne',
+			'it' => 'Una forma di sicurezza.'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Für die Schuld eines Freundes persönlich haften und auf Begehren des Gläubigers die Bürgschaft auch zahlen.',
+			'fr' => 'Répondre personnellement de la dette d\'un ami et aussi payer cette dernière sur requête du créancier',
+			'it' => 'Una forma di stato.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Wann darf eine natürliche Person eine Bürgschaft eingehen?',
+	'fr' => 'Quand une personne physique peut-elle conclure un cautionnement?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Mit Erlaubnis der Eltern',
+			'fr' => 'Si elle a l\'accord de ses parents',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn sie mündig ist',
+			'fr' => 'Si elle est majeure',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wenn sie urteilsfähig ist',
+			'fr' => 'Si elle est capable de discernement',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn sie handlungsfähig ist',
+			'fr' => 'Si elle a l\'exercice des droits civils',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Durch den Bürgschaftsvertrag verpflichtet sich der Bürge gegenüber dem Hauptschuldner, für die Erfüllung der Schuld einzustehen. Richtig oder falsch?',
+	'fr' => 'Le cautionnement est un contrat par lequel une personne s\'engage envers le créancier à garantir le paiement de la dette contractée par le débiteur. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Peter hat sich bereit erklärt, für die Rückzahlung des Kredites gegenüber der Bank von Eva zu bürgen. Dieses Versprechen muss er schriftlich geben. Richtig oder falsch? ',
+	'fr' => 'Pierre s\'est engagé à être caution pour le remboursement du crédit de Eva auprès d\'une banque. Cette promesse doit être faite par écrit. Vrai ou faux? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Petra und Sandro sind verheiratet. Petra möchte gerne ihrem Kollegen Uwe finanziell unter die Arme greifen und bürgt für ihn für einen Bankkredit. Sandro wehrt sich dagegen und sagt, dass es ohne seine Unterschrift nicht geht. Richtig oder falsch? ',
+	'fr' => 'Petra et Sandro sont mariés. Petra aimerait aider son ami Claude et se porte caution pour un crédit bancaire. Sandro s\'en défend et affirme que cela n\'est pas possible sans sa signature. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Die Solidarbürgschaft ist für den Gläubiger vorteilhafter als alle anderen Bürgschaften. Richtig oder falsch? ',
+	'fr' => 'Le cautionnement solidaire est plus avantageux pour le créancier que toutes les autres formes de cautionnement. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Trudi und Max sind verheiratet. Max hat mit schriftlicher Zustimmung seiner Ehefrau eine einfache Bürgschaft unterzeichnet. Trudi macht Max klar, dass er zwar ihre Zustimmung hat, er jedoch alleine haftet. Richtig oder falsch?',
+	'fr' => 'Magali et Max sont mariés. Max a signé un acte de cautionnement simple avec le consentement de son épouse. Magali explique à Max qu\'il a bien son consentement, mais qu\'il répond seul. Vrai ou faux? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Welche Formvorschriften muss Jim für die Bürgschaft über Fr. 1\'980.- (Schulden seiner Freundin) einhalten?',
+	'fr' => 'Quelles exigences de forme Jim doit-il respecter pour le cautionnement de CHF 1\'980.- (dettes de son amie)?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Schriftlicher Bürgschaftsvertrag und Angabe des Haftungsbetrages',
+			'fr' => 'Contrat de cautionnement écrit et indication du montant total du cautionnement',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Öffentliche Beurkundung und persönliche Unterschrift',
+			'fr' => 'Acte authentique et signature personnelle',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Qualifizierte Unterschrift und handschriftliche Eingabe des Haftungsbetrages',
+			'fr' => 'Signature qualifiée et indication, de sa main, du montant à concurrence duquel il est tenu',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Es gibt keine gesetzlichen Formvorschriften.',
+			'fr' => 'Il n\'y a pas d\'exigences légales concernant la forme',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Was ist ein Bürge?',
+	'fr' => '@',
+	'it' => 'Cos?è un fideussore?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Jemand, der für eine Schuld eines anderen einsteht',
+			'fr' => '@',
+			'it' => 'Una persona che controlla i debiti di un\'altra persona.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Stadtbürger',
+			'fr' => '@',
+			'it' => 'Un cittadino.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Jemand, der im Falle der Nichtbezahlung der Schuld eines Schuldners, die Schuld bezahlt',
+			'fr' => '@',
+			'it' => 'Una persona che paga i debiti di un\'altra persona in caso di mancato pagamento'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein schweizerischer Staatsbürger',
+			'fr' => 'Un cittadino Svizzero.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter der Aussage "bürgen tut würgen"?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Bürge wird vom Schuldner gewürgt.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Bürgschaft erlaubt, den Gläubiger "in die Mangel zu nehmen".',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Schuldner kann Druck auf den Bürgen ausüben, was die Zahlung der Schuld angeht.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Eine Bürgschaft ist mit Vorsicht einzugehen, da sie den Bürgen finanziell ruinieren kann.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Wann erlischt eine Bürgschaft?',
+	'fr' => 'Un cautionnement s\'éteint:',
+	'it' => 'Quando termina una fideiussione?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Spätestens nach 1 Jahr.',
+			'fr' => 'au maximum après 1 an',
+			'it' => 'Al più tardi dopo 1 anno.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Spätestens nach 20 Jahren von Gesetzes wegen.',
+			'fr' => 'au maximum après 20 ans en vertu de la loi',
+			'it' => 'Al più tardi dopo 20 anni per via di legge.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Spätestens nach 10 Jahren.',
+			'fr' => 'au maximum après 10 ans',
+			'it' => 'Al più tardi dopo 10 anni.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn der Hauptschuldner seine Bürgschaftsverpflichtung abstreitet.',
+			'fr' => 'si le débiteur principal nie les obligations liées au cautionnement',
+			'it' => 'Quando il debitore principale rinnega i suoi doveri di fideussore.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Wann kann ein Solidarbürge vom Gläubiger belangt werden?',
+	'fr' => 'Quand une caution solidaire peut-elle être saisie par le créancier?',
+	'it' => 'Quando il fideussore può essere citato dal creditore per rispondere solidarmente ad un debito?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wenn die Parteien vor Gericht gehen',
+			'fr' => 'Si les parties vont devant un tribunal',
+			'it' => 'Quando le parti sono in giudizio.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Erst nachdem der Gläubiger den Schuldner erfolglos gemahnt hat',
+			'fr' => 'Uniquement après que le créancier a sommé en vain le débiteur.',
+			'it' => 'Solo dopo aver sollecitato inutilmente il debitore.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Erst nachdem der Gläubiger den Schuldner erfolglos betrieben hat',
+			'fr' => 'Uniquement après que le créancier a en vain intenté des poursuites contre le débiteur.',
+			'it' => 'Solo dopo che il creditore ha perseguitato inutilmente il debitore.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Niemals',
+			'fr' => 'Jamais',
+			'it' => 'Mai'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Was passiert, wenn die zwingenden Formvorschriften für den Bürgschaftsvertrag von den Parteien nicht eingehalten werden?',
+	'fr' => 'Quelle est la conséquence du non respect des exigences de formes légales pour l\'acte de cautionnement?',
+	'it' => 'Cosa succede se le forme vincolanti per un contratto di fideiussione non vengono rispettate dalle parti in causa?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Vertrag ist nichtig.',
+			'fr' => 'nullité de l\'acte',
+			'it' => 'Il contratto è nullo.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Keine Wirkung, der Vertrag ist trotzdem gültig.',
+			'fr' => 'pas d\'effet, l\'acte est malgré tout valable',
+			'it' => 'Nessuna conseguenza, il contratto è comunque valido.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Formvorschriften sind nicht wichtig.',
+			'fr' => 'annulabilité de l\'acte',
+			'it' => 'Il contratto è contestabile.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Vertrag löst sich auf.',
+			'fr' => 'dissolution de l\'acte',
+			'it' => 'Il contratto si annulla da se.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Die Bürgschaft ist unmittelbar mit dem Bestehen einer gültigen Hauptschuld verknüpft. Ist die Hauptschuld ungültig oder fällt sie weg, besteht keine Bürgschaftsverpflichtung mehr. Richtig oder falsch?',
+	'fr' => 'Le cautionnement est directement lié à l\'existence d\'une dette principale valable. Si la dette principale n\'est pas valable ou si elle cesse d\'exister, il n\'y a plus d\'obligations liées au cautionnement. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Sowohl bei der einfachen Bürgschaft wie auch bei der Solidarbürgschaft ist es möglich, dass sich mehrere Bürgen für die gleiche Schuld verbürgen. Richtig oder falsch? ',
+	'fr' => 'Autant pour le cautionnement simple que pour le cautionnement solidaire, il est possible que plusieurs personnes soient caution de la même dette. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Lilian ist der Meinung, dass jede Bürgschaft jederzeit innert 3 Monaten aufgekündigt werden kann. Richtig oder falsch? ',
+	'fr' => 'Lilian affirme que tout cautionnement peut être résilié dans un délai de trois mois. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Moritz ist reich und grosszügig. Er hält insgesamt 11 Bürgschaften verschiedenster Art. Sein Sohn ist besorgt, denn beim Tod seines Vaters werden die Bürgschaften auf ihn übergehen. Richtig oder falsch? ',
+	'fr' => 'Maurice est riche et généreux. Il est caution de 11 cautionnements de tous genres. Son fils est inquiet, car au décès de son père, il devra reprendre ces cautionnements. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Ohne gegenteilige Vereinbarung haftet der Bürge für welchen der nachstehenden Geldbeträge?',
+	'fr' => 'Sans autre convention, la caution répond des montants suivants:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Hauptschuld, verfallene und laufende Jahreszinsen, allfällige Betreibungskosten',
+			'fr' => 'De la dette principale, des intérêts courants pour l\'année et des intérêts annuels échus, le cas échéant, des frais de poursuite',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Verzugszinsen',
+			'fr' => 'Des intérêts moratoires',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Betreibungskosten und den verfallenen Jahreszins',
+			'fr' => 'Des frais de poursuite et des intérêts échus d\'une année',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Keine weiteren Beträge',
+			'fr' => 'D\'aucun autre montant',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);
+
+$question = array(
+	'de' => 'Zita lebt seit 2 Monaten von Reto durch richterliches Urteil getrennt. Nun möchte sie für eine Freundin eine Solidarbürgschaft unterzeichnen, damit diese ihr Café eröffnen kann. Zita meint dafür Retos schriftliche Zustimmung zu benötigen. Richtig oder falsch?',
+	'fr' => 'Claire est séparée son marie depuis deux mois. Elle désire à présent signer un acte de cautionnement solidaire pour une amie, afin que cette dernière puisse ouvrir son café. Claire pense avoir besoin de l\'accord écrit de son mari. Vrai ou faux?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][10]);

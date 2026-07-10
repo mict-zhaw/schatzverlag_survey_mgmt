@@ -1,0 +1,769 @@
+
+$question = array(
+	'de' => 'Welches sind die nächsten Erben eines Erblassers?',
+	'fr' => '@',
+	'it' => 'Quali sono i prossimi eredi di un deceduto?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Seine Nachkommen',
+			'fr' => '@',
+			'it' => 'I suoi discendenti.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Seine Geschwister und Eltern.',
+			'fr' => '@',
+			'it' => 'I suoi fratelli e sorelle come anche i genitori.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Sein überlebender Ehegatte',
+			'fr' => '@',
+			'it' => 'Il coniuge sopravvissuto.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Diejenigen, welche er durch ein Testament einsetzt',
+			'fr' => '@',
+			'it' => 'Coloro che sono citati nel testamento.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter "enterben"?',
+	'fr' => '@',
+	'it' => 'Cosa s?intende con diseredare?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ein Testament schreiben',
+			'fr' => '@',
+			'it' => 'Escludere un\'erede dall\'eredità.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Einem Erben den Pflichtteil entziehen;  er wird von der Erbschaft ausgeschlossen.',
+			'fr' => '@',
+			'it' => 'Sottrarre ad un\' erede la porzione legittima.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Einem Erben den Pflichtteil zusprechen',
+			'fr' => '@',
+			'it' => 'Mettere un\'erede sulla porzione legittima.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Testament rückgängig machen',
+			'fr' => '@',
+			'it' => 'Ritirare un testamento.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Zu welchem Zeitpunkt erwerben die Erben die Erbschaft?',
+	'fr' => '@',
+	'it' => 'In quale momento gli eredi hanno diritto all\'eredità?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1 Monat nach Ableben des Erblassers',
+			'fr' => '@',
+			'it' => 'Dopo che l\'ufficio incaricato ha emesso il certificato di successione.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'erst nach der Trauerfeier',
+			'fr' => '@',
+			'it' => 'Dopo che è stato steso l\'inventario dell\'eredità.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'mit dem Tod des Erblassers',
+			'fr' => '@',
+			'it' => 'Con la morte del testatore. (colui che lascia un\'eredità)'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'wenn der Notar das Erbschaftsinventar aufgenommen hat',
+			'fr' => '@',
+			'it' => 'Con la firma del contratto ereditario.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Innert welcher Frist kann ein Erbe die Erbschaft ausschlagen?',
+	'fr' => '@',
+	'it' => 'Entro quale limite un\'erede può rinunciare all\'eredità?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'innert 3 Monaten',
+			'fr' => '@',
+			'it' => 'L\'erede deve rinunciare entro 180 giorni dopo aver preso conoscenza dell\'eredità.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'sofort',
+			'fr' => '@',
+			'it' => 'Immediatamente dopo averne preso conoscenza presso l\'ufficio ereditario.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'innert 400 Tagen',
+			'fr' => '@',
+			'it' => 'Secondo la legge Svizzera una rinuncia è solamente possibile se l\'eredità è indebitata.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'niemals',
+			'fr' => '@',
+			'it' => 'L\'erede può rinunciare fino a quando l\'eredità non è stata suddivisa tra gli eredi.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Erbfolge (d.h. die Übernahme von Vermögen und Schulden) wird durch das Gesetz oder durch den Willen des Erblassers (Testament / Erbvertrag) geregelt. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'La successione (beni attivi e passivi) viene regolata dalla legge o tramite il volere dell\'esecutore (testamento o contratto di successione).'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Hat der Erblasser keine Erben, so fällt die Erbschaft an den Kanton. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Se il defunto non ha nessun ereditario l\'eredità passa alla Confederazione Svizzera.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Die Erbfolge wird durch das ZGB geregelt.',
+	'fr' => 'La dévolution est réglée dans le CC.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Paula ist der Meinung, dass sie ihren frisch geschiedenen Ehemann beerben kann; schliesslich waren sie 35 Jahre lang verheiratet. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Daniela è dell\'opinione che può ereditare dal marito dal quale si è divorziata da poco; in fin\' dei conti sono stati sposati per ben 35 anni.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Jedermann, der urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, kann seinen letzten Willen in einem Testament festhalten. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Ogni persona che ha compiuto i 18 anni ed è capace di discernimento può stendere il proprio testamento.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Der 17-jährige Tom ist schwer krank. Er möchte gerne, dass nach seinem Ableben sein bester Freund Tim sein Moped bekommt und schreibt ein entsprechendes Testament. Freundin Helen sagt ihm, dass er nach Gesetz noch zu jung sei, ein gültiges Testament zu schreiben. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Tommaso ha 17 anni ed è gravemente ammalato. Vorrebbe che dopo la sua morte il suo migliore amico Valentino ricevesse il suo motorino e lo scrive così nel testamento. La sua amica Simona gli dice che data la sua età per legge non è possibile fare un testmento.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Edith hat soeben ihren Ehemann verloren. Aus dessen erster Ehe sind zwei Kinder vorhanden. Wie hoch ist der gesetzliche Erbanspruch von Edith?',
+	'fr' => '@',
+	'it' => 'Maria ha appena perso il marito. Dal suo primo matrimonio sono nati due figli. A quanto ammonta la parte di Maria?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1/3',
+			'fr' => '@',
+			'it' => '1/3'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '1/2',
+			'fr' => '@',
+			'it' => '1/2'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3/4',
+			'fr' => '@',
+			'it' => '3/4'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'alles',
+			'fr' => '@',
+			'it' => 'tutto'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Timo ist am Ende seines erfüllten Single-Lebens angekommen. Er ist der Meinung, dass er  seinen treuen Hund Lollypop als Erben einsetzen kann. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Giorgio è alla fine della sua vita da single. E\' dell\'opinione che possa dare l\'eredità al suo fedele cane \'Fuffi\'.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Wer sind die Erben des ersten Stammes?',
+	'fr' => 'Qui sont les héritiers du premier degré?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Kinder',
+			'fr' => 'enfants',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ehegatte',
+			'fr' => 'époux',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Eltern',
+			'fr' => 'parents',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Cousine, Cousin',
+			'fr' => 'cousin, cousine',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Der Erblasser hinterlässt seinen Ehegatten und drei Kinder. Die Erbmasse beträgt nach der güterrechlichen Teilung CHF 90\'000.-. Wie viel erhält jedes Kind? ',
+	'fr' => 'Le défunt avait une épouse et trois enfants. Après la liquidation du régime matrimonial, la masse héréditaire s\'élève à CHF 90\'000.-. Combien reçoit chaque enfant?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'CHF   5\'000,.',
+			'fr' => 'CHF 5\'000.-',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'CHF 15\'000,-',
+			'fr' => 'CHF 15\'000.-',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'CHF 20\'000,-',
+			'fr' => 'CHF 20\'000.-',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'CHF 25\'000,-',
+			'fr' => 'CHF 25\'000.-',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Was ist mit "Willensvollstrecker" gemeint?',
+	'fr' => '@',
+	'it' => 'Cosa s\'intende con esecutore dell\'eredità?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Eine Vertrauensperson, die mit der Durchführung der Erbteilung beauftragt ist.',
+			'fr' => '@',
+			'it' => 'Una persona di fiducia con l\'incarico di eseguire la divisione dell\'eredità.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Notar, der das Testament vor den Erben verliest.',
+			'fr' => '@',
+			'it' => 'Un notaio che legge il testamento di fronte agli eredi.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ein Mediator, der zwischen den streitenden Erben schlichtet.',
+			'fr' => '@',
+			'it' => 'Un mediatore che placa le liti tra gli eredi.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ein Beamter, der die überschuldete Erbschaft liquidiert.',
+			'fr' => '@',
+			'it' => 'Un impiegato del comune che liquida l\'eredità indebitata.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Berta möchte ihren Ehemann gegenüber den beiden Söhnen erbrechtlich bevorteilen. Was muss sie dazu vorkehren?',
+	'fr' => '@',
+	'it' => 'Francerca vuole avvantaggiare successoriamente il marito nei confronti dei figli. Cosa deve fare?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sie muss ihre Söhne zu einem Erbverzicht überreden.',
+			'fr' => '@',
+			'it' => 'Deve convincere i figli a rinunciare all\'eredità.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie muss ihre Söhne auf den Pflichtteil setzen.',
+			'fr' => '@',
+			'it' => 'Deve mettere i figli sulla porzione legittima.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Sie kann ihre Söhne enterben.',
+			'fr' => '@',
+			'it' => 'Può diseredare i figli.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sie kann ihren Ehemann gar nicht erbrechtlich bevorteilen.',
+			'fr' => '@',
+			'it' => 'Non è possibile avvantaggiare il marito.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Wie muss ein Testament verfasst werden, damit es einer allfälligen Anfechtung stand hält?',
+	'fr' => '@',
+	'it' => 'Come dev?essere steso un testamento per poter sostenere ogni impugnamento di quest?ultimo?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'handschriftlich, datiert und auf privatem Briefpapier',
+			'fr' => '@',
+			'it' => 'Redatto a mano su carta formato A4 e provvisto di data.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'mit der Schreibmaschine geschrieben und persönlich unterschrieben',
+			'fr' => '@',
+			'it' => 'Scritto con la macchina da scrivere e firmato personalmete.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'vom Notar verfasst, persönlich unterschrieben und datiert',
+			'fr' => '@',
+			'it' => 'Redatto dal notaio, firmato e datato personalmente.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'handschriftlich, persönlich datiert und unterschrieben',
+			'fr' => '@',
+			'it' => 'Redatto personalmente e per intero a mano, firmato e datato personalmente.'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Paul ist gestorben und hinterlässt seiner Ehefrau Klara und seinem Sohn Xaver nur Schulden. Wie sollten die Erben vorgehen?',
+	'fr' => '@',
+	'it' => 'Paolo è deceduto e lascia alla moglie Clara ed al figlio Matteo solo un\'eredità irrisoria. 
+Quali sono le possibilità per acquisire l\'eredità?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sie sollten die Erbschaft ausschlagen.',
+			'fr' => '@',
+			'it' => 'Ogni erede può chiedere un\'inventario ufficiale.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie sollten nur mit Hilfe eines Notars die Erbschaft annehmen.',
+			'fr' => '@',
+			'it' => 'Ogni erede può chiedere la liquidazione dell\'eredità.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Sie sollten die Erbschaft verprassen.',
+			'fr' => '@',
+			'it' => 'Tutti e due possono contestare di essere eredi.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sie können gar nichts machen.',
+			'fr' => '@',
+			'it' => 'Ognuno dei due può rinunciare all\'eredità.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Was verstehen Sie unter "Pflichtteil"?',
+	'fr' => '@',
+	'it' => 'Cosa s?intende per porzione legittima?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Teil der Erbschaft, den der Erblasser als Erbschaftssteuern zahlen muss.',
+			'fr' => '@',
+			'it' => 'Quella parte dell\'eredità che il defunto deve pagare come tassa di successione.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Mindestanteil bzw. Quote der Erbschaft, welcher den pflichtteilsberechtigten Erben zusteht und über die der Erblasser nicht frei verfügen kann.',
+			'fr' => '@',
+			'it' => 'Parte o quota minima dell\'eredità che è dovuta agli eredi per via di legge e sulla quale il defunto non può disporre liberamente.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Quote der Erbschaft, über welche der Erblasser frei verfügen kann.',
+			'fr' => '@',
+			'it' => 'Parte dell\'eredità sulla quale il defunto può disporre liberamente.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Mindestanteil der Erbschaft, welcher der Erbe seinen Enkeln zukommen lassen muss.',
+			'fr' => '@',
+			'it' => 'Parte minima dell\'eredità che il defunto deve lasciare ai suoi nipoti.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Das Testament ist ein einseitiges Rechtsgeschäft und kann jederzeit vom Erblasser widerrufen, abgeändert oder vernichtet werden. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Il testamento è un negozio unilaterale a causa di morte e può essere corretto, revocato o distrutto in ogni momento dal testatore (colui che stende il testamento).'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Beim Erbvertrag schliessen die Erben des Erblassers einen Vertrag über die Erbschaft und vereinbaren, wer welchen Vermögensbestandteil bekommt. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Col contratto di successione gli eredi del testatore stabiliscono tra loro che parte dell\'eredità gli spetta.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Notar Paul erklärt Martha, dass sie zwischen einem öffentlichen und einem eigenhändigen Testament wählen kann. Ein mündliches Testament hingegen könne sie nur in Notfällen machen. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Il notaio Paolo spiega a Michela che può scegliere tra un testamento pubblico o uno redatto a mano. Un testamento orale è solo possibile in casi d\'emergenza.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Pflichtteilsberechtigte Erben sind die Nachkommen, die Eltern und der Ehegatte bzw. der eingetragene Partner. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Gli eredi con diritto alla porzione legittima sono i figli, i genitori e il/la coniuge rispettivamente il partner registraro ufficialmente.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);
+
+$question = array(
+	'de' => 'Hat der Erblasser keine Erben, so fällt die Erbschaft an den Kanton. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Se il defunto non ha nessun ereditario l\'eredità passa alla Confederazione Svizzera.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][0]);

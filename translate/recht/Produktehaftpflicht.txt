@@ -1,0 +1,259 @@
+
+$question = array(
+	'de' => 'Bei welchem dieser Beispiele handelt es sich nicht um ein Produkt im Sinne des Produktehaftpflichtgesetzes (PrHg Art.3)?',
+	'fr' => 'Qu\'est-ce qui n\'est pas un produit au sens de la loi sur la responsabilité du fait des produits (LRFP)?',
+	'it' => 'In quale di questi esempi non si tratta di un prodotto nel senso della legge sulla responsabilita dei prodotti (Art. 3)?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Strom, der vom Elektrizitätswerk geliefert wird',
+			'fr' => 'l\'électricité fournie par la centrale électrique',
+			'it' => 'Elettricità, che viene erogata dalla centrale elettrica.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ein Handy, das beim Fachhändler gekauft wurde',
+			'fr' => 'un téléphone portable acheté dans un magasin spécialisé',
+			'it' => 'Un telefonino che è stato comprato in un negozio specializzato.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ein Kopfsalat vom Hof des benachbarten Bauern',
+			'fr' => 'une salade achetée chez le voisin agriculteur',
+			'it' => 'Una lattuga del campo del contadino a fianco.'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Kopfsalat, der gewaschen, geschnitten und verpackt beim Lebensmittelhändler gekauft wird',
+			'fr' => 'une salade, lavée, coupée et emballée qui est achetée chez un distributeur',
+			'it' => 'La lattuga che viene comprata già lavata, tagliata ed imballata bella e pronta dal rivenditore di generi alimentari. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => 'Bei wem handelt es sich nicht um einen Hersteller im Sinne des Produktehaftpflichtgesetzes (vgl. PrHG Art. 2)?',
+	'fr' => 'Qui est un producteur au sens la loi sur la responsabilité du fait des produits (LRFP)?',
+	'it' => 'In quali di questi esempi non si tratta di un produttore nel senso della legge sulla responsabilità dei prodotti (confronta Art. 2)?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bei der Firma, welche die Autoreifen für ein Auto liefert',
+			'fr' => 'l\'entreprise qui fournit des pneus pour une voiture',
+			'it' => 'Una ditta che fornisce pneumatici per auto.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Firma ',
+			'fr' => 'l\'entreprise "HotPen" qui achète des stylos en Chine et écrit "HotPen" dessus',
+			'it' => 'La ditta \'HotPen\', che compra penne in Cina e le etichetta con la scritta \'HotPen\'.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Bei der Firma, welche Spielzeuge aus China eingeführt hat, aber nicht mehr weiss, von welcher Firma sie diese gekauft hat',
+			'fr' => 'l\'entreprise qui importe des jouets de Chine qui ne sait plus chez qui elle les a acheté',
+			'it' => 'La ditta che ha importato giocattoli dalla Cina ma non sa più da quale ditta. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Bei der Firma, welche eine grosse Anzahl Skis wegen Fehlerhaftigkeit vernichten wollte und der die Skis vom Firmengelände gestohlen wurden, bevor sie dies erledigen konnte',
+			'fr' => 'l\'entreprise qui voulait détruire un grand nombres de skis défectueux mais dont les skis ont été volé dans l\'enceinte de l\'entreprise',
+			'it' => 'La ditta che voleva distruggere una partita di sci per errori di produzione, i quali però sono stati rubati prima di averlo potuto fare.'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => 'Herr Huber ist ein passionierter Bastler und stellt vor seiner Garage eine Seifenkiste her. Als Huber abwesend ist, sieht sein Nachbar Mettler das Gefährt und will es ausprobieren. Weil auf der Fahrt die Achse bricht, stürzt Mettler in einen Graben und bricht sich das Bein. Muss Huber nun dem Mettler die Arztkosten erstatten (PrHG Art. 5)?',
+	'fr' => 'M. Huber est bricoleur. Devant son garage, il a entreposé un véhicule de sa fabrication. En son absence, son voisin Clerc voit l\'engin et veut l\'essayer. Un axe se rompt pendant la course et Clerc se casse une jambe en finissant dans un fossé. Huber doit-il les frais médicaux à Clerc (art. 5 LRFP)?',
+	'it' => 'Il signor Bianchi è un accanito hobbista e costruisce un automobile in legno a quattro ruote senza motore. In un momento di assenza del signor Bianchi il suo vicino vede la macchina e vuole provarla. Durante la corsa si svita un asse ed il vicino si rompe una gamba cadendo. Il signor Bianchi è tenuto ora a risarcire i costi medici del suo vicino per l?accaduto (Art. 5)?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja, weil er das Produkt selber hergestellt hat.',
+			'fr' => 'oui, car il a produit l\'appareil',
+			'it' => 'Sì, perchè ha costruito da se la macchina con le proprie mani. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nein,weil er das Produkt nicht in den Verkehr gebracht hat. Er wollte die Seifenkiste nur für sich alleine gebrauchen und hat Mettler diese nicht verkauft.',
+			'fr' => 'non, car il n\'a pas distribué l\'engin. Il voulait lui-même utiliser l\'engin et ne l\'avait pas vendue à Clerc',
+			'it' => 'No, perchè non ha messo in circolazione il prodotto (la macchina). Bianchi voleva usare la macchina solo per se stesso e non l\'ha venduta al vicino. '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja. weil er die Seifenkiste hätte verstecken müssen, damit Mettler sie nicht einfach wegnehmen kann.',
+			'fr' => 'oui, car il aurait dû cacher l\'engin, afin que Clerc ne puisse le trouver',
+			'it' => 'Sì, perchè avrebbe dovuto nascondere la macchina alla vista di estranei. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein, weil er nicht wusste, dass die Seifenkiste einen Fehler hat.',
+			'fr' => 'non, car il ne savait pas que l\'axe était défectueux',
+			'it' => 'No, perchè non sapeva che la macchina era difettosa. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => 'Herr Meier hat 2010 einen Skiunfall (Beinbruch) erlitten, der auf eine fehlerhafte Bindung des ihm bekannten Herstellers zurückzuführen ist. Wann verjähren seine Ansprüche gegenüber dem Hersteller (PrHG Art. 9)?',
+	'fr' => 'En 2010, M. Müller a eu un accident de ski causé par une fixation défectueuse. Quand ses prétentions contre le fabricant se prescrivent-elles?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nach 1 Monat',
+			'fr' => 'après 1 mois',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nach 3 Jahren',
+			'fr' => 'après 3 ans',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Nach 15 Jahren',
+			'fr' => 'après 15 ans',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nach 10 Jahren',
+			'fr' => 'après 10 ans',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => 'Frau Müller hat 2002 einen Skiunfall, indem sie mit einer anderen Skifahrerin zusammenstösst. Sie gibt sich selber die Schuld am Unfall, weil sie vermutet, zu schnell unterwegs gewesen zu sein. Erst nach acht Jahren, also 2010, erfährt sie, dass der Bindungshersteller in diesem Jahr viele fehlerhafte Bindungen in Verkehr gebracht hat und ihr Unfall vermutlich auf die fehlerhafte Bindung zurückzuführen ist. Sind ihre Ansprüche gegenüber dem Hersteller verjährt?',
+	'fr' => 'En 2002, Mme Müller a un accident de ski et a percuté une autre skieuse. Elle se donne elle-même la faute, car elle estime avoir été trop rapide. Huit ans après, donc en 2010, elle apprend qu\'un fabricant de fixation a mis en circulation des fixations défectueuses et que l\'accident était probablement dû à ce défaut. Ses prétentions vis-à-vis du producteur sont-elles prescrites?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja, weil PrHG Art. 9 eine Verjährungsfrist von 3 Jahren vorsieht.',
+			'fr' => 'Oui, parce que l\'art. 9 LRFP prévoit un délai de prescription de 3 ans',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nein, weil Frau Müller erst jetzt Kenntnis vom Fehler der Herstellers bekommen hat, sind ihre Ansprüche noch nicht verjährt, sondern erst 2013 (PrGH Art. 9).',
+			'fr' => 'Non. Puisque Mme Müller vient seulement de prendre connaissance du défaut, ses prétentions ne se prescrivent pas en 2010 mais en 2013 (art. 9 LRFP)',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Frau Müller kann keine Ansprüche mehr geltend machen. Sie hätte früher reagieren müssen.',
+			'fr' => 'Mme Mèller ne peut plus faire valoir de prétentions, elle aurait dû agir plus vite.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Warum soll sie Ansprüche geltend machen? Sie hat vor dem Gericht keine Chance auf Ansprüche.',
+			'fr' => 'Pourquoi ferait-elle valoir des prétentions? Devant un tribunal est serait sans la moindre chance',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Il signor Rossi ha avuto un incidente di sci nel 2010 (frattura di una gamba) conseguenza di un attacco difettoso di un conosciuto produttore. Quando decadono (o vanno in prescrizione) le sue pretese verso il produttore (Art. 9)?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Dopo 1 anno, cioè nel 2011.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Dopo 3 anni, cioè nel 2013.'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Dopo 5 anni, cioè nel 2015.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Dopo 10 anni, cioè nel 2020.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Il signor Tomba provoca un incidente di sci nel 2002 sbattendo contro un altro sciatore. Si assume la colpa perchè convinto di essere andato troppo veloce. Solo dopo otto anni, cioè nel 2010, viene a sapere che il produtore degli attacchi proprio in quell?anno ha prodotto molti attacchi difettosi e che il suo incidente provabilmente è stato causato proprio da uno di questi attacchi difettosi. Le pretese del signor Tomba verso il produttore sono decadute (prescritte)? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Sì, perchè Art. 9 della legge sulla responsabilità dei prodotti prevede la prescrizione dopo tre anni. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'No, perchè il signor Tomba venendo solamente ora a conoscenza del difetto del produttore le sue pretese non sono ancora andate in prescrizione. Lo saranno solamente nel 2013 (Art. 9 ).'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][14]);

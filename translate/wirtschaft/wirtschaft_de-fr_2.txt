@@ -1,0 +1,1498 @@
+$question = array(
+	'de' => 'Welches ist KEIN Element des Risiko-Managements?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Risiko erkennen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Risiko einschätzen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Risiko vermindern',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Risiko verneinen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Das Solidaritätsprinzip im Versicherungswesen lautet, dass einer aus der Gemeinschaft für andere solidarisch haftet. Diese Aussage ist',
+	'fr' => 'Le principe de solidarité en matière d’assurances signifie qu’un membre de la communauté répond solidairement pour les autres. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Das Solidaritätsprinzip im Versicherungswesen lautet, dass Mitglieder einer Gemeinschaft Beiträge in eine gemeinsame von der Versicherungsgesellschaft verwaltete Kasse zahlen, damit daraus im individuellen Schadensfall Entschädigungen geleistet werden können. Diese Aussage ist',
+	'fr' => 'Le principe de solidarité en matière d’assurances signifie que les membres d’une communauté paient des cotisations dans une caisse commune, cette dernière servant à  payer une indemnisation dans un cas de préjudice individuel. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Unfallversicherung gehört zu den',
+	'fr' => 'L’assurance accident fait partie des ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Personenversicherungen',
+			'fr' => 'assurances de personnes',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sachversicherungen',
+			'fr' => 'assurances de choses',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vermögensversicherungen',
+			'fr' => 'assurances de patrimoine',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sozialversicherungen',
+			'fr' => 'assurances sociales',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Privathaftpflichtversicherung zählt zu den',
+	'fr' => 'L’assurance privée de responsabilité civile fait partie des ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Personenversicherungen',
+			'fr' => 'assurances de personnes',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sachversicherungen',
+			'fr' => 'assurances de choses',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vermögensversicherungen',
+			'fr' => 'assurances de patrimoine',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sozialversicherungen',
+			'fr' => 'assurances sociales',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Kaskoversicherung gehört zu den',
+	'fr' => 'L’assurance casco fait partie des ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Personenversicherungen',
+			'fr' => 'assurances de personnes',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sachversicherungen',
+			'fr' => 'assurances de patrimoine',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vermögensversicherungen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sozialversicherungen',
+			'fr' => 'assurances sociales',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Arbeitslosenversicherung zählt zu den',
+	'fr' => 'L’assurance chômage fait partie des ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Personenversicherungen',
+			'fr' => 'assurances de personnes',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sachversicherungen',
+			'fr' => 'assurances de choses',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Vermögensversicherungen',
+			'fr' => 'assurances de patrimoine',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sozialversicherungen',
+			'fr' => 'assurances sociales',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Sachversicherung schützt vor den finanziellen Folgen bei Beschädigung oder Verlust von Hab und Gut. Diese Aussage ist',
+	'fr' => 'L\'assurance de choses couvre des préjudices survenus suite à  un endommagement, une destruction ou soustraction de choses. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Personenversicherungen umfassen die Kranken-, Unfall- und Lebensversicherungen. Diese Aussage ist',
+	'fr' => 'L\'assurance de personnes couvre tous les types d\'assurances par lesquels des personnes sont assurées en matière de frais de traitement médical, de perte de gain, de décès ou de vieillesse. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Bei einer wöchentlichen Arbeitszeit von mindestens 8 Stunden sind mit dem UVG auch Unfälle in der Freizeit mitversichert. Diese Aussage ist
+',
+	'fr' => 'A partir de 8 heures de travail hebdomadaire, les accidents non professionnels sont également assurés selon la LAA. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Kollektivversicherungen betreffen eine einzelne Person oder eine einzelne Sache. Diese Aussage ist',
+	'fr' => 'Les assurances collectives concernent des individus ou une chose individuelle. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die SUVA ist ein Beispiel einer privatrechtlichen Versicherungsgesellschaft. Diese Aussage ist',
+	'fr' => 'La SUVA est un exemple d’une société d’assurance de droit privé. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => '"Die Mobiliar" ist eine privatrechtliche Versicherungsgesellschaft. Diese Aussage ist',
+	'fr' => '"La Mobilière" est une société d’assurance de droit privé. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Bei der Grundversicherung nach KVG können die Versicherer das Höchsteintrittsalter selber bestimmen. Diese Aussage ist',
+	'fr' => 'Les assureurs peuvent fixer eux-mêmes l\'âge d\'entrée maximal concernant l\'assurance de base. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Eine Krankheit ist jede Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit, die nicht Folge eines Unfalls ist und die eine medizinische Untersuchung oder Behandlung erfordert oder eine Arbeitsunfähigkeit zur Folge hat.  Diese Aussage ist',
+	'fr' => 'Est réputée maladie toute atteinte à  la santé physique, mentale ou psychique qui n’est pas due à  un accident et qui exige un examen ou un traitement médical ou provoque une incapacité de travail. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Krankenversicherungsgesellschaften bieten zur gesetzlichen Deckung nach KVG auch Zusatzversicherungen an. Bei diesen
+besteht kein Recht auf Annahme, d.h. die Versicherer können einen Antrag ablehnen. Diese ist Aussage ist',
+	'fr' => 'L\'assurance complémentaire n\'étant pas obligatoire, l\'assureur est libre d\'accepter ou de rejeter une demande. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Jede versicherungspflichtige Person muss in die Grundversicherung nach KVG aufgenommen werden. Es findet aber eine Prüfung des Gesundheitszustandes statt. Diese Aussage ist',
+	'fr' => 'Chaque personne soumise à  l’assurance obligatoire doit être acceptée dans l’assurance de base. On procède cependant une vérification de l’état de santé. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Ein Wechsel der Grundversicherung nach KVG ist jederzeit möglich. Diese Aussage ist',
+	'fr' => 'On peut à tout moment résilier son contrat pour l\'assurance de base, et choisir une compagnie dont les primes sont moins élevées. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Versicherte in bescheidenen wirtschaftlichen Verhältnissen haben Anspruch auf Prämienverbilligung, d.h. Subvention, die entweder an den Versicherten oder direkt an die Krankenkasse bezahlt wird. Diese Aussage ist',
+	'fr' => 'Les assurés de condition économique modeste ont droit à  une réduction de leurs primes. Cela est fait sous forme de subventions qui sont soit payées à l\'assuré ou directement à la caisse maladie. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Wer von den folgenden Personengruppen ist in der Schweiz obligatorisch unfallversichert?',
+	'fr' => 'En Suisse, lequel de ces groupes est obligatoirement assuré contre les accidents? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Selbständigerwerbende',
+			'fr' => 'les indépendants ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Hausfrauen und -männer',
+			'fr' => 'les personnes s\'occupant de tâches éducatives',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Rentnerinnen und Rentner',
+			'fr' => 'les retraité(e)s',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Arbeitnehmende',
+			'fr' => 'les salarié(e)s',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welcher Vorsorgebereich der Schweiz ist freiwillig?',
+	'fr' => 'En Suisse, quel secteur de prévoyance est facultatif?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1. Säule',
+			'fr' => '1er pilier',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2. Säule',
+			'fr' => '2e pilier',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3. Säule',
+			'fr' => '3e pilier',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '--',
+			'fr' => '--',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die berufliche Vorsorge bildet die',
+	'fr' => 'La prévoyance professionnelle appartient au',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1. Säule',
+			'fr' => '1er pilier',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2. Säule',
+			'fr' => '2e pilier',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3. Säule',
+			'fr' => '3e pilier',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '--',
+			'fr' => '--',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die gebundene Vorsorge mittels Bank- oder Versicherungssparen gehört zur',
+	'fr' => 'La prévoyance liée au moyen d\'une épargne bancaire ou d\'une épargne d\'assurance constitue le ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1. Säule',
+			'fr' => '1er pilier',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2. Säule',
+			'fr' => '2e pilier',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3. Säule',
+			'fr' => '3e pilier',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '--',
+			'fr' => '--',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Beiträge an die erste Säule unseres Vorsorgesystems werden je zur Hälfte vom Arbeitgeber und Arbeitnehmer getragen. Diese Aussage ist',
+	'fr' => 'Les cotisations aux premier et deuxième pilier du système de prévoyance suisse sont réparties par moitié entre l\'employé et l\'employeur. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Erwerbsersatzordnung EO ersetzt Personen, die Militärdienst oder Zivildienst absolvieren, einen Teil des Erwerbsausfalls. Diese Aussage ist',
+	'fr' => 'Le régime des allocations pour perte de gain (APG) compense une partie de la perte de gain des personnes qui accomplissent un service militaire, civil ou de protection civile. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die folgende Versicherung deckt einen Teil des Lohnausfalls bei Mutterschaft:',
+	'fr' => 'Cette assurance couvre une partie de la perte de gain en cas de maternité: ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'EO',
+			'fr' => 'APG',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'AHV',
+			'fr' => 'AVS',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'IV',
+			'fr' => 'AI',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'ALV',
+			'fr' => 'AC',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche der folgenden Versicherungen ist freiwillig?',
+	'fr' => 'Laquelle de ces assurances est facultative?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gebäudefeuerversicherung',
+			'fr' => 'Assurance immobilière',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Haftpflichtversicherung für Motorfahrzeuge',
+			'fr' => 'Assurance véhicule ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Hausratversicherung',
+			'fr' => 'Assurance ménage',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Arbeitslosenversicherung',
+			'fr' => 'Assurance chômage',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Was ist KEIN Elementarschaden und wird deshalb von der Hausratversicherung nicht gedeckt?',
+	'fr' => 'Qu’est-ce qui n’est pas un dommage consécutif aux forces de la nature et n’est par conséquent pas couvert par l’assurance ménage?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Hagel',
+			'fr' => 'Grêle',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Krieg',
+			'fr' => 'Guerre',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Hochwasser',
+			'fr' => 'Innondations',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Steinschlag',
+			'fr' => 'Dégàts consécutifs à  des éboulements de pierres',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Ist die Versicherungssumme niedriger als der Ersatzwert der versicherten Sache, liegt eine Unterversicherung vor. Im Schadenfall zahlt die Versicherung nur die proportional gekürzte Entschädigung. Diese Aussage ist',
+	'fr' => 'Si la valeur assurée est inférieure à  la valeur de remplacement de la chose assurée, on est en présence d’une sous-assurance. En cas de sinistre, l’assurance ne paie qu’une indemnité réduite en proportion. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'In der Schweiz gilt: Man wird nur bei Verschulden haftpflichtig. Diese Aussage ist',
+	'fr' => 'En Suisse, on n\'a de responsabilité civile qu\'en cas de faute. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Bei jedem Schadenereignis, das der Motorfahrzeugversicherer  zu bezahlen hat, steigt die Prämie um einige Stufen. Man spricht dann von einem Bonus. Diese Aussage ist',
+	'fr' => 'A chaque sinistre que l’assureur de véhicules à  moteur doit payer, la prime monte de quelques paliers. Dans ce cas on parle de bonus. Cette déclaration est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Damit Hagel- oder Steinschlagsschäden beim eigenen Auto gedeckt sind, muss mindestens die folgende Versicherung abgeschlossen sein:',
+	'fr' => 'Il faut conclure l\'assurance suivante afin d\'être protégé contre les dégâts consécutifs à la grêle et aux éboulements de pierres causés à un véhicule:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Unfallversicherung',
+			'fr' => 'Assurance accident ',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Haftpflichtversicherung',
+			'fr' => 'Assurance responsabilité civile ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Teilkasko',
+			'fr' => 'Casco partielle ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Vollkasko',
+			'fr' => 'Casco complète',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Bei einem geleasten Fahrzeug wird vom Vertragspartner der Abschluss einer Vollkaskoversicherung verlangt. Diese Aussage ist',
+	'fr' => 'Lors de la conclusion d’un contrat de leasing, on exige de la partie au contrat une assurance casco complète. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Die Police ist der Versicherungsvertrag. Diese Aussage ist',
+	'fr' => 'La police est le document qui atteste du contrat entre l\'assureur et l\'assuré. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Beide Vertragspartner einer Versicherung haben das Recht, den Vertrag nach einem anerkannten Teilschaden vorzeitig zu kündigen. Diese Aussage ist',
+	'fr' => 'Les deux parties à un contrat ont le droit de résilier le contrat après un sinistre partiel reconnu. Cette affirmation est',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Eine der folgenden Aussagen zur Krankenpflegeversicherung nach KVG (Grundversicherung) ist falsch. Welche?',
+	'fr' => 'Une des affirmations suivantes concernant l\'assurance maladie selon la LAMal (assurance de base) est fausse. Laquelle?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Obligatorisch für alle Personen mit Wohnsitz in der Schweiz',
+			'fr' => 'Elle obligatoire pour toute personne domiciliée en Suisse.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Eintritt ist von einer Gesundheitsprüfung abhängig.',
+			'fr' => 'Le montant de la prime dépend de l\'âge de l\'assuré.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Einheitlicher Leistungsumfang bei allen Versicherern',
+			'fr' => 'L\'étendue des prestations est la même pour tous les assurés.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Deckt unter anderem die Kosten der ambulanten Behandlung',
+			'fr' => 'Elle couvre, entre autres, les coûts du traitement ambulatoire.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche der folgenden Branchen ist gesetzlich der SUVA unterstellt?',
+	'fr' => 'Lequel de ces secteurs est, de par la loi, soumis à  la SUVA?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Industrielle Betriebe',
+			'fr' => 'Entreprises industrielles',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Gastgewerbliche Betriebe',
+			'fr' => 'L’hôtellerie et la restauration',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Landwirtschaftliche Betriebe',
+			'fr' => 'Entreprises agricoles',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Banken und Versicherungen',
+			'fr' => 'Banques et assurances',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'K.S. hat seine Schulzeit beendet und beginnt im Frühjahr eine Lehre bei der X AG. Zuvor macht er noch zwei Monate ausgiebig Ferien. Zwei Tage vor Antritt der Lehre verunfallt er beim Snowboarden. Er glaubt, durch die Nichtbetriebsunfallversicherung seines zukünftigen Arbeitgebers gedeckt zu sein. Damit liegt er',
+	'fr' => 'K.S. a terminé sa scolarité. Avant de commencer son apprentissage, il prend deux mois de vacances. Deux jours avant le début de l\'apprentissage, il a un accident de snowboard. Il croit être couvert par l\'assurance accidents non professionels de son futur employeur. Ceci est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correct',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche der folgenden Leistungen einer privaten Unfallversicherung kommt nicht dem Versicherten selbst zugute?',
+	'fr' => 'Quelles prestations d’une assurance accident privée ne s’adressent pas à  l’assuré lui-même?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Spitaltaggeld',
+			'fr' => 'Indemnité d’hospitalisation',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Invalidenrente',
+			'fr' => 'Rente invalidité',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Invaliditätskapital',
+			'fr' => 'Capital invalidité',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Todesfallkapital',
+			'fr' => 'Capital-décès',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'AHV/IV sind staatlich und obligatorisch für alle natürlichen Personen, die in der Schweiz eine Erwerbstätigkeit ausüben oder hier als Nichterwerbstätige ihren Wohnsitz haben. Diese Aussage ist',
+	'fr' => 'L\'AVS/AI/PC sont étatiques et obligatoires pour toute personne domiciliée et travaillant en Suisse ainsi que pour les Suisses vivant à l\'étranger. Cette affirmation est ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'correcte',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'fausse',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche Aussage zur Alters- und Hinterlassenenversicherung (AHV) ist falsch?',
+	'fr' => 'Quelle affirmation concernant l\'AVS est fausse? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Männer erhalten die Altersrente nach vollendetem 65., Frauen nach dem 64. Altersjahr.',
+			'fr' => 'Les hommes perçoivent leur rente de vieillesse à  partir de 65 ans révolus, les femmes à  partir de 64 ans révolus.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Beitragspflicht beginnt für Erwerbstätige ab dem 1. Januar nach erfülltem 17. Altersjahr.',
+			'fr' => 'L\'obligation de payer des cotisations commence dès le 1er janvier suivant l\'âge de 17 ans révolus pour des personnes exerçant une activité lucrative. ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Beitragspflicht beginnt für Studierende ab dem 1. Januar nach erfülltem 20. Altersjahr.',
+			'fr' => 'L\'obligation de payer des cotisations commence dès le 1er janvier suivant l\'âge de 20 ans révolus pour des étudiants. ',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die AHV sichert im Alter den Existenzbedarf; sie funktioniert nach dem Kapitaldeckungsverfahren.',
+			'fr' => 'L\'AVS assure la couverture des besoins vitaux dans l\'âge. Elle fonctionne selon le système de la capitalisation.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welche Aussage zur Arbeitslosenversicherung (ALV) ist falsch?',
+	'fr' => 'Quelle affirmation au sujet de l\'assurance chômage (AC) est fausse? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Arbeitslosenentschädigung beträgt 70 bis 80% des letzten Lohns, maximal 10\'500.-- Franken.',
+			'fr' => 'Les étrangers travaillant en Suisse n\'ont pas droit aux prestations de l\'AC.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Antragsteller muss zwischen 12 und 24 Monaten ALV-Beiträge entrichtet haben.',
+			'fr' => 'Pour avoir droit aux prestations de l\'AC, il faut avoir travaillé pendant 12 mois au moins durant les 2 années précédentes. ',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Arbeitslosenentschädigung gibt es für Personen, die in der Schweiz wohnen und angemeldet sind.',
+			'fr' => 'A partir d\'un certain âge, l\'on touche davantage d\'indemnités journalières.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Bezugsdauer beträgt bei unter 55-jährigen  400 Taggelder, bei älteren und IV-Bezügern 520.',
+			'fr' => 'L\'indemnité de chômage est plafonnée.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Nachfolgend einige Vorteile von Lebensversicherungen. Ein Punkt gehört aber nicht dazu. Welcher?',
+	'fr' => 'Lequel des éléments suivants de l\'assurance vie est faux? ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Sie sichert die Existenz der Hinterbliebenen.',
+			'fr' => 'Elle assure l\'existence des survivants.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie kann als Kreditinstrument dienen.',
+			'fr' => 'Elle peut servir d\'instrument de crédit.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Sie kann jederzeit kostengünstig aufgelöst werden.',
+			'fr' => 'Elle peut être résiliée à  tout moment sans frais.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Sie hat, je nach Ausgestaltung, steuerliche Vorteile.',
+			'fr' => 'Elle offre, selon les paramètres choisis, des avantages fiscaux. ',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'R.H. möchte seine Familie finanziell absichern, sollte er frühzeitig  sterben. Darüber hinaus wünscht er aber auch eine gewisse Absicherung im Alter. Darum wählt er das folgende Produkt:',
+	'fr' => 'R.H. aimerait assurer sa famille pour le cas où il décéderait avant l\'âge de la retraite. Par ailleurs, il désire une certaine prévoyance pour l\'âge de la retraite. Pour cette raison, il choisit le produit suivant:',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Risiko-Todesfallversicherung',
+			'fr' => 'assurance risque décès',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die gemischte Lebensversicherung',
+			'fr' => 'assurance vie mixte ',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Leibrentenversicherung',
+			'fr' => 'assurance de rentes viagères',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Erwerbsausfallversicherung',
+			'fr' => 'assurance en cas d\'incapacité de gain',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Ein Ingenieur schliesst, um im Haftungsfall im Rahmen seiner Tätigkeit finanziell abgesichert zu sein, am besten die folgende Versicherung ab:',
+	'fr' => 'Quelle assurance devrait conclure un ingénieur afin d’être protégé de manière idéale dans l’exercice de sa profession?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Privathaftpflichtversicherung',
+			'fr' => 'Assurance responsabilité civile privée',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Berufshaftpflichtversicherung',
+			'fr' => 'Assurance responsabilité professionnelle',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Betriebshaftpflichtversicherung',
+			'fr' => 'Assurance responsabilité civile d’entreprise',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Motorhaftpflichtversicherung',
+			'fr' => 'Assurance responsabilité civile des véhicules à  moteur',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Eine der folgenden Aussagen über Rückversicherungen ist unzutreffend. Welche?',
+	'fr' => 'Une des affirmations suivantes concernant les réassurances est fausse. Laquelle?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Rückversicherungen sind spezielle Sachversicherungen, die von Versicherungsgesellschaften selbst abgeschlossen werden.',
+			'fr' => 'Les réassurances sont des assurances de chose spéciales conclues par les sociétés d\'assurance elles-mêmes.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Schweiz ist Standort einer der grössten Rückversicherer der Welt: Swiss Re.',
+			'fr' => 'La Suisse est le siège d\'une des plus grandes sociétés de réassurance au monde: la Swiss Re.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Durch Rückversicherungen werden die Entschädigungen auch bei grossflächigen Katastrophen ermöglicht.',
+			'fr' => 'Grâce aux réassurances, même en cas de catastrophes majeures, des indemnisations sont possibles.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Rückversicherer schützen so die einzelnen Versicherungsgesellschaften vor grossen finanziellen Rückschlägen.',
+			'fr' => 'Les réassurances protègent les sociétés d\'assurances de revers financiers majeurs.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);
+
+$question = array(
+	'de' => 'Welches Schadenereignis deckt eine Reiseversicherung in der Regel nicht ab?',
+	'fr' => 'Quel sinistre n’est généralement pas couvert par une assurance voyages?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'U.Z. wird in den Ferien krank und muss notfallmässig in die Schweiz zurücktransportiert werden.',
+			'fr' => 'U.Z. tombe malade pendant les vacances et doit, d’urgence, être rapatrié en Suisse.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'F.J. kann eine gebuchte Reise nicht antreten, weil ihr Kind unmittelbar vor Reisantritt krank wird.',
+			'fr' => 'F.J. ne peut pas entreprendre un voyage réservé car son enfant tombe malade juste avant le départ.',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'A.W. annulliert kurzfristig eine gebuchte Reise aus Angst vor Terroranschlägen während des Flugs.',
+			'fr' => 'A.W. annule peu avant le départ un voyage par peur d’une attaque terroriste pendant le vol.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Das Gepäck geht auf der Flugreise verloren. B.C. muss sich im Ferienort mit dem Nötigsten eindecken.',
+			'fr' => 'Les bagages sont perdus pendant le voyage. B.C. doit acheter les affaires nécessaires dans le lieu de vacances.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[2]['id'], $topic_ids[2]['subs'][2]);

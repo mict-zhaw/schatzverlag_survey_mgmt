@@ -1,0 +1,704 @@
+
+$question = array(
+	'de' => 'Bruno bewohnt für ein Jahr ein Zimmer bei seinem Onkel. Was für ein Vertrag liegt vor, wenn Bruno für das Zimmer nichts bezahlen muss?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Darlehensvertrag',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Pachtvertrag',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Gebrauchsüberlassungsvertrag',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Mietvertrag',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Peter kündigt dem Ehepaar Sahli die Geschäftsräume auf Ende September. Wie muss Peter vorgehen, damit die Kündigung rechtsgenüglich ist?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Er kündigt auf einem vom Kanton genehmigten Formular und schickt dies Herrn Sahli per Post.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Er kündigt auf einem vom Kanton genehmigten Formular und übergibt dieses Herrn und Frau Sahli je einzeln persönlich.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Er kündigt auf einem vom Kanton genehmigten Formular und sendet diesen mit separatem Einschreibebrief persönlich an Herrn und Frau Sahli.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Er schickt einen eingeschriebenen Brief an die Eheleute Sahli.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Wie lange beträgt die Kündigungsfrist für ein möbliertes Zimmer auf Ende eines Monats?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '1 Monat',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '2 Wochen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '3 Monate',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '1 Woche',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Wohin kann man sich bei Fragen und Unklarheiten von Mietzinsen wenden?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'An den Wohnungseigentümer',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'An die Mieter- und Hauseigentümerverbände',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'An ein Immobilienbüro',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'An die Gemeinde. ',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Biancas Wohnung ist schon älter und die Dichtungen (ca. Fr. 145.-) an den Fenstern müssten ersetzt werden. Sie meldet sich beim Vermieter und bittet um Ersatz. Dieser erklärt ihr, dass sie sich selber darum kümmern muss. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Vera mietet eine 1-Zimmer-Wohnung im Hause ihrer Tante. Sie benützt die Wohnung nur während der Woche. Am Wochenende ist sie meistens unterwegs. Sie ist nun der Meinung, dass sie nur für 5 Tage Mietzins zahlen muss. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Hanna liebt ihre Katze über alles. Ihr neuer Vermieter kann ihr jedoch das Halten von Kleintieren in der Wohnung verbieten. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Ein befristetes Mietverhältnis liegt vor, wenn es ohne Kündigung mit Ablauf der vereinbarten Dauer endigen soll. Die übrigen Mietverhältnisse gelten als unbefristet. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Die paritätisch zusammengesetzte Schlichtungsbehörde ist nur Beratungsstelle in Mietfragen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Was braucht es für eine Mietzinserhöhung?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'einen eingeschriebenen Brief',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'eine gute Erklärung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'viel Mut',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'eine gute Wirtschaftslage',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Der Abschluss eines Mietvertrages bedarf keiner besonderen Form. Hingegen muss eine Kündigung sowohl vom Mieter als auch vom Vermieter schriftlich erfolgen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Kann ein Mieter während der vertraglichen Kündigungsfrist vorzeitig ausziehen, ohne weiter den Mietzins zu zahlen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nein, er darf nicht ausziehen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Er darf nur ausziehen, wenn beide Parteien einverstanden sind.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, sofern er einen zahlungskräftigen Mieter stellen kann.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein, er muss die Kündigungsfrist abwarten.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Wie muss eine Mietzinserhöhung erfolgen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Begründet, auf einem vom Kanton genehmigten Formular, mind. 10 Tage vor Beginn der Kündigungsfrist im Besitz des Mieters',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Angemessen, rechtzeitig kommuniziert',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Angemessen, auf einem vom Kanton genehmigten Formular, mind. 20 Tage vor Beginn der Kündigungsfrist im Besitz des Mieters',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Begründet, auf einem vom Kanton genehmigten Formular, rechtzeitig kommuniziert ',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Familie Huber will, wie vertraglich vereinbart, auf den 1. April die Wohnung beziehen. Durch einen Wasserschaden ist der Einzug jedoch erst im Mai möglich. Was kann Familie Huber tun?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Vom Vertrag zurücktreten und Schadenersatz geltend machen',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Miete für den April nicht bezahlen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Den Vermieter einklagen',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nur vom Vertrag zurücktreten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'In Marlies Mietwohnung gab es einen Rohrbruch. Sie muss nun für 21 Tage in ein Hotel umsiedeln. Was kann sie vom Vermieter verlangen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Beseitigung des Mangels, angemessene Herabsetzung des Mietzinses, Schadenersatz (falls Vermieter Verschulden trifft). Auch kann sie androhen, bei Nichtbehebung des Mangels den Mietzins zu hinterlegen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie kann androhen, bei Nichtbehebung des Mangels den Mietzins zu hinterlegen. Zudem kann sie Beseitigung des Mangels und angemessene Herabsetzung des Mietzinses verlangen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Schadenersatz, Beseitigung des Mangels, angemessene Herabsetzung des Mietzinses. Auch kann sie androhen, bei Nichtbehebung des Mangels den Mietzins zu hinterlegen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Schadenersatz, Beseitigung des Mangels, fristlose Kündigung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Gegen eine Mietzinserhöhung kann sich der Mieter folgendermassen wehren:',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Binnen 30 Tagen bei der Schlichtungsbehörde Einsprache erheben und den Mietzins wegen Missbräuchlichkeit anfechten',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Den Mietzins wegen Missbräuchlichkeit bei der Schlichtungsstelle anfechten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Binnen 20 Tagen bei der Schlichtungsbehörde Einsprache erheben und den Mietzins wegen Missbräuchlichkeit anfechten',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Binnen 30 Tagen bei der Schlichtungsbehörde Einsprache erheben und ein Schlichtungsgespräch fordern',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Wann kann der Vermieter eine Untermiete verbieten?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gar nicht',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn dem Vermieter aufgrund der Untermiete wesentliche Nachteile entstehen.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wenn der Vermieter aufgrund der Untermiete mit gewissen Nachteilen zu rechnen hat.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn der Mieter dem Vermieter nicht vertrauenswürdig vorkommt.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Wann muss die Kündigung bei einem unbefristeten Wohnungsmietverhältnis beim Vermieter eintreffen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Am letzten Werktag des Monats, auf den gekündigt werden will.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Am letzten Tag des Monats, auf den gekündigt werden will.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Marco ist Maler und kündigt ausserterminlich seine Geschäftsräume.  Der Vermieter bemerkt säuerlich, dass er dennoch bis zum Ablauf der vertraglichen Kündigungsfrist für den Mietzins aufkommen muss. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Jim kündigt seine Wohnung fristgerecht auf Ende Mai, indem er ein E-Mail an den Vermieter schickt. Ist dieses Vorgehen richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => '5 Studenten mieten zusammen ein geräumiges Haus. Im Winter fällt die Heizung für mehrere Wochen aus. Student Remo verlangt nun die Reduktion des Mietzinses bis zur Behebung des Mangels. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);
+
+$question = array(
+	'de' => 'Ein Mietzins gilt grundsätzlich als "missbräuchlich", wenn der Vermieter damit einen übersetzten Ertrag erzielt, oder wenn er auf einem offensichtlich übersetzten Kaufpreis beruht. Auch ein "orts- oder quartierüblicher" Mietzins kann missbräuchlich sein. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][6]);

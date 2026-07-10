@@ -1,0 +1,270 @@
+
+$question = array(
+	'de' => 'Der Beauftragte verpflichtet sich, die ihm übertragenen Geschäfte oder Dienstleistungen gemäss den vertraglichen Abmachungen zu besorgen (OR Art. 394).',
+	'fr' => 'Le mandataire s\'oblige, dans les termes de la convention, à gérer l\'affaire dont il s\'est chargé ou à rendre les services qu\'il a promis. CO 394',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Der einfache Auftrag kann jederzeit aufgelöst werden. Erfolgt diese Auflösung zur Unzeit, können Schadenersatzforderungen entstehen (OR Art. 404).',
+	'fr' => 'Le mandat simple peut être révoqué à tout moment. Si cette révocation s\'opère en temps inopportun, l\'autre partie peut demander des dommages-intérêts.',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Welches Beispiel trifft für den einfachen Auftrag zu?',
+	'fr' => 'Quel exemple est un mandat proprement dit?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Getreue und sorgfältige Ausführung des Auftrages',
+			'fr' => 'bonne et fidèle exécution',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Qualität spielt keine Rolle, nur Schnelligkeit zählt.',
+			'fr' => 'la uqalité ne joue aucun ròle',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Für schlechte Arbeit gibt es einen Abzug von 30 %.',
+			'fr' => 'pour un mauvais travail, on opère une réduction de 30%',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Er hat den Auftrag übertragen.',
+			'fr' => 'il a transmis le mandat à une personne non autorisée',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Was kann als "einfacher Auftrag" bezeichnet werden?',
+	'fr' => 'Qu\'est-ce qui peut être qualifié de mandat proprement dit?',
+	'it' => 'Come si definisce il mandato?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Eine Taxifahrt',
+			'fr' => 'trajet en taxi',
+			'it' => 'L\'incaricato s\'impegna di svolgere il lavoro secondo il volere e gli interesi del cliente. Può svolgere allo stesso tempo più incarichi/mandati.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Kauf einer Autooccasion',
+			'fr' => 'achat d\'une voiture d\'occasion',
+			'it' => 'L\'incaricato lavora solamente per un cliente e non può prendere altri impegni durante questo incarico.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Steuerformulare einreichen',
+			'fr' => 'dépôt de la déclaration d\'impôt',
+			'it' => 'L\'incaricato s\'impegna di produrre un oggetto per il cliente.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die gebrauchten Werkzeuge zurückgeben',
+			'fr' => 'rendre les outils empruntés',
+			'it' => 'L\'incaricato riceve dal cliente una paga mensile e fa parte dell\'impresa del cliente.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'In dieser Aufgabe finden Sie drei Werkverträge und einen einfachen Auftrag. Bei welchem Beispiel handelt es sich um einen einfachen Auftrag?',
+	'fr' => 'Vous trouverez ci-dessous trois contrats d\'entreprise et un mandat simple. Lequel est le mandat?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Automechaniker baut in ein Auto einen neuen Motor ein und erhält dafür CHF 3`000.-',
+			'fr' => 'Un mécanicien remplace le moteur d\'une voiture et touche CHF 3\'000.-.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Anwalt verpflichtet sich, für seinen Klienten CHF 250.- pro Stunde einen Prozess zu führen. Anwälte geben keine Erfolgsgarantie.',
+			'fr' => 'L\'avocat s\'engage à mener un procès pour son client au tarif de CHF 250/heure. Un avocat ne garantit pas de résultat.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Maurer erhält für seine fachtgerecht ausgeführten Arbeiten CHF 4`000.- pro Monat.',
+			'fr' => 'Le maçon reçoit CHF 4\'000.- par mois pour son travail accompli de manière correcte.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Dachdecker erhält CHF 8`000.- für seine Arbeit und das gesamte Material.',
+			'fr' => 'Un couvreur perçoit CHF 8\'000.- pour son travail y compris le matériel.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Der Beauftragte hat beim einfachen Auftrag verschiedene Pflichten zu erfüllen. Welche gehört nicht dazu?',
+	'fr' => 'Le mandataire a plusieurs devoirs dans le mandat simple. Lequel n\'en fait pas partie?',
+	'it' => 'L\'incaricato ha diversi doveri. Quale non ne fa parte?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Der Beauftragte muss nach dem Pflichtenheft arbeiten.',
+			'fr' => 'Si le mandant donne une instruction au mandataire, ce dernier doit la suivre.',
+			'it' => 'L\'incaricato deve svolgere l\'incarico secondo i desideri del cliente.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn der Auftraggeber dem Beauftragten eine bestimmte Vorschrift erteilt, muss der Beauftragte dieser nachkommen.',
+			'fr' => 'Le mandataire répond des dommages causés s\'il a agit avec négligence grave.',
+			'it' => 'Se il cliente gli impone delle regole specifiche deve seguirle.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Der Beauftragte muss dem Auftraggeber rund um die Uhr zu Verfügung stehen.',
+			'fr' => 'Le mandataire doit se tenir à disposition du mandant 24 heures sur 24.',
+			'it' => 'L\'incaricato deve essere a disposizione del cliente 24 ore su 24.'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Beauftragte wird schadenersatzpflichtig, wenn er grobfahrlässige Fehler begeht.',
+			'fr' => 'Le mandataire doit travailler selon le cahier des charges.',
+			'it' => 'L\'incaricato è obbligato a risarcire i danni se non svolge l\'incarico a dovere.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Um einen Auftrag zu erfüllen, kann der Beauftragte weitere Personen zu Hilfe nehmen. So darf zum Beispiel ein Schreiner seinen Lehrling für Arbeiten heranziehen, die im Ausbildungsreglement stehen.',
+	'fr' => 'Afin de remplir son mandat, le mandataire peut faire appel à d\'autres personnes. Ainsi, un menuisier peut charger son apprenti d\'exécuter les tâches contenues dans le règlement de formation.',
+	'it' => 'Per svolgere un incarico l\'incaricato può chiedere l\'aiuto di terzi. In questo senso un falegname può far svolgere dei lavori al suo apprendista.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => 'vrai',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => 'faux',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);
+
+$question = array(
+	'de' => 'Welche Pflicht hat der Auftraggeber zu erfüllen?',
+	'fr' => 'Quels sont les devoirs du mandant?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Er muss den Auftragnehmer rund um die Uhr überwachen.',
+			'fr' => 'Il doit surveiller le mandataire en permanence.',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Der Auftraggeber muss dem Auftragnehmer die zusätzlichen Ausgaben bezahlen, welche durch den Auftrag entstanden sind (z.B. zusätzliche Telefonkosten, unerlässliche Überstunden).',
+			'fr' => 'Il doit payer les dépenses supplémentaires du mandataire, par ex. les heures supplémentaires.',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Er muss dem Auftragnehmer den Lohn immer im Voraus bezahlen.',
+			'fr' => 'Il doit toujours payer le mandataire à l\'avance avance.',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Der Auftraggeber hat keine Pflichten.',
+			'fr' => 'Le mandant n\'a pas de devoirs.',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][9]);

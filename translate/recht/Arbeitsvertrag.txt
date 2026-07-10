@@ -1,0 +1,982 @@
+
+$question = array(
+	'de' => 'Welche Art von Vertrag liegt vor, wenn Studentin Paula zwei Nachmittage pro Woche in einem Büro arbeitet?',
+	'fr' => '@',
+	'it' => 'Che tipo di contratto sussiste se la studentessa Paola lavora 2 pomeriggi a settimana in un ufficio?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Gesamtarbeitsvertrag',
+			'fr' => '@',
+			'it' => 'Kontratto di lavoro collettivo'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Auftrag',
+			'fr' => '@',
+			'it' => 'Mandato'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Normalarbeitsvertrag',
+			'fr' => '@',
+			'it' => 'Contratto normale di lavoro'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Einzelarbeitsvertrag',
+			'fr' => '@',
+			'it' => 'Contratto di lavoro individuale'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Muss ein Arbeitnehmer Überstunden leisten?',
+	'fr' => '@',
+	'it' => 'Il prestatore d\'opera (lavoratore) è tenuto a prestare ore straordinarie?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nein, Überstunden sind nie zu leisten.',
+			'fr' => '@',
+			'it' => 'No, gli straordinari non sono mai da concedere.'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ja, er muss auf Weisung des Arbeitgebers Überstunden leisten.',
+			'fr' => '@',
+			'it' => 'Sì, a richiesta del datore di lavoro ore straordinarie devono essere prestate.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, aber nur, wenn er sie zu leisten vermag und sie ihm zugemutet werden können.',
+			'fr' => '@',
+			'it' => 'Sì, ma solo se il lavoratore è in grado di prestarle e gli vengono retribuite.'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Ja, aber nur, wenn er zwingend einen Lohnzuschlag von 24 % erhält.',
+			'fr' => '@',
+			'it' => 'Sì, ma solo se gli vengono retribuite per legge con un supplemento del 24 %.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Lilo ist mit ihrem Job seit Jahren unzufrieden. Wann kann sie kündigen?',
+	'fr' => '@',
+	'it' => 'Lillo da anni non è contento col suo lavoro; quando può disdire il lavoro? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Grundsätzlich jederzeit auf Ende eines Monats unter Einhaltung der vereinbarten bzw. gesetzlichen Kündigungsfrist',
+			'fr' => '@',
+			'it' => 'In linea generale in ogni momento a fine mese rispettando il termine di disdetta prestabilito dal contratto e dalla legge.'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Nur Ende Monat unter Einhaltung der gesetzlichen Kündigungsfristen',
+			'fr' => '@',
+			'it' => 'Solo a fine mese e tenendo conto dei termini di disdetta stabiliti dalla legge.'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Jederzeit auf Ende Monat unter Einhaltung der vertraglichen Kündigungsfrist von 1 Monat',
+			'fr' => '@',
+			'it' => 'In ogni momento a fine mese tenendo conto del termine di disdetta di un mese.'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Lilo kann nur kündigen, wenn es ihr der Arbeitgeber sowie der Arbeitsanfall erlaubt.',
+			'fr' => '@',
+			'it' => 'Lillo può solo disdire se il datore di lavoro lo permette.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wer kann die Allgemeinverbindlichkeit von Gesamtarbeitsverträgen erlassen?',
+	'fr' => '@',
+	'it' => 'Chi può emettere la convalida generale di contratti collettivi di lavoro?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Bundesrat',
+			'fr' => '@',
+			'it' => 'Consiglio federale'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Parlament',
+			'fr' => '@',
+			'it' => 'Parlamento'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Arbeitgeber',
+			'fr' => '@',
+			'it' => 'Datore di lavoro'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Arbeitnehmer',
+			'fr' => '@',
+			'it' => 'Prestatore di lavoro (lavoratore)'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Sarah zieht mit ihrer Lebenspartnerin Doris zusammen. Nachdem ihr Arbeitgeber davon erfährt, kündigt er ihr fristgerecht mit der Begründung, dass er Frauenbeziehungen nicht akzeptiere. Wie beurteilen Sie die Kündigung?',
+	'fr' => '@',
+	'it' => 'Sara và a vivere insieme alla sua partner Laura. Dopo che lo viene a sapere il suo datore di lavoro viene licenziata con la motivazione che relazioni tra donne non sono accettabili per lui.  Come giudica la disdetta? '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Die Kündigung ist in Ordnung, da der Arbeitgeber ehrlich war.',
+			'fr' => '@',
+			'it' => 'La disdetta è in ordine giacchè il datore di lavoro è stato sincero.  '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Die Kündigung ist missbräuchlich. Sarah kann eine Entschädigung fordern.',
+			'fr' => '@',
+			'it' => 'La disdetta è abusiva. Sara può richiedere un risarcimento.  '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Die Kündigung ist nichtig. Sarah kann eine Entschädigung fordern.',
+			'fr' => '@',
+			'it' => 'La disdetta è nulla. Sara può richiedere un risarcimento.  '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Die Kündigung ist in Ordnung, da sie fristgerecht erfolgt.',
+			'fr' => '@',
+			'it' => 'La disdetta è in ordine giacchè fatta in tempo.   '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Georg ist gelernter Schweisser und findet sein Berufsstand hätte schon lange eine Lohnerhöhung verdient. Er will nun zum Streik aufrufen. Kollege Bruno bemerkt, dass sie sich durch den Gesamtarbeitsvertrag zum Arbeitsfrieden verpflichtet haben und nicht streiken dürfen. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Giorgio è saldatore specializzato ed è dell\'avviso che il suo gruppo di lavoro merita un aumento di paga. Vuole organizzare uno sciopero. Il suo amico Bruno gli fa presente che si sono impegnati col contratto di lavoro collettivo a non scioperare e di conseguenza non possono farlo. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Tim erleidet plötzlich eine schweren Lungenerkrankung und ist seit zwei Wochen nicht mehr arbeitsfähig. Sein Arbeitgeber stellt eine neue Arbeitskraft an und kündigt Tim mit dem Hinweis, dass er als Arbeitgeber unter solchen Umständen zur Kündigung berechtigt sei. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Sergio si ammala improvvisamente di una grave polmonite e già da due settimane non può più lavorare. Il suo datore di lavoro assume un nuovo impiegato e gli manda la disdetta con l\'avviso che date queste circostanze la disdetta è lecita. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Mirte prahlt mit ihrem Wissen. Sie erzählt, dass ein Gesamtarbeitsvertrag auch Tarifvertrag genannt wird und ein schriftlicher Rahmenvertrag zwischen Arbeitgeberverbänden und einzelnen Arbeitnehmern sei. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Michela spavoneggia col suo sapere dicendo che un contratto di lavoro collettivo viene chiamato anche contratto tariffario ed è un contratto valido collettivamente tra sindacati dei datori di lavoro e singoli im piegati.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Student Xaver hilft während der Semesterferien seinem Onkel auf dem Campingplatz aus. Zu Semesterbeginn fragt Xaver um eine Entschädigung an, welche ihm der Onkel mit der Aussage verweigert: "Wir hatten ja keine schriftliche Abmachung, somit muss ich dir nichts bezahlen. Nett, dass Du freiwillig gearbeitet hast." Ist diese Aussage des Onkels richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Fabrizio aiuta durante le vacanze universitarie suo zio a gestire un camping. A fine del primo mese chiede una paga che lo zio gli rinnega dicendo: ? non è stato fatto nessun contratto per iscritto e per tanto non devo pagarti nulla; gentile da parte tua che sei venuto ad aiutarmi di tua spontanea volontà.? Giusto o falso quello che dice lo zio?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Maler Karl plaudert am Stammtisch aus Versehen über die  Zusammensetzung eines erfolgreichen Farbgemisches seines Arbeitgebers. Karin macht ihn diskret auf seine Treuepflicht aufmerksam. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'L\'inbianchino Tommaso sparla al bar per darsi delle arie della composizione segreta di una formula di colore del suo datore di lavoro che ha molto successo. Karin gli dice discretamente che è tenuto a tenere segrete queste informazioni del suo datore di lavoro.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Worin besteht der Zweck eines Lehrvertrages?',
+	'fr' => '@',
+	'it' => 'Qual\'è lo scopo di un contratto d\'apprendista?  '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Den Lehrling in Hinblick auf eine Stelle im Unternehmen fachlich zu schulen',
+			'fr' => '@',
+			'it' => 'Di formare l\'apprendista per il prossimo posto di lavoro.  '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Es ist kein spezieller Zweck vorgesehen. Der Lehrvertrag ist einfach ein Arbeitsvertrag für Lehrlinge, welche noch nicht mündig sind.',
+			'fr' => '@',
+			'it' => 'Non c\'è nessuno scopo specifico. Il contratto d\'apprendista è un semplice contratto di lavoro per persone che non sono maggiorenni. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Den Lehrling fachlich korrekt und nach dem Ausbildungsreglement auszubilden',
+			'fr' => '@',
+			'it' => 'Di formare l\'apprendista in modo tale da essere pronto per il mondo lavorativo che lo aspetta.    '
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Den Lehrling so auszubilden, dass er die Lehrabschlussprüfung besteht',
+			'fr' => '@',
+			'it' => 'Di formare l\'apprendisto in modo tale che passi gli esami finali.  '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wie lange dauert die Probezeit beim Lehrvertrag?',
+	'fr' => 'Quelle est la durée de la période d\'essai dans un contrat d\'apprentissage?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '2 Monate',
+			'fr' => '2 mois',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '1 bis 3 Monate',
+			'fr' => '1-3 mois',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '1 Monat',
+			'fr' => '1 mois',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '4 Monate',
+			'fr' => '4 mois',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wann ist der Arbeitnehmer haftbar für die von ihm verursachten Schäden im Betrieb?',
+	'fr' => 'Quand l\'employé répond-il des dommages qu\'il a causés dans l\'entreprise?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wenn er fahrlässig mit der Maschine umgeht.',
+			'fr' => 'quand il a correctement utilisé la machine',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn er korrekt die Maschine in Betrieb nimmt, diese nach der Revision aber nicht funktioniert.',
+			'fr' => 'quand la machine ne fonctionne plus après la révision',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Er ist immer haftbar.',
+			'fr' => 'en cas de négligence de la part de l\'employé',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Er ist nie haftbar.',
+			'fr' => 'quand le fournisseur de la machine instruit l\'employée de manière insuffisante',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wann kommt der Gesamtarbeitsvertrag zur Anwendung?',
+	'fr' => 'Quand applique-t-on la convention collective de travail?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'bei Verhandlungen zwischen Arbeitgebern und Arbeitnehmern',
+			'fr' => 'lors de changements dans le CO',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'bei Änderungen im OR',
+			'fr' => 'lors de négociations entre employeurs et employés',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'bei Ferienzulagen',
+			'fr' => 'lors de suppléments pour vacances',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'bei Gratifikationen',
+			'fr' => 'lors de gratifications',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wie lange darf die Höchstarbeitszeit pro Tag für Jugendliche (d.h. bis zum 20. Altersjahr) dauern?
+',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '9 Stunden pro Tag (reine Arbeitszeit) ',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '8 Stunden pro Tag (reine Arbeitszeit)',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '10 bis 12 Stunden pro Tag (reine Arbeitszeit)',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'je nach Kanton verschieden, ca. 9 Stunden',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Darf der Arbeitgeber im Arbeitsvertag unterschiedlich lange Kündigungsfristen festsetzen?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Ja, solange der Arbeitnehmer eine längere Kündigungsfrist erhält.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ja',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja, solange der Arbeitnehmer eine kürzere Kündigungsfrist erhält.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Esther hat sich bei einem grossen Unternehmen beworben. Die Stelle wurde jedoch anderwärtig besetzt. Esther bittet nun um die Rückgabe ihrer Bewerbungsunterlagen. Muss das Unternehmen ihr diese herausgeben?',
+	'fr' => '@',
+	'it' => 'Erika ha fatto un concorso presso una grande impresa. Il posto è stato però occupato in altro modo. Erika chiede la restituzione dei documenti di candidatura. L\'impresa deve restituirle i documenti?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nur mit Zustimmung des Unternehmens',
+			'fr' => '@',
+			'it' => 'Solo col consenso dell\'impresario '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Sie muss gar keine Unterlagen mitbringen.',
+			'fr' => '@',
+			'it' => 'Erika non deve dare nessuna documentazione'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Ja',
+			'fr' => '@',
+			'it' => 'Sì '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein',
+			'fr' => '@',
+			'it' => 'No '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Rosa arbeitet als Journalistin für ein Modemagazin. Nebenher schreibt sie freischaffend in der NZZ am Sonntag. Ist ihr dieser Nebenerwerb erlaubt?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Nur im Umfang von 10 %.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Ja, sofern Rosa ihren Arbeitgeber nicht konkurrenziert, keine Treuepflichten verletzt und ihre Leistung am Arbeitsplatz nicht darunter leidet. ',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Nur mit Zustimmung des Hauptarbeitgebers',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Nein.',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wann ist eine fristlose Kündigung gerechtfertigt?',
+	'fr' => '@',
+	'it' => 'Quando un licenziamento ad effetto immediato (licenziamento in tronco) è giustificato?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Wenn der Arbeitnehmer zu spät zur Arbeit kommt.',
+			'fr' => '@',
+			'it' => 'Impiegato viene in ritardo al lavoro. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Wenn der Arbeitnehmer manchmal über die strenge Arbeit reklamiert.',
+			'fr' => '@',
+			'it' => 'Impiegato si lamenta per il lavoro pesante. '
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Wenn der Arbeitnehmer beim Diebstahl von Werkzeugen erwischt wird. ',
+			'fr' => '@',
+			'it' => 'Impiegato viene colto in flagranti a rubare degli utensili di lavoro.'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Wenn der Arbeitnehmer sich auf eine andere Arbeitsstelle beworben hat.',
+			'fr' => '@',
+			'it' => 'Impiegato fa un concorso per un\'ltro posto di lavoro. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Andi hat per 1. Juli eine neue Arbeitsstelle. Weil er durch Temporärarbeit jedoch mehr verdienen kann, tritt er diese nicht wie vereinbart an. Der geprellte Arbeitgeber macht Schadenersatz in der Höhe von 1/4 des vereinbarten Monatslohnes plus Ersatz des weiteren Schadens geltend. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Andrea per il 1. luglio ha un nuovo posto di lavoro. Giacchè con lovori temporanei riesce a guadagnare di più non si presenta al suo nuovo posto di lavoro come previsto. Il datore di lavoro arrabbiatissimo chiede un risarcimento dei danni di ¼ del previsto mensile più altri risarcimenti di danni vari.'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Wann kann der Arbeitgeber einer Schwangeren frühestens kündigen?',
+	'fr' => '@',
+	'it' => 'Quando un datore di lavoro può dare la disdetta ad una donna incinta?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '16 Wochen nach der Niederkunft',
+			'fr' => '@',
+			'it' => '16 settimane dopo il parto. '
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Zu keiner Zeit',
+			'fr' => '@',
+			'it' => 'mai durante la gravidanza. '
+		),
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Jederzeit während der Schwangerschaft',
+			'fr' => '@',
+			'it' => 'In ogni momento durante la gravidanza. '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '10 Wochen vor der Geburt des Kindes',
+			'fr' => '@',
+			'it' => '10 settimane prima del parto.'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Ein Lehrvertrag bedarf der Genehmigung durch das Kantonale Amt für Berufsbildung, welches die Funktion einer Aufsichts- und Beratungsstelle einnimmt. Richtig oder falsch? ',
+	'fr' => '@',
+	'it' => 'Un contratto d\'apprendista necessita il consenso dell\'ufficio cantonale di lavoro che veste il ruolo d\'istanza di supervisione, di controllo e di consulenza. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+		'correct' => 'on'
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Tina erklärt Reto, dass die gesetzliche Probezeit von 3 Monaten gilt, wenn sein Arbeitsvertrag keine Probezeit vorsieht. Richtig oder falsch?',
+	'fr' => '@',
+	'it' => 'Tina spiega a Luca che il periodo di prova previsto dalla legge di 3 mesi è solo valido se il suo contratto di lavoro non prevede alcun periodo di prova. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'richtig',
+			'fr' => '@',
+			'it' => 'Giusto'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'falsch',
+			'fr' => '@',
+			'it' => 'Falso'
+		),
+		'correct' => 'on'
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Der Gesamtarbeitsvertrag regelt folgendes:',
+	'fr' => 'La convention collective de travail traite notamment: ',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'Lehrlingsprobleme',
+			'fr' => 'des problèmes avec les apprentis',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'Minimallöhne für Arbeitnehmer',
+			'fr' => 'de salaires minimaux pour les travailleurs',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Geschäftsabschluss',
+			'fr' => 'de conclusions d\'affaires',
+			'it' => '@'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'Neueinstellung eines Arbeitnehmers',
+			'fr' => 'de l\'engagement de nouveaux travailleurs',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Welche Kündigungsfristen gelten bei einem Arbeitsverhältnis über 1 Jahr?',
+	'fr' => 'Quels délais de congés s\'appliquent à des rapports de travail de plus d\'une année?',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '3 Monate',
+			'fr' => '3 mois',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '1 Monat',
+			'fr' => '1 mois',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '2 Monate',
+			'fr' => '2 mois',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '2 Wochen',
+			'fr' => '2 semaines',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => 'Welche gesetzlichen Formvorschriften gelten beim Einzelarbeitsvertrag?',
+	'fr' => '@',
+	'it' => '@'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => 'öffentliche Beurkundung',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => 'qualifizierte Schriftlichkeit',
+			'fr' => '@',
+			'it' => '@'
+		),
+	),
+	2 => array(
+		'answer' => array(
+			'de' => 'Formfreiheit, d.h. auch ein mündlicher Vertrag ist gültig.',
+			'fr' => '@',
+			'it' => '@'
+		),
+		'correct' => 'on'
+	),
+	3 => array(
+		'answer' => array(
+			'de' => 'einfache Schriftlichkeit',
+			'fr' => '@',
+			'it' => '@'
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[1], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Il datore di lavoro può fissare liberamente i termini di disdetta nel contratto di lavoro?'
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Sì, allorquando il datore di lavoro si da un termine di disdetta più lungo. '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'No'
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Sì'
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Sì, allorquando il datore di lavoro si da un termine di disdetta più corto. '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
+
+$question = array(
+	'de' => '@',
+	'fr' => '@',
+	'it' => 'Rosa lavora come giornalista per una rivista di moda. A tempo parziale scrive per il Corriere del Ticino come libera collaboratrice. '
+);
+$answertype = 2;
+$answers = array(
+	0 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Il lavoro per il Corriere del Ticino è lecito, se il datore di lavoro principale da il consenso.  '
+		),
+	),
+	1 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Il lavoro per il Corriere del Ticino è lecito se Rosa non concorre con il datore di lavoro principale, si comporta con diligenza e fedeltà nei suoi confronti e non trascura il lavoro principale.   '
+		),
+		'correct' => 'on'
+	),
+	2 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Un lavoro a tempo parziale a canto di un lavoro a tempo pieno non è lecito.  '
+		),
+	),
+	3 => array(
+		'answer' => array(
+			'de' => '@',
+			'fr' => '@',
+			'it' => 'Il lavoro per il Corriere del Ticino è lecito se Rosa non concorre con il datore di lavoro principale e si comporta con diligenza e fedeltà nei suoi confronti.  '
+		),
+	)
+);
+populate_question($question, $answertype, $answers, $level_ids[0], $topic_ids[0]['id'], $topic_ids[0]['subs'][7]);
